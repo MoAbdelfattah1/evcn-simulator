@@ -1,0 +1,10 @@
+{
+  "created_at": "2026-11-26T03:58:44.462542+01:00",
+  "source_python_modules_checked": 212,
+  "function_definitions_checked": 1942,
+  "path_normalized_AST_mismatches": [],
+  "original_source_or_input_hash_changes": [],
+  "all_original_modules_preserved_except_absolute_root_adaptation": true,
+  "all_original_source_inputs_unchanged": true,
+  "figure_code_removed": "The figure, table layout and option sheet code of the retained scripts is not part of this release. Kept statements are unchanged; the original module and function counts above describe the unreduced scripts."
+}

@@ -1,0 +1,49 @@
+control_setting,control_setting_label,location,location_label,duration_h,partial_charging_percent,metric,metric_label,unit,partial_outcome,same_setting_100_percent_outcome,matched_effect
+neither,No controls,d3,D3,24,60,utilisation,Utilisation factor increase,percentage points,685.8507999999999,1467.0,-781.1492000000001
+neither,No controls,d3d4d5,D3+D4+D5,24,60,utilisation,Utilisation factor increase,percentage points,724.3307,1135.0,-410.6693
+neither,No controls,d4,D4,24,60,utilisation,Utilisation factor increase,percentage points,916.2802,1001.0,-84.71979999999996
+neither,No controls,d4d6,D4+D6,24,60,utilisation,Utilisation factor increase,percentage points,974.2871999999998,1273.0,-298.71280000000024
+neither,No controls,d5,D5,24,60,utilisation,Utilisation factor increase,percentage points,705.4046,656.0,49.40459999999996
+neither,No controls,d6,D6,24,60,utilisation,Utilisation factor increase,percentage points,865.6314,1211.0,-345.3686
+neither,No controls,d3,D3,24,60,recovery,Recovery time,hours,43.0,43.0,0.0
+neither,No controls,d3d4d5,D3+D4+D5,24,60,recovery,Recovery time,hours,42.5,42.5,0.0
+neither,No controls,d4,D4,24,60,recovery,Recovery time,hours,42.5,42.5,0.0
+neither,No controls,d4d6,D4+D6,24,60,recovery,Recovery time,hours,43.0,42.5,0.5
+neither,No controls,d5,D5,24,60,recovery,Recovery time,hours,42.5,43.0,-0.5
+neither,No controls,d6,D6,24,60,recovery,Recovery time,hours,43.0,43.0,0.0
+neither,No controls,d3,D3,24,60,reliability,Connection reliability loss,percentage points,21.5729,32.0,-10.4271
+neither,No controls,d3d4d5,D3+D4+D5,24,60,reliability,Connection reliability loss,percentage points,23.77140000000001,38.0,-14.228599999999991
+neither,No controls,d4,D4,24,60,reliability,Connection reliability loss,percentage points,45.8499,49.0,-3.1501
+neither,No controls,d4d6,D4+D6,24,60,reliability,Connection reliability loss,percentage points,48.28430000000001,56.99999999999999,-8.715699999999988
+neither,No controls,d5,D5,24,60,reliability,Connection reliability loss,percentage points,44.53300000000001,48.0,-3.4669999999999868
+neither,No controls,d6,D6,24,60,reliability,Connection reliability loss,percentage points,45.9017,50.0,-4.098299999999999
+neither,No controls,d3,D3,24,60,waiting,Waiting time rise,minutes,60.799980000000005,80.0,-19.200019999999995
+neither,No controls,d3d4d5,D3+D4+D5,24,60,waiting,Waiting time rise,minutes,96.7735208108108,92.0,4.773520810810794
+neither,No controls,d4,D4,24,60,waiting,Waiting time rise,minutes,89.07605450704226,89.0,0.076054507042258
+neither,No controls,d4d6,D4+D6,24,60,waiting,Waiting time rise,minutes,129.786678,144.0,-14.213322000000003
+neither,No controls,d5,D5,24,60,waiting,Waiting time rise,minutes,89.59035831325302,99.0,-9.40964168674698
+neither,No controls,d6,D6,24,60,waiting,Waiting time rise,minutes,72.74408545105567,163.0,-90.25591454894432
+both,Controls active,d3,D3,24,60,utilisation,Utilisation factor increase,percentage points,706.1688999999999,1435.9622,-729.7933
+both,Controls active,d3d4d5,D3+D4+D5,24,60,utilisation,Utilisation factor increase,percentage points,647.0486999999999,1151.9804,-504.9317
+both,Controls active,d4,D4,24,60,utilisation,Utilisation factor increase,percentage points,681.9816999999999,1236.3559,-554.3742000000001
+both,Controls active,d4d6,D4+D6,24,60,utilisation,Utilisation factor increase,percentage points,661.2852,1904.2379,-1242.9527
+both,Controls active,d5,D5,24,60,utilisation,Utilisation factor increase,percentage points,745.0802,1184.6405,-439.5603
+both,Controls active,d6,D6,24,60,utilisation,Utilisation factor increase,percentage points,1348.8061999999998,1285.3165,63.48969999999986
+both,Controls active,d3,D3,24,60,recovery,Recovery time,hours,31.5,30.5,1.0
+both,Controls active,d3d4d5,D3+D4+D5,24,60,recovery,Recovery time,hours,42.5,42.5,0.0
+both,Controls active,d4,D4,24,60,recovery,Recovery time,hours,43.0,26.0,17.0
+both,Controls active,d4d6,D4+D6,24,60,recovery,Recovery time,hours,34.0,44.5,-10.5
+both,Controls active,d5,D5,24,60,recovery,Recovery time,hours,43.0,44.0,-1.0
+both,Controls active,d6,D6,24,60,recovery,Recovery time,hours,43.5,43.0,0.5
+both,Controls active,d3,D3,24,60,reliability,Connection reliability loss,percentage points,23.1214,35.78730000000001,-12.665900000000011
+both,Controls active,d3d4d5,D3+D4+D5,24,60,reliability,Connection reliability loss,percentage points,27.661200000000008,35.872,-8.21079999999999
+both,Controls active,d4,D4,24,60,reliability,Connection reliability loss,percentage points,59.8655,49.78600000000001,10.079499999999996
+both,Controls active,d4d6,D4+D6,24,60,reliability,Connection reliability loss,percentage points,53.39100000000001,56.165200000000006,-2.7741999999999933
+both,Controls active,d5,D5,24,60,reliability,Connection reliability loss,percentage points,42.29,24.3686,17.9214
+both,Controls active,d6,D6,24,60,reliability,Connection reliability loss,percentage points,48.4665,49.832,-1.3654999999999973
+both,Controls active,d3,D3,24,60,waiting,Waiting time rise,minutes,74.2857,80.04008749003984,-5.754387490039832
+both,Controls active,d3d4d5,D3+D4+D5,24,60,waiting,Waiting time rise,minutes,72.54756610778443,102.61791624,-30.07035013221557
+both,Controls active,d4,D4,24,60,waiting,Waiting time rise,minutes,72.0,130.40001,-58.40001000000001
+both,Controls active,d4d6,D4+D6,24,60,waiting,Waiting time rise,minutes,136.55999400000002,168.79998,-32.23998599999999
+both,Controls active,d5,D5,24,60,waiting,Waiting time rise,minutes,85.65,97.280016,-11.630015999999998
+both,Controls active,d6,D6,24,60,waiting,Waiting time rise,minutes,73.62044144578313,150.40002,-76.77957855421688

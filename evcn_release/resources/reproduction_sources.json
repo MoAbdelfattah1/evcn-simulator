@@ -1,0 +1,73 @@
+{
+  "scope": "Portable selected configurations. Original source identities are retained; narrative annotations and the output destination are not scientific settings.",
+  "configuration_records": [
+    {
+      "configuration": "study_configs/reproduction/daily-outage-normal.json",
+      "recorded_config_sha256": "aa7e7e0a3782e55bfb6d3d604085b8582aa970cfabfbd5c107a8c2e48b8a846f",
+      "portable_config_sha256": "f47e61a5432228725f22fb98b4e6ca74c077beea0b25028e1b088bfab3649192",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-outage-outage.json",
+      "recorded_config_sha256": "ca898bda65821e08e71397020b2bb598b96607a74d300261f67538f3a0ca30cc",
+      "portable_config_sha256": "4ea00ff85915291ca8520e3686edad9f55d31c329b928c13448f669cdd320d7a",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-normal.json",
+      "recorded_config_sha256": "45540cc655af162fc27a83f9a9ec90fbfa88476bebd5e46767376932c7dacc6f",
+      "portable_config_sha256": "9f52c44ffd66a10478c27f426bd16f699c923fc81c2be354de7bc2faa1ca24e2",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-no-controls.json",
+      "recorded_config_sha256": "d28f7f850fbc24d9aa3430583d3a43aa4d979bc4824ccf8cd6259eb4a23da8e6",
+      "portable_config_sha256": "2a5377f02e6893c84d347bcbbdbfc7aa49bf89ad9743020993b373c3fe9ddaed",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-relay.json",
+      "recorded_config_sha256": "4b2e9bf1cfd487627aaee0e91d021f153d19b4c62b72c9e36c6c5ba6bef5f902",
+      "portable_config_sha256": "0bc456383ab50d019bc0cd118a618316291a35d4bb779a8ccc4c7e94821d114e",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-shedding.json",
+      "recorded_config_sha256": "e83f60d0531fa43d687f30f2e7e159f34e8d986da2510fb3a162f2f7a9b861ab",
+      "portable_config_sha256": "ad42b7bccdbe1796c7d0fa7855675d3b75cf08a270e10a392d19fa6970dbe102",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-both-controls.json",
+      "recorded_config_sha256": "0d5b514b38f85372d16f169cbfa208d1588d8513a2adbf614396c6354b39a904",
+      "portable_config_sha256": "dc51686ea53d23eaaedc9a1b88590e128343c8b86671a4901eca23c6c60b9843",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-partial-no-controls.json",
+      "recorded_config_sha256": "48c9491ebaebf1562394e48aa2bda8a17e7fb5a7a57f09a5738886385844b0fe",
+      "portable_config_sha256": "41cc0442383914ad2924a2a1dd79ef07bb47610e03e08692fc8d711da755d952",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    },
+    {
+      "configuration": "study_configs/reproduction/daily-controls-partial-both-controls.json",
+      "recorded_config_sha256": "f48290d67d91f683ee72b35b3596b3fd26a62badf8e8ccce3df85a150406634e",
+      "portable_config_sha256": "948aedca0eea3e847b3a8d653bb7b3ea2ae05ea2cce9e9c91c5294dd1043a886",
+      "changes": "Only results_dir is made relative and descriptive _doc annotations are omitted; scenario IDs, numerical values and scientific settings are preserved.",
+      "scientific_projection_equal": true
+    }
+  ],
+  "analysis": {
+    "outage_comparison": "Original peak and recovery functions, with explicit input-directory adapters. The reference function uses two rolling-median stages for recovery.",
+    "control_comparison": "Extracted aggregate, waiting and sustained recovery functions, with safe read-only input adapters. Normal and outage waiting statistics retain their different original definitions."
+  },
+  "input_binding_scope": "Four recorded input identities are required. Complete compatible network and source-table groups are still necessary; the four hashes alone do not certify auxiliary files."
+}

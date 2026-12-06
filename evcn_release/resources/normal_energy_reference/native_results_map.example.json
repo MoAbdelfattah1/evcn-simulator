@@ -1,0 +1,4 @@
+{
+  "stage": "native-normal-charging-energy",
+  "run_directory": "path/to/original-future-normal-run"
+}

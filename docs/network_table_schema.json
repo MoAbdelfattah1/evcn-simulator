@@ -1,0 +1,93 @@
+{
+  "scope": "Current six district prepared-cache contract; not a universal importer",
+  "units": {
+    "distance": "km",
+    "time": "h",
+    "capacity": "vehicles/h",
+    "speed": "km/h"
+  },
+  "tables": {
+    "all_pairs_shortest_paths.csv": {
+      "columns": [
+        "origin",
+        "destination",
+        "distance_km",
+        "travel_time_h"
+      ]
+    },
+    "district_centers.csv": {
+      "columns": [
+        "district_id",
+        "center_node",
+        "district_type",
+        "x",
+        "y",
+        "weighted_within_district_score"
+      ]
+    },
+    "district_links.csv": {
+      "columns": [
+        "init_node",
+        "term_node",
+        "district_id",
+        "district_type",
+        "length_km",
+        "free_flow_time_h",
+        "lanes",
+        "capacity_vph",
+        "total_capacity_vph",
+        "speed_limit_kmh",
+        "is_interdistrict",
+        "district_membership",
+        "bpr_alpha",
+        "bpr_beta"
+      ]
+    },
+    "district_nodes.csv": {
+      "columns": [
+        "node",
+        "district_id",
+        "districts",
+        "district_count",
+        "district_type",
+        "original_node",
+        "original_nodes",
+        "x",
+        "y",
+        "peak_load_mw",
+        "activity_weight",
+        "station_score",
+        "gateway_degree",
+        "is_shared_border",
+        "is_station",
+        "num_chargers",
+        "station_count",
+        "is_district_center"
+      ]
+    },
+    "district_shortest_paths.csv": {
+      "columns": [
+        "origin_district",
+        "destination_district",
+        "origin_center_node",
+        "destination_center_node",
+        "distance_km",
+        "travel_time_h"
+      ]
+    },
+    "district_stations.csv": {
+      "columns": [
+        "station_id",
+        "node",
+        "district_id",
+        "district_type",
+        "original_node",
+        "num_chargers",
+        "x",
+        "y",
+        "station_score",
+        "gateway_degree"
+      ]
+    }
+  }
+}

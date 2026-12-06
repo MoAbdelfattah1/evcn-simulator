@@ -1,0 +1,369 @@
+{
+  "scope": "Exact 40 original Berlin configurations and input and source bindings. Preparation and optional execution; the 40 runs were not rerun.",
+  "expected_original_source_fingerprint": "ce3d8a6cf59eacc60ad9321eedd61da7ff2b089cbae35debad269989a6f931eb",
+  "packaged_physical_model_tree_sha256": "8b524943e1a40054ef93cb720adfa043a951e7a06dec2c0cb27ab4d5c11501c6",
+  "configuration_bindings": [
+    {
+      "id": "BE__normal__s42",
+      "original_execution_start_sha256": "b91ac2acbd417a660f8c69093252334ebee35dd7b27a5f36f849065812daeca7",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-42.json",
+      "packaged_configuration_sha256": "bfa06e98793f14fb018dad3965c8045d346c41a647de55a5c5c8738fe5a44c78",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s42",
+      "original_execution_start_sha256": "a42768308e28f910739926118483d731eb79b3a00349286b97b648d5f6e277e6",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-42.json",
+      "packaged_configuration_sha256": "a7ceb062aeae65e386ccd9d2557517c8a2dd873168ff9fbbc2e15ec5beaa4e45",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s42",
+      "original_execution_start_sha256": "85cbb872e191715d8f25e2b2615e4476e19de948069ad940d05f008fe642a762",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-42.json",
+      "packaged_configuration_sha256": "ff81ab7e97b069654a8b89b033aacbb9205c3827ec3d016a315e28f15cd1a16c",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s42",
+      "original_execution_start_sha256": "99046926af78fa0f5695f2354116e115e99b3ff30d8f5759f611837eec273585",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-42.json",
+      "packaged_configuration_sha256": "8f399441c6b2c9caf53c1ac1c63fbf5656cceead136b91eeb39a135aff22ba17",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s100042",
+      "original_execution_start_sha256": "86b8f7e898853646a57654f4dbb98fe8b98fa4ac10ea2bd357391fdc88b56e37",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-100042.json",
+      "packaged_configuration_sha256": "71b1ab48830d2e49ca1a9fcd26a9550c8eae9bcf07d57b421f6d15aa8d1321cc",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s100042",
+      "original_execution_start_sha256": "b7c6269c12ceab6a1bea3956b0bb7ef7b4ef74e89981d12468f067ce8f1220ab",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-100042.json",
+      "packaged_configuration_sha256": "2b60ec29170c2cdbc5162a8ddb083146b7aa0c6fd44b075b43708188f2bf0f98",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s100042",
+      "original_execution_start_sha256": "cd07998e892d4e5ffa43b12271cb60fc0aafd191fa615597e0c13a744ac1c85b",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-100042.json",
+      "packaged_configuration_sha256": "ccbf00192c1edac5831e4ab40cede50c48451b0df02403f2022470f9153eea01",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s100042",
+      "original_execution_start_sha256": "71e80e34e30acb9ebf57b653f1357f84903173efc53e567ef9f9eef235e6717c",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-100042.json",
+      "packaged_configuration_sha256": "076e694ab68dbe218672677eedf45b0282cbc62c7d3ae664ad58097c3ea2fe5e",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s200042",
+      "original_execution_start_sha256": "86b25b42e02ce79f651f57a425c39428dbf7a64a6abb99a62fc470d03cf636db",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-200042.json",
+      "packaged_configuration_sha256": "d78d9c815845138d3320a9a4cf21234d75e04b0fd1e6067b26aae35511557bde",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s200042",
+      "original_execution_start_sha256": "d7cc2218791a858ee37ddc2b119f1c15029eb21c9eed7d55e515593c3e45d600",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-200042.json",
+      "packaged_configuration_sha256": "37ffd20ea52ee61513ea8005b808846a151e54012d460f1695c43b5baadfbb2e",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s200042",
+      "original_execution_start_sha256": "88ba8c8ddb69d1428c0e774d83d018099bdb14c5f5a367caec699c7cdb1ad9f2",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-200042.json",
+      "packaged_configuration_sha256": "109490a02070d24eadca2e158097ea59893e1db448eaa80da220545646ad5ded",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s200042",
+      "original_execution_start_sha256": "4e267b145aa820c70b3e3cb83beebcf8c706caf4908b31b928d0a82f76a3fff3",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-200042.json",
+      "packaged_configuration_sha256": "0a41f175d5f6692a2d6a1b8c4dc1645b0975a448d171c746c772b9e90b73563c",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s300042",
+      "original_execution_start_sha256": "68f6d9385b6f553999fbac744b9b301ae56cc5368a7123b26a420d1937947b9c",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-300042.json",
+      "packaged_configuration_sha256": "0e47a5ca2ec002bb6d90a148bfeaebe710914d831d4fb6cc02fe7c41b8b16653",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s300042",
+      "original_execution_start_sha256": "731d339b2ddd88e4896b08caa5ebb4abcfc40fbc6833c18deab2b461f487e155",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-300042.json",
+      "packaged_configuration_sha256": "84d21179a42600222fc2529241dd747a04d425c7f69e9a338abcca05fee564b8",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s300042",
+      "original_execution_start_sha256": "d75c962457a4c7e772eb4ee0bd28d6e9aad3763fb00157865a0f4db0db61a440",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-300042.json",
+      "packaged_configuration_sha256": "cd45b87c1f7fc3b75ca76ea60d327b9436d25779c92fa23e63c186c1843d1cbf",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s300042",
+      "original_execution_start_sha256": "160c5cac1aa41221dcbec236dd0a2eda75ececf0cd8b25c73cb963aac12d640d",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-300042.json",
+      "packaged_configuration_sha256": "4dca9404dfbffa50061d8890bbc01dcfcf284d8344ba2a0b975ef482fda0cf9d",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s400042",
+      "original_execution_start_sha256": "4ef3a60a50d6efcdc7d9745895e422a27d0ef8b6246ae116c95c67e826e5b4d6",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-400042.json",
+      "packaged_configuration_sha256": "511b37136bf17fd10ed08d5ee8c4e8c4881a7efc8876e6795b9eeeab1d30bbf8",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s400042",
+      "original_execution_start_sha256": "5bcbea536c3d6ed628207544022856a51221f8d755bf6246b3f80d1a2cb19c4f",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-400042.json",
+      "packaged_configuration_sha256": "5d47ab273199b782de16120783897b25ccabe1c0bc36a0997149659aa2f9963e",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s400042",
+      "original_execution_start_sha256": "a31da9529a68c5a322c8d032006cd0cb7693e3f0882c8cb5de16ea1cce12204c",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-400042.json",
+      "packaged_configuration_sha256": "40394eb68b4c8723f0cf46fc8bd66edfbd91b1efa6cc1a2b164054663015b5db",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s400042",
+      "original_execution_start_sha256": "7c055350d4241c5bdfa353a73685cde96abd59185a1fa869bfe7e49e3b04e9f2",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-400042.json",
+      "packaged_configuration_sha256": "7cce7de86308417c93c61ae65cfd03076700d9252cec3db96bf93c13ee43a735",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s500042",
+      "original_execution_start_sha256": "51fa922caf7a01e713864c2c2cd52018e205403fb7973d9385efe25e6441341a",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-500042.json",
+      "packaged_configuration_sha256": "9f5cc20817b469f7f8bdeb6aac1636da15c489fd278288d7e5cf09b5c1aef375",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s500042",
+      "original_execution_start_sha256": "3f0acd52dca1ddb2fa8a0e2ebcbfef48d02de4183145c5b7be27ffc6d02ffc98",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-500042.json",
+      "packaged_configuration_sha256": "61dfc811fadb8cd176b8b6f5f93e29e6959c48af2f920bd393202b0c28ae95e4",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s500042",
+      "original_execution_start_sha256": "21b55ed905ec477251bccd23c7264f8b00e9569127a632bfc4ae6befb6697846",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-500042.json",
+      "packaged_configuration_sha256": "2a97e9fc5582ecc1c7d36ec08873df484d9b6c76666c20333877e22b0f107815",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s500042",
+      "original_execution_start_sha256": "9abca8a09c6b850a4c92e91abcbfa59171302c06e4ad386acd165bc80b1091db",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-500042.json",
+      "packaged_configuration_sha256": "909eb969386d64f9d0cd788149f0e7d362084ac35b609012c94b1ede5307e08c",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s600042",
+      "original_execution_start_sha256": "0f86db7a7415a7cca5a528d04ef1971df367d87ccf419eee4e02fcc09386f76b",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-600042.json",
+      "packaged_configuration_sha256": "0a7cbb8e6076d0fad5e547c13866e3653e9b97dc897efa6b4ac14191492f5546",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s600042",
+      "original_execution_start_sha256": "588362d6e56ccec9b68379003c76013a534fd808b4779631b12b760f51065d49",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-600042.json",
+      "packaged_configuration_sha256": "c4e03e344da5e83c1ec60cc9486773645cd17efa8b2ccabcda76478a3c8b9793",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s600042",
+      "original_execution_start_sha256": "066603ab654522cdc5b15bf62cde226eda3c17fec17f70ef84176d0c38c324b5",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-600042.json",
+      "packaged_configuration_sha256": "fe7e91f9c27ef5deb42ff994d55aea04b252e95e418c61e298e99a555eb724e1",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s600042",
+      "original_execution_start_sha256": "5a4cdc00274c006341cd043839571a422e59fe588407aafd1e45ae474afb6082",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-600042.json",
+      "packaged_configuration_sha256": "f4d1beb4887cf0711e63ee92700c29ed4cbab21a046123051a01d1cf2e16300f",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s700042",
+      "original_execution_start_sha256": "3c3c8af6a0389f27d1334ac4107d21a914ff4a842bba6d14009f6cbd9ecaa3e7",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-700042.json",
+      "packaged_configuration_sha256": "bf8d433aab1ed842bb3f83f4d712ba3e2eb23d55913f4aeb381e1177493bfcaf",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s700042",
+      "original_execution_start_sha256": "d57635cd0d71cdfff74465abdb8e8aeae8dc8e1db9f7f79f9b41de0485456e0a",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-700042.json",
+      "packaged_configuration_sha256": "e6a0a8a2ad5e5e015cecfb6aeb2702fffaa73c84859201e1be29eb5cb4f656a8",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s700042",
+      "original_execution_start_sha256": "1a9c03db44c9600d472ee8ee2812bf8d748dc020e9b5ed106b02cd2daf27910d",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-700042.json",
+      "packaged_configuration_sha256": "4b16b4776268c721b139f85da16cc076ff1d032216e4f866997ee8aec10bd6a9",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s700042",
+      "original_execution_start_sha256": "a4b6e608f40e65473db22ff3c1ebdf0903d9ef1170216d9c1de25980f39d44ff",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-700042.json",
+      "packaged_configuration_sha256": "1b1102fae8a58a35ceb75baf38d381d1eecedf89eaad2871fb22227e9f0648c3",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s800042",
+      "original_execution_start_sha256": "9372d5bb1579f4b35edffe4696999f697ea3399e89cc4ca3c14783d6d09f963b",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-800042.json",
+      "packaged_configuration_sha256": "168fbd22f8751ae1d7e9e86ca642a9d41224810d76414dc7d522ad9ee34e06fa",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s800042",
+      "original_execution_start_sha256": "ab00de3ddc5a0ad9ebb5623530f593978e1d125357b86da69506edc3cf7db755",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-800042.json",
+      "packaged_configuration_sha256": "a389745f09c592e763595aba339233d0ef0c2ebb8d73741274f3a187c7973048",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s800042",
+      "original_execution_start_sha256": "4e37b6a3759d1bbd8e1f89ba2ed9509dc4e252231acd37906eb2194afd510f91",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-800042.json",
+      "packaged_configuration_sha256": "49b5e9c19d61db98df52cd92784a81b0aded6d461a4fdda129898835bd0ee68e",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s800042",
+      "original_execution_start_sha256": "85b2f440aa93d6600a2c31a233481b76705f25fe404adcc01e420cebc43e2585",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-800042.json",
+      "packaged_configuration_sha256": "1656079e5dec23b20251c3bc1f3f078de5d3bfdc7039f1b31267db997fce0af3",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__normal__s900042",
+      "original_execution_start_sha256": "42da0f84a8c388930b96336f152a8d4a6c1620b32ccff752bb77a4dbabb02988",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/normal-900042.json",
+      "packaged_configuration_sha256": "610917a25540f8d2b9948b0888a94f375c661e891ada67252b19739e498f454a",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_none__s900042",
+      "original_execution_start_sha256": "6ab52ebd3c13647c56f5c1671425262a8a3e2096b034af66f3578b53425ac86f",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/routine-900042.json",
+      "packaged_configuration_sha256": "22881b6db8e77854a649c24b0f2fc2d8ec2650cc2efd7b4e2d96dd4e533ec7ab",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_het__s900042",
+      "original_execution_start_sha256": "11e73b7c3c2fc81f9fd91e633ffcd7a1d65d9e5c07b741ebcd6b6ce3d01cb3df",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/mixed-900042.json",
+      "packaged_configuration_sha256": "c29b75773a5dda28c09a6eda109916f49786cf524d2a0acbeb5af1d6388df9e0",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    },
+    {
+      "id": "BE__koep_uniform__s900042",
+      "original_execution_start_sha256": "04f5727ec5c8c8c91be5bdbfaf01ba38628bb775581e7287b2548f021c5ddb8a",
+      "packaged_configuration": "study_configs/reproduction/berlin_response_means/precautionary-900042.json",
+      "packaged_configuration_sha256": "811be205141af8e8ea3e7dbf844b964161115506f3e21b21bdb3949057075379",
+      "effective_settings_identity_equal": true,
+      "source_manifest_equal_across_all40": true,
+      "input_hash_manifest_equal_across_all40": true
+    }
+  ],
+  "all40_original_engine_manifests_identical": true,
+  "all40_original_input_manifests_identical": true
+}

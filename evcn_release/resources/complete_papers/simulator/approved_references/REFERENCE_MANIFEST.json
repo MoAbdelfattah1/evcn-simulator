@@ -1,0 +1,25 @@
+{
+  "policy": "Only verification reads these files, after calculations finish. No reference is an input to reproduce.py.",
+  "files": [
+    {
+      "source": "<original_project_folder>/WORKING_COPIES_20261125_014203/SIMULATOR_PAPER_CURRENT/20261125_v011_outage_wording/source/tables/table1_outage.tex",
+      "path": "approved_references/table3.tex",
+      "sha256": "fd7a2ba49305799c19ea098671537436a5e074236667ac7e808e893a045d699f"
+    },
+    {
+      "source": "<original_archive_drive>/W20_NORMAL_MC_20261114_engine-1.1.0.dev44+gridfix34variants1/review_vs_dev44_gridfix34/analysis/w20_vs_dev44_vs_gridfix34.csv",
+      "path": "approved_references/w20_vs_dev44_vs_gridfix34.csv",
+      "sha256": "8eac06bcb3c1685518396ed5c1a836ccf92037dc3b6596fa4d64f6d6a7e11aa6"
+    },
+    {
+      "source": "<original_archive_drive>/W20_NORMAL_MC_20261114_engine-1.1.0.dev44+gridfix34variants1/review_vs_dev44_gridfix34/analysis/replication_metrics_w20.csv",
+      "path": "approved_references/replication_metrics_w20.csv",
+      "sha256": "227c90a0944c064556f0d165a7b1151d680e60379c548d55e9b22742917ca824"
+    },
+    {
+      "source": "<original_archive_drive>/W20_NORMAL_MC_20261114_engine-1.1.0.dev44+gridfix34variants1/review_vs_dev44_gridfix34/analysis/daily_w20.csv",
+      "path": "approved_references/daily_w20.csv",
+      "sha256": "1952836d7e00ec7b35729a96ba2ba459a4e3ec2ceb4b39ad071ac2d0540a58f9"
+    }
+  ]
+}

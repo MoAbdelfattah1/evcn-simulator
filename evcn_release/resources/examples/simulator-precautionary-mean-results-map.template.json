@@ -1,0 +1,102 @@
+{
+  "normal-42": {
+    "raw": "/path/to/normal-42/raw",
+    "records": "/path/to/normal-42/derived_results",
+    "grid_replay": "/path/to/normal-42/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-42": {
+    "raw": "/path/to/precautionary-42/raw",
+    "records": "/path/to/precautionary-42/derived_results",
+    "grid_replay": "/path/to/precautionary-42/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-100042": {
+    "raw": "/path/to/normal-100042/raw",
+    "records": "/path/to/normal-100042/derived_results",
+    "grid_replay": "/path/to/normal-100042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-100042": {
+    "raw": "/path/to/precautionary-100042/raw",
+    "records": "/path/to/precautionary-100042/derived_results",
+    "grid_replay": "/path/to/precautionary-100042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-200042": {
+    "raw": "/path/to/normal-200042/raw",
+    "records": "/path/to/normal-200042/derived_results",
+    "grid_replay": "/path/to/normal-200042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-200042": {
+    "raw": "/path/to/precautionary-200042/raw",
+    "records": "/path/to/precautionary-200042/derived_results",
+    "grid_replay": "/path/to/precautionary-200042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-300042": {
+    "raw": "/path/to/normal-300042/raw",
+    "records": "/path/to/normal-300042/derived_results",
+    "grid_replay": "/path/to/normal-300042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-300042": {
+    "raw": "/path/to/precautionary-300042/raw",
+    "records": "/path/to/precautionary-300042/derived_results",
+    "grid_replay": "/path/to/precautionary-300042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-400042": {
+    "raw": "/path/to/normal-400042/raw",
+    "records": "/path/to/normal-400042/derived_results",
+    "grid_replay": "/path/to/normal-400042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-400042": {
+    "raw": "/path/to/precautionary-400042/raw",
+    "records": "/path/to/precautionary-400042/derived_results",
+    "grid_replay": "/path/to/precautionary-400042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-500042": {
+    "raw": "/path/to/normal-500042/raw",
+    "records": "/path/to/normal-500042/derived_results",
+    "grid_replay": "/path/to/normal-500042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-500042": {
+    "raw": "/path/to/precautionary-500042/raw",
+    "records": "/path/to/precautionary-500042/derived_results",
+    "grid_replay": "/path/to/precautionary-500042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-600042": {
+    "raw": "/path/to/normal-600042/raw",
+    "records": "/path/to/normal-600042/derived_results",
+    "grid_replay": "/path/to/normal-600042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-600042": {
+    "raw": "/path/to/precautionary-600042/raw",
+    "records": "/path/to/precautionary-600042/derived_results",
+    "grid_replay": "/path/to/precautionary-600042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-700042": {
+    "raw": "/path/to/normal-700042/raw",
+    "records": "/path/to/normal-700042/derived_results",
+    "grid_replay": "/path/to/normal-700042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-700042": {
+    "raw": "/path/to/precautionary-700042/raw",
+    "records": "/path/to/precautionary-700042/derived_results",
+    "grid_replay": "/path/to/precautionary-700042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-800042": {
+    "raw": "/path/to/normal-800042/raw",
+    "records": "/path/to/normal-800042/derived_results",
+    "grid_replay": "/path/to/normal-800042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-800042": {
+    "raw": "/path/to/precautionary-800042/raw",
+    "records": "/path/to/precautionary-800042/derived_results",
+    "grid_replay": "/path/to/precautionary-800042/isolated_grid/district_steps.csv.gz"
+  },
+  "normal-900042": {
+    "raw": "/path/to/normal-900042/raw",
+    "records": "/path/to/normal-900042/derived_results",
+    "grid_replay": "/path/to/normal-900042/isolated_grid/district_steps.csv.gz"
+  },
+  "precautionary-900042": {
+    "raw": "/path/to/precautionary-900042/raw",
+    "records": "/path/to/precautionary-900042/derived_results",
+    "grid_replay": "/path/to/precautionary-900042/isolated_grid/district_steps.csv.gz"
+  }
+}

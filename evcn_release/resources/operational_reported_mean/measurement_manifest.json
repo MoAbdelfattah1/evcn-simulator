@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "stage": "original_per_condition_measurements_to_reported_aggregate",
+  "scope": "Operational Response Table 3, 24-hour outages, 60% versus same-setting 100% charging, five seeds and six outage locations; both grid controls and neither control",
+  "measurement_inputs": [
+    {
+      "file": "seed42_paired_measurements_24h_60.csv",
+      "sha256": "7212445e01c8ba431e3e84f9850418310217b0c1b7cc6b890b4357b38ffa3de9",
+      "rows": 48,
+      "original_file": "partial_charging_effects_sustained_with_36_60.csv",
+      "original_sha256": "aee77f4a73612daca858284f47f85169facce1bf73bc4b4788a247466d0e5fb9"
+    },
+    {
+      "file": "own_normal_four_seeds_24h_60_100.csv",
+      "sha256": "55f563c3a889824714d6118d56f7bdefd2132eba80f77d8d138819d75c040f9b",
+      "rows": 96,
+      "original_file": "seed_runs_measures_own_normal.csv",
+      "original_sha256": "1fa583c93349f303768d205a3319c1eb200d42bada2d2342c52b4a6007621a87"
+    }
+  ],
+  "seeds": [
+    42,
+    100042,
+    200042,
+    300042,
+    400042
+  ],
+  "locations": [
+    "D3",
+    "D4",
+    "D5",
+    "D6",
+    "D4+D6",
+    "D3+D4+D5"
+  ],
+  "run_condition_count": 120,
+  "original_measurement_rows": 144,
+  "seed42_units": "Stored reliability loss in percentage points; difference is negated then divided by 100. Other later-seed reliability measurements are signed fractions. Original stored precision is preserved.",
+  "arithmetic": {
+    "selection_thresholds": {
+      "ufi": 10.0,
+      "rconn": 0.01,
+      "wt": 2.0,
+      "ufr": 2.0
+    },
+    "selection_epsilon": 1e-09,
+    "display_gate_epsilon": 1e-12,
+    "decimal_places": {
+      "ufi": 0,
+      "rconn": 2,
+      "wt": 0,
+      "ufr": 1
+    },
+    "recovery_pairing": "half-up each absolute recovery to 0.5 hour before subtraction",
+    "seed_cell": "mean only over six-location changes selected by the original better/worse rule; original rounded threshold dash becomes zero for the outer seed mean",
+    "outer_mean": "arithmetic mean of all five selected seed cells; missing seed is an error in this example"
+  },
+  "calculation_sources": [
+    {
+      "function": "half_up",
+      "source": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/d56.py",
+      "source_sha256": "585a727817fca5282ef1e6baee46d0930e7df0dc07d3cfce51ea119b053d1d38",
+      "source_first_line": 50,
+      "source_last_line": 53,
+      "function_ast_sha256": "3d2101b9ea51ee6cfb26a4e075aae03970783bb68b80f033d0006e1393743af5"
+    },
+    {
+      "function": "r05",
+      "source": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/d56.py",
+      "source_sha256": "585a727817fca5282ef1e6baee46d0930e7df0dc07d3cfce51ea119b053d1d38",
+      "source_first_line": 60,
+      "source_last_line": 61,
+      "function_ast_sha256": "b78a1752ac46f23d8926ed52a4e4a34883c53d59ae1eb22480ed1387ea54848a"
+    },
+    {
+      "function": "fmt_tex",
+      "source": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/d56.py",
+      "source_sha256": "585a727817fca5282ef1e6baee46d0930e7df0dc07d3cfce51ea119b053d1d38",
+      "source_first_line": 68,
+      "source_last_line": 74,
+      "function_ast_sha256": "bd666f5edfe92c3f7cf700013a98f81de885a19cde5d5e3672e0afc58b8dddf5"
+    },
+    {
+      "function": "worse",
+      "source": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part2_43.py",
+      "source_sha256": "9ab992a196dd8597c2c02f7d18e41c11c7921ed6e40001fa6952ac2dc8afdf5d",
+      "source_first_line": 83,
+      "source_last_line": 84,
+      "function_ast_sha256": "dfaad8c8bd1d97b25afba7681633949a66c5c7958d96045f3fb5330f9a7fc498"
+    },
+    {
+      "function": "better",
+      "source": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part2_43.py",
+      "source_sha256": "9ab992a196dd8597c2c02f7d18e41c11c7921ed6e40001fa6952ac2dc8afdf5d",
+      "source_first_line": 87,
+      "source_last_line": 88,
+      "function_ast_sha256": "4a96c06e343aeb16357a9760b76e6ef360fc44eb174d21ef7c6f8a158eecd806"
+    },
+    {
+      "function": "pcell",
+      "source": "72_seed_options_20261008/code/seeds72.py",
+      "source_sha256": "1ff13acb26e09e1681317a158bbf87ef5f661b3aa65b69f4735b4b2a5301e923",
+      "source_first_line": 156,
+      "source_last_line": 170,
+      "function_ast_sha256": "13666cd792039a71cd043c45d49581aca424b31bba789048b52360a29e623c29"
+    },
+    {
+      "function": "tfac",
+      "source": "80_own_seed_normal_20261012/code/opts80.py",
+      "source_sha256": "b264a6a4f0e28c37075a5c20cc5a2da708f7576051e0c1ae11d7ddb01d8d3bd9",
+      "source_first_line": 49,
+      "source_last_line": 50,
+      "function_ast_sha256": "631321aaafe2a2a894230e5c6954e8b4f4d0447982deac8ed7d4a85b21f28bed"
+    },
+    {
+      "function": "t2_seed",
+      "source": "80_own_seed_normal_20261012/code/opts80.py",
+      "source_sha256": "b264a6a4f0e28c37075a5c20cc5a2da708f7576051e0c1ae11d7ddb01d8d3bd9",
+      "source_first_line": 66,
+      "source_last_line": 71,
+      "function_ast_sha256": "7f9b9ca3e8870b9f5461f831c04bd9264246e8c5c94d559b63271bd1c6391df6"
+    },
+    {
+      "function": "summ",
+      "source": "80_own_seed_normal_20261012/code/opts80.py",
+      "source_sha256": "b264a6a4f0e28c37075a5c20cc5a2da708f7576051e0c1ae11d7ddb01d8d3bd9",
+      "source_first_line": 74,
+      "source_last_line": 80,
+      "function_ast_sha256": "1ab90b6fafd6aca6b9ac372a5ad0cbdadcd1d520a999fd6f3223d9ef34dd9b58"
+    },
+    {
+      "function": "is_dash",
+      "source": "72_seed_options_20261008/code/exhibits72.py",
+      "source_sha256": "4a8e9e7eb6acee0fb152e1000f9b18ac19a13f08282e052bd3bd03c6cf367618",
+      "source_first_line": 44,
+      "source_last_line": 45,
+      "function_ast_sha256": "997d08423c854fbb47d9ae0f3394add09d5a912350013668d8c61f34ecb04ad4"
+    },
+    {
+      "function": "pfmt",
+      "source": "74_five_seed_results_20261008/code/b2h76.py",
+      "source_sha256": "85d8ab5306f6a37283996f49d1f84b48ecbf3c2f5cc15273d0c75a590fb7cb3e",
+      "source_first_line": 107,
+      "source_last_line": 108,
+      "function_ast_sha256": "40997ba76179a6de468d8efe1b653c6e3874abc360e8ccf7a9c9dc4a74a9ec1e"
+    }
+  ],
+  "fresh_ensemble_preparation_supported": false,
+  "raw_ensemble_remeasurement_supported": false,
+  "scope_note": "This entry point recalculates the original aggregate from retained per-condition measurements. The companion execution example prepares or runs all selected source-specific conditions and reconstructs this input stage from matching raw outputs. Neither entry point claims a full fresh ensemble run merely from passing an analysis or preparation check.",
+  "run_source_bindings": "run_source_bindings.json",
+  "run_source_bindings_sha256": "f155aadd3ce0d3dc191ab564b7652cca6de1f21a0153c3768fc3154683671e14",
+  "source_binding_summary": {
+    "conditions": 120,
+    "recorded_configuration_and_metadata_bound": 114,
+    "identity_gate_failures": [],
+    "complete_fresh_ensemble_preparation_supported": false,
+    "raw_remeasurement_supported_by_reported_mean_command": false,
+    "measurement_stage_recalculation_supported": true,
+    "runtime_rule": "Recorded source family is retained per condition. No newer engine substitutes for a historical source. Existing setup parity is inherited from separately verified source inventories; a matching label is not a per-run source digest.",
+    "seed42_reference_note": "These six inputs preserve the published per-location precision used by the original paired-measurement stage. The companion execution manifest now identifies their original raw/configuration records and reconstructs all24 values from the original raw records before applying that precision.",
+    "entry_point_scope": "Retained original measurement stage to table calculation only",
+    "companion_complete_execution_example": "daily-operational-reported-execution",
+    "companion_raw_binding_manifest": "../operational_reported_execution/ensemble.json",
+    "published_stage_entries": [
+      {
+        "case_id": "tipping_ref_d3_h0240",
+        "status": "original published per-location reference stage; not a unique raw/config binding"
+      },
+      {
+        "case_id": "tipping_ref_d4_h0240",
+        "status": "original published per-location reference stage; not a unique raw/config binding"
+      },
+      {
+        "case_id": "tipping_ref_d5_h0240",
+        "status": "original published per-location reference stage; not a unique raw/config binding"
+      },
+      {
+        "case_id": "tipping_ref_d6_h0240",
+        "status": "original published per-location reference stage; not a unique raw/config binding"
+      },
+      {
+        "case_id": "tipping_ref_d4d6_h0240",
+        "status": "original published per-location reference stage; not a unique raw/config binding"
+      },
+      {
+        "case_id": "tipping_ref_d3d4d5_h0240",
+        "status": "original published per-location reference stage; not a unique raw/config binding"
+      }
+    ]
+  },
+  "companion_execution_example": "daily-operational-reported-execution",
+  "companion_execution_manifest": "../operational_reported_execution/ensemble.json"
+}

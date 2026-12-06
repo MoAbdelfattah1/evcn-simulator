@@ -1,0 +1,77 @@
+{
+  "upload_type": "software",
+  "title": "EVCN-Simulator: An Agent Based Simulator for Electric Vehicle Charging Networks under Power Outages",
+  "description": "<p>EVCN-Simulator is an agent based simulator of electric vehicle charging networks in normal operation and during power outages. It follows individual drivers through their daily activities and charging decisions at home, at work and at public stations, carries battery states across successive days, queues vehicles at chargers and passes the charging demand to power flow calculations of the electrical network. Users can study driver service, station use, voltage and thermal loading together.</p>\n<p>This record contains the source code, documentation and tests, example settings for a six district case and for Berlin, a dashboard that shows the results of both cases in a web browser without installation, and commands that recalculate the study results from the two case datasets without rerunning the simulations. The software contains no input data. The case data are in two separate records: the six district dataset (<a href=\"https://doi.org/10.5281/zenodo.24664742\">https://doi.org/10.5281/zenodo.24664742</a>) and the Berlin dataset (<a href=\"https://doi.org/10.5281/zenodo.24664744\">https://doi.org/10.5281/zenodo.24664744</a>). The Supporting Data document (<a href=\"https://doi.org/10.14279/depositonce-27050\">https://doi.org/10.14279/depositonce-27050</a>) describes the inputs, assumptions and settings of both cases.</p>\n<p>To start, unpack <code>evcn-simulator-source.zip</code> and, with Python 3.11, run <code>python3.11 -m venv .venv</code>, <code>source .venv/bin/activate</code>, <code>python -m pip install .</code> and <code>evcn profiles</code>. These commands need no input data. Open <code>evcn_dashboard/index.html</code> to view the results. <code>README.md</code> describes every command.</p>\n<p>Bundled third party components keep their own licences: Plotly.js (MIT) and Leaflet (BSD 2-Clause). Development repository: <a href=\"https://github.com/MoAbdelfattah1/evcn-simulator\">https://github.com/MoAbdelfattah1/evcn-simulator</a>.</p>\n<p>Please cite this software as: Mohamed Abdelfattah (2026). EVCN-Simulator: An Agent Based Simulator for Electric Vehicle Charging Networks under Power Outages. Version 1.0.0. Zenodo. <a href=\"https://doi.org/10.5281/zenodo.24664738\">https://doi.org/10.5281/zenodo.24664738</a>.</p>\n<p>Please also cite the dataset version you used and the Supporting Data document: Mohamed Abdelfattah (2026). Electric Vehicle Charging Networks under Power Outages: Supporting Data for Coupled Traffic, Charging and Power Grid Simulation. DepositOnce. <a href=\"https://doi.org/10.14279/depositonce-27050\">https://doi.org/10.14279/depositonce-27050</a>.</p>",
+  "creators": [
+    {
+      "name": "Abdelfattah, Mohamed",
+      "affiliation": "Technische Universität Berlin",
+      "orcid": "0009-0007-9188-9923"
+    }
+  ],
+  "access_right": "open",
+  "license": "gpl-3.0-or-later",
+  "keywords": [
+    "electric vehicles",
+    "charging networks",
+    "charging infrastructure",
+    "power outages",
+    "agent based simulation",
+    "power flow",
+    "pandapower",
+    "resilience",
+    "Python"
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.24664742",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "relation": "isSupplementedBy",
+      "identifier": "10.5281/zenodo.24664744",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "10.14279/depositonce-27050",
+      "scheme": "doi",
+      "resource_type": "publication-report"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "10.14279/depositonce-27051",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "10.14279/depositonce-27052",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "10.14279/depositonce-27053",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "relation": "isRequiredBy",
+      "identifier": "10.5281/zenodo.24664740",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/MoAbdelfattah1/evcn-simulator",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+\begin{table}[H]
+\centering
+\setstretch{1}
+\caption{\textbf{Change in utilisation, driver service and the grid during and after a power outage, by driver response.} The three driver responses are defined in Section~\ref{sec:driver_response}. For utilisation factor, connection reliability and waiting time, values give the maximum of the mean of 10 random replications, calculated at each time step. We average the change from the matched normal run over the replications and report the largest deterioration between the outage onset and 48 hours after power returns, in the districts that keep power for the six district case and pooled over the 13 planning areas surrounding the outage for Berlin. Positive changes mean deterioration, except for connection reliability, where negative changes indicate deterioration. Bold marks the largest deterioration in each row.}
+\label{tab:outage_overview}
+\vspace{1pt}
+\begingroup
+\setstretch{1}
+\fontsize{7.4pt}{8.5pt}\selectfont
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.92}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+\multicolumn{4}{c}{\textbf{Six district case: districts that keep power}}\\
+\cmidrule(lr){1-4}
+\textbf{Indicator} & \shortstack[c]{\textbf{Routine}\\\textbf{behaviour}} & \shortstack[c]{\textbf{Mixed}\\\textbf{response}} & \shortstack[c]{\textbf{Precautionary}\\\textbf{response}}\\
+\midrule
+Utilisation factor increase (\%) & @@six_district_uf_none@@ & @@six_district_uf_het@@ & \textbf{@@six_district_uf_uniform@@}\\
+$\Delta$ Connection reliability drop & @@six_district_rel_none@@ & @@six_district_rel_het@@ & \textbf{@@six_district_rel_uniform@@}\\
+Waiting time rise (min) & @@six_district_wt_none@@ & @@six_district_wt_het@@ & \textbf{@@six_district_wt_uniform@@}\\
+Nodal voltage deviation rise (p.u.) & @@six_district_nvd_none@@ & @@six_district_nvd_het@@ & \textbf{@@six_district_nvd_uniform@@}\\
+Thermal loading ratio change & @@six_district_tlr_none@@ & @@six_district_tlr_het@@ & \textbf{@@six_district_tlr_uniform@@}\\
+\midrule
+\multicolumn{4}{c}{\textbf{Berlin: planning areas surrounding the outage}}\\
+\cmidrule(lr){1-4}
+\textbf{Indicator} & \shortstack[c]{\textbf{Routine}\\\textbf{behaviour}} & \shortstack[c]{\textbf{Mixed}\\\textbf{response}} & \shortstack[c]{\textbf{Precautionary}\\\textbf{response}}\\
+\midrule
+Utilisation factor increase (\%) & @@berlin_uf_none@@ & @@berlin_uf_het@@ & \textbf{@@berlin_uf_uniform@@}\\
+$\Delta$ Connection reliability drop & @@berlin_rel_none@@ & @@berlin_rel_het@@ & \textbf{@@berlin_rel_uniform@@}\\
+Waiting time rise (min) & @@berlin_wt_none@@ & @@berlin_wt_het@@ & \textbf{@@berlin_wt_uniform@@}\\
+Nodal voltage deviation rise (p.u.) & @@berlin_nvd_none@@ & @@berlin_nvd_het@@ & \textbf{@@berlin_nvd_uniform@@}\\
+Thermal loading ratio change & @@berlin_tlr_none@@ & @@berlin_tlr_het@@ & @@berlin_tlr_uniform@@\\
+\bottomrule
+\end{tabular*}
+\endgroup
+\end{table}

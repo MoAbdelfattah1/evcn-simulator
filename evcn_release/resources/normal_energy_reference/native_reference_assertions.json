@@ -1,0 +1,5 @@
+{
+  "selected_nine_rows_csv_sha256": "f749cf261b63509436edc8226dcadcfcdae6933e29ee6e4d9857e19a6c5cd60e",
+  "original_full_observations_sha256": "ce6168a32c746fee7fa4c6e95d3c9256b7a4014a12725e7d5550bad8af5e5a79",
+  "scope": "Original nine future-normal CSV rows, including header, newline, column order and original decimal serialization. Read only after native calculation."
+}

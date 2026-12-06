@@ -1,0 +1,377 @@
+{
+  "s100042-d3-c60-on": {
+    "raw": "/path/to/s100042-d3-c60-on/raw_results"
+  },
+  "s100042-d3-c60-off": {
+    "raw": "/path/to/s100042-d3-c60-off/raw_results"
+  },
+  "s100042-d3d4d5-c60-on": {
+    "raw": "/path/to/s100042-d3d4d5-c60-on/raw_results"
+  },
+  "s100042-d3d4d5-c60-off": {
+    "raw": "/path/to/s100042-d3d4d5-c60-off/raw_results"
+  },
+  "s100042-d4-c60-on": {
+    "raw": "/path/to/s100042-d4-c60-on/raw_results"
+  },
+  "s100042-d4-c60-off": {
+    "raw": "/path/to/s100042-d4-c60-off/raw_results"
+  },
+  "s100042-d4d6-c60-on": {
+    "raw": "/path/to/s100042-d4d6-c60-on/raw_results"
+  },
+  "s100042-d4d6-c60-off": {
+    "raw": "/path/to/s100042-d4d6-c60-off/raw_results"
+  },
+  "s100042-d5-c60-on": {
+    "raw": "/path/to/s100042-d5-c60-on/raw_results"
+  },
+  "s100042-d5-c60-off": {
+    "raw": "/path/to/s100042-d5-c60-off/raw_results"
+  },
+  "s100042-d6-c60-on": {
+    "raw": "/path/to/s100042-d6-c60-on/raw_results"
+  },
+  "s100042-d6-c60-off": {
+    "raw": "/path/to/s100042-d6-c60-off/raw_results"
+  },
+  "s200042-d3-c60-on": {
+    "raw": "/path/to/s200042-d3-c60-on/raw_results"
+  },
+  "s200042-d3-c60-off": {
+    "raw": "/path/to/s200042-d3-c60-off/raw_results"
+  },
+  "s200042-d3d4d5-c60-on": {
+    "raw": "/path/to/s200042-d3d4d5-c60-on/raw_results"
+  },
+  "s200042-d3d4d5-c60-off": {
+    "raw": "/path/to/s200042-d3d4d5-c60-off/raw_results"
+  },
+  "s200042-d4-c60-on": {
+    "raw": "/path/to/s200042-d4-c60-on/raw_results"
+  },
+  "s200042-d4-c60-off": {
+    "raw": "/path/to/s200042-d4-c60-off/raw_results"
+  },
+  "s200042-d4d6-c60-on": {
+    "raw": "/path/to/s200042-d4d6-c60-on/raw_results"
+  },
+  "s200042-d4d6-c60-off": {
+    "raw": "/path/to/s200042-d4d6-c60-off/raw_results"
+  },
+  "s200042-d5-c60-on": {
+    "raw": "/path/to/s200042-d5-c60-on/raw_results"
+  },
+  "s200042-d5-c60-off": {
+    "raw": "/path/to/s200042-d5-c60-off/raw_results"
+  },
+  "s200042-d6-c60-on": {
+    "raw": "/path/to/s200042-d6-c60-on/raw_results"
+  },
+  "s200042-d6-c60-off": {
+    "raw": "/path/to/s200042-d6-c60-off/raw_results"
+  },
+  "s300042-d3-c60-on": {
+    "raw": "/path/to/s300042-d3-c60-on/raw_results"
+  },
+  "s300042-d3-c60-off": {
+    "raw": "/path/to/s300042-d3-c60-off/raw_results"
+  },
+  "s300042-d3d4d5-c60-on": {
+    "raw": "/path/to/s300042-d3d4d5-c60-on/raw_results"
+  },
+  "s300042-d3d4d5-c60-off": {
+    "raw": "/path/to/s300042-d3d4d5-c60-off/raw_results"
+  },
+  "s300042-d4-c60-on": {
+    "raw": "/path/to/s300042-d4-c60-on/raw_results"
+  },
+  "s300042-d4-c60-off": {
+    "raw": "/path/to/s300042-d4-c60-off/raw_results"
+  },
+  "s300042-d4d6-c60-on": {
+    "raw": "/path/to/s300042-d4d6-c60-on/raw_results"
+  },
+  "s300042-d4d6-c60-off": {
+    "raw": "/path/to/s300042-d4d6-c60-off/raw_results"
+  },
+  "s300042-d5-c60-on": {
+    "raw": "/path/to/s300042-d5-c60-on/raw_results"
+  },
+  "s300042-d5-c60-off": {
+    "raw": "/path/to/s300042-d5-c60-off/raw_results"
+  },
+  "s300042-d6-c60-on": {
+    "raw": "/path/to/s300042-d6-c60-on/raw_results"
+  },
+  "s300042-d6-c60-off": {
+    "raw": "/path/to/s300042-d6-c60-off/raw_results"
+  },
+  "s400042-d3-c60-on": {
+    "raw": "/path/to/s400042-d3-c60-on/raw_results"
+  },
+  "s400042-d3-c60-off": {
+    "raw": "/path/to/s400042-d3-c60-off/raw_results"
+  },
+  "s400042-d3d4d5-c60-on": {
+    "raw": "/path/to/s400042-d3d4d5-c60-on/raw_results"
+  },
+  "s400042-d3d4d5-c60-off": {
+    "raw": "/path/to/s400042-d3d4d5-c60-off/raw_results"
+  },
+  "s400042-d4-c60-on": {
+    "raw": "/path/to/s400042-d4-c60-on/raw_results"
+  },
+  "s400042-d4-c60-off": {
+    "raw": "/path/to/s400042-d4-c60-off/raw_results"
+  },
+  "s400042-d4d6-c60-on": {
+    "raw": "/path/to/s400042-d4d6-c60-on/raw_results"
+  },
+  "s400042-d4d6-c60-off": {
+    "raw": "/path/to/s400042-d4d6-c60-off/raw_results"
+  },
+  "s400042-d5-c60-on": {
+    "raw": "/path/to/s400042-d5-c60-on/raw_results"
+  },
+  "s400042-d5-c60-off": {
+    "raw": "/path/to/s400042-d5-c60-off/raw_results"
+  },
+  "s400042-d6-c60-on": {
+    "raw": "/path/to/s400042-d6-c60-on/raw_results"
+  },
+  "s400042-d6-c60-off": {
+    "raw": "/path/to/s400042-d6-c60-off/raw_results"
+  },
+  "s100042-d3-c100-on": {
+    "raw": "/path/to/s100042-d3-c100-on/raw_results"
+  },
+  "s100042-d3-c100-off": {
+    "raw": "/path/to/s100042-d3-c100-off/raw_results"
+  },
+  "s100042-d3d4d5-c100-on": {
+    "raw": "/path/to/s100042-d3d4d5-c100-on/raw_results"
+  },
+  "s100042-d3d4d5-c100-off": {
+    "raw": "/path/to/s100042-d3d4d5-c100-off/raw_results"
+  },
+  "s100042-d4-c100-on": {
+    "raw": "/path/to/s100042-d4-c100-on/raw_results"
+  },
+  "s100042-d4-c100-off": {
+    "raw": "/path/to/s100042-d4-c100-off/raw_results"
+  },
+  "s100042-d4d6-c100-on": {
+    "raw": "/path/to/s100042-d4d6-c100-on/raw_results"
+  },
+  "s100042-d4d6-c100-off": {
+    "raw": "/path/to/s100042-d4d6-c100-off/raw_results"
+  },
+  "s100042-d5-c100-on": {
+    "raw": "/path/to/s100042-d5-c100-on/raw_results"
+  },
+  "s100042-d5-c100-off": {
+    "raw": "/path/to/s100042-d5-c100-off/raw_results"
+  },
+  "s100042-d6-c100-on": {
+    "raw": "/path/to/s100042-d6-c100-on/raw_results"
+  },
+  "s100042-d6-c100-off": {
+    "raw": "/path/to/s100042-d6-c100-off/raw_results"
+  },
+  "s200042-d3-c100-on": {
+    "raw": "/path/to/s200042-d3-c100-on/raw_results"
+  },
+  "s200042-d3-c100-off": {
+    "raw": "/path/to/s200042-d3-c100-off/raw_results"
+  },
+  "s200042-d3d4d5-c100-on": {
+    "raw": "/path/to/s200042-d3d4d5-c100-on/raw_results"
+  },
+  "s200042-d3d4d5-c100-off": {
+    "raw": "/path/to/s200042-d3d4d5-c100-off/raw_results"
+  },
+  "s200042-d4-c100-on": {
+    "raw": "/path/to/s200042-d4-c100-on/raw_results"
+  },
+  "s200042-d4-c100-off": {
+    "raw": "/path/to/s200042-d4-c100-off/raw_results"
+  },
+  "s200042-d4d6-c100-on": {
+    "raw": "/path/to/s200042-d4d6-c100-on/raw_results"
+  },
+  "s200042-d4d6-c100-off": {
+    "raw": "/path/to/s200042-d4d6-c100-off/raw_results"
+  },
+  "s200042-d5-c100-on": {
+    "raw": "/path/to/s200042-d5-c100-on/raw_results"
+  },
+  "s200042-d5-c100-off": {
+    "raw": "/path/to/s200042-d5-c100-off/raw_results"
+  },
+  "s200042-d6-c100-on": {
+    "raw": "/path/to/s200042-d6-c100-on/raw_results"
+  },
+  "s200042-d6-c100-off": {
+    "raw": "/path/to/s200042-d6-c100-off/raw_results"
+  },
+  "s300042-d3-c100-on": {
+    "raw": "/path/to/s300042-d3-c100-on/raw_results"
+  },
+  "s300042-d3-c100-off": {
+    "raw": "/path/to/s300042-d3-c100-off/raw_results"
+  },
+  "s300042-d3d4d5-c100-on": {
+    "raw": "/path/to/s300042-d3d4d5-c100-on/raw_results"
+  },
+  "s300042-d3d4d5-c100-off": {
+    "raw": "/path/to/s300042-d3d4d5-c100-off/raw_results"
+  },
+  "s300042-d4-c100-on": {
+    "raw": "/path/to/s300042-d4-c100-on/raw_results"
+  },
+  "s300042-d4-c100-off": {
+    "raw": "/path/to/s300042-d4-c100-off/raw_results"
+  },
+  "s300042-d4d6-c100-on": {
+    "raw": "/path/to/s300042-d4d6-c100-on/raw_results"
+  },
+  "s300042-d4d6-c100-off": {
+    "raw": "/path/to/s300042-d4d6-c100-off/raw_results"
+  },
+  "s300042-d5-c100-on": {
+    "raw": "/path/to/s300042-d5-c100-on/raw_results"
+  },
+  "s300042-d5-c100-off": {
+    "raw": "/path/to/s300042-d5-c100-off/raw_results"
+  },
+  "s300042-d6-c100-on": {
+    "raw": "/path/to/s300042-d6-c100-on/raw_results"
+  },
+  "s300042-d6-c100-off": {
+    "raw": "/path/to/s300042-d6-c100-off/raw_results"
+  },
+  "s400042-d3-c100-on": {
+    "raw": "/path/to/s400042-d3-c100-on/raw_results"
+  },
+  "s400042-d3-c100-off": {
+    "raw": "/path/to/s400042-d3-c100-off/raw_results"
+  },
+  "s400042-d3d4d5-c100-on": {
+    "raw": "/path/to/s400042-d3d4d5-c100-on/raw_results"
+  },
+  "s400042-d3d4d5-c100-off": {
+    "raw": "/path/to/s400042-d3d4d5-c100-off/raw_results"
+  },
+  "s400042-d4-c100-on": {
+    "raw": "/path/to/s400042-d4-c100-on/raw_results"
+  },
+  "s400042-d4-c100-off": {
+    "raw": "/path/to/s400042-d4-c100-off/raw_results"
+  },
+  "s400042-d4d6-c100-on": {
+    "raw": "/path/to/s400042-d4d6-c100-on/raw_results"
+  },
+  "s400042-d4d6-c100-off": {
+    "raw": "/path/to/s400042-d4d6-c100-off/raw_results"
+  },
+  "s400042-d5-c100-on": {
+    "raw": "/path/to/s400042-d5-c100-on/raw_results"
+  },
+  "s400042-d5-c100-off": {
+    "raw": "/path/to/s400042-d5-c100-off/raw_results"
+  },
+  "s400042-d6-c100-on": {
+    "raw": "/path/to/s400042-d6-c100-on/raw_results"
+  },
+  "s400042-d6-c100-off": {
+    "raw": "/path/to/s400042-d6-c100-off/raw_results"
+  },
+  "s42-d3-c60-on": {
+    "raw": "/path/to/s42-d3-c60-on/raw_results"
+  },
+  "s42-d3-c100-on": {
+    "raw": "/path/to/s42-d3-c100-on/raw_results"
+  },
+  "s42-d3-c60-off": {
+    "raw": "/path/to/s42-d3-c60-off/raw_results"
+  },
+  "s42-d3-c100-off": {
+    "raw": "/path/to/s42-d3-c100-off/raw_results"
+  },
+  "s42-d4-c60-on": {
+    "raw": "/path/to/s42-d4-c60-on/raw_results"
+  },
+  "s42-d4-c100-on": {
+    "raw": "/path/to/s42-d4-c100-on/raw_results"
+  },
+  "s42-d4-c60-off": {
+    "raw": "/path/to/s42-d4-c60-off/raw_results"
+  },
+  "s42-d4-c100-off": {
+    "raw": "/path/to/s42-d4-c100-off/raw_results"
+  },
+  "s42-d5-c60-on": {
+    "raw": "/path/to/s42-d5-c60-on/raw_results"
+  },
+  "s42-d5-c100-on": {
+    "raw": "/path/to/s42-d5-c100-on/raw_results"
+  },
+  "s42-d5-c60-off": {
+    "raw": "/path/to/s42-d5-c60-off/raw_results"
+  },
+  "s42-d5-c100-off": {
+    "raw": "/path/to/s42-d5-c100-off/raw_results"
+  },
+  "s42-d6-c60-on": {
+    "raw": "/path/to/s42-d6-c60-on/raw_results"
+  },
+  "s42-d6-c100-on": {
+    "raw": "/path/to/s42-d6-c100-on/raw_results"
+  },
+  "s42-d6-c60-off": {
+    "raw": "/path/to/s42-d6-c60-off/raw_results"
+  },
+  "s42-d6-c100-off": {
+    "raw": "/path/to/s42-d6-c100-off/raw_results"
+  },
+  "s42-d4d6-c60-on": {
+    "raw": "/path/to/s42-d4d6-c60-on/raw_results"
+  },
+  "s42-d4d6-c100-on": {
+    "raw": "/path/to/s42-d4d6-c100-on/raw_results"
+  },
+  "s42-d4d6-c60-off": {
+    "raw": "/path/to/s42-d4d6-c60-off/raw_results"
+  },
+  "s42-d4d6-c100-off": {
+    "raw": "/path/to/s42-d4d6-c100-off/raw_results"
+  },
+  "s42-d3d4d5-c60-on": {
+    "raw": "/path/to/s42-d3d4d5-c60-on/raw_results"
+  },
+  "s42-d3d4d5-c100-on": {
+    "raw": "/path/to/s42-d3d4d5-c100-on/raw_results"
+  },
+  "s42-d3d4d5-c60-off": {
+    "raw": "/path/to/s42-d3d4d5-c60-off/raw_results"
+  },
+  "s42-d3d4d5-c100-off": {
+    "raw": "/path/to/s42-d3d4d5-c100-off/raw_results"
+  },
+  "normal-s42": {
+    "raw": "/path/to/normal-s42/raw_results"
+  },
+  "normal-s100042": {
+    "raw": "/path/to/normal-s100042/raw_results"
+  },
+  "normal-s200042": {
+    "raw": "/path/to/normal-s200042/raw_results"
+  },
+  "normal-s300042": {
+    "raw": "/path/to/normal-s300042/raw_results"
+  },
+  "normal-s400042": {
+    "raw": "/path/to/normal-s400042/raw_results"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "states": [
+    {
+      "id": "s42-d4d6-c100-on",
+      "implementation": "daily_activity_controls_historical",
+      "external_schedule_state": "none-loaded",
+      "original_configuration_sha256": "93cda99fb70aada53fb490986f51cce48e1bf54aab3564df6abb77310b200d66",
+      "original_settings_sha256": "f4150a684dc755817ee5bd2c2b9190eeb04312ae835822aa154ea16a6c787f94",
+      "portable_settings_sha256": "97cd3c21141915911370babb66862d4fdcfe71b2a63d84591551a75aa9303ba6",
+      "prior_disabled_descriptor_settings_sha256": "9148aa07355e8093c56d8f04ef9143b4512093245685a5bbee70e3d2b7bad137",
+      "portable_settings_without_labels_sha256": "fc0c406d7fc5d0575b26d833e9254dff3153ed3b18387d0fb6959a69fcf240e2",
+      "original_reference_sha256": "1cefe1029bdbe322fe5dfaf0eccf9645391d0743cbde8dc69494f0307768bce9",
+      "expected_inputs": [
+        {
+          "engine_path": "data/sources/rbts_hourly_base_load_profile.csv",
+          "sha256": "38c7d6df9bcaee88718acce0e5b22ab4e184a510efd14144daea51f30b96db6b"
+        },
+        {
+          "engine_path": "data/network_cache_ls2p0/city_network.json",
+          "sha256": "59fa7fefd3d8d0c7655993df118280bbf57728f48e7f5b0fd362354459975138"
+        },
+        {
+          "engine_path": "data/population_cache/population_35k_seed42.csv",
+          "sha256": "72d5b310e0e9ee7709642f9232c35e4948f3d038e478b0843f477a05ac920132"
+        },
+        {
+          "engine_path": "data/sources/german_tariffs_2026.csv",
+          "sha256": "b78b27c2f3616b43869f701ad0acb9cbc54f611d30d20e90c85d16dd90693e11"
+        },
+        {
+          "engine_path": "data/station_path_cache/cache.pkl",
+          "sha256": "199d2d86ead324152576136a71e5b40af9d6c607043de5f79a61843846041c8e"
+        }
+      ],
+      "station_cache": {
+        "sha256": "199d2d86ead324152576136a71e5b40af9d6c607043de5f79a61843846041c8e",
+        "graph_station_fingerprint": "3f5bf98ad7d0d91c227ef23311c0c879af518281cef23b7ec61e26841941e96d",
+        "k": 30,
+        "implementation": "daily_activity_controls_historical",
+        "original_shared_group": "8ac22a68__station_path_cache"
+      },
+      "source_log_name": "shard_07.log",
+      "source_log_sha256": "158c41ed6304c82ccdf35da068e2ef8964915f77f42e2a72e06538b200c0de1c",
+      "source_warning_line": 361,
+      "source_warning_byte_offset": 32392,
+      "source_warning_line_sha256": "42fe13d58683a6625013183c19a95ccbf1a602a9220fddbcdeb907a38f34d8c7",
+      "forensic_report_sha256": "dd067cf8eb01e251003c3cbc1af23a6e30d3a00e74ba53c1e4aa0d590f5ba403",
+      "source_archive_sha256": "871f9ca6de2ad4b7745a6372e39536f23710a14aaf7d7c660949dfe4654c941d"
+    },
+    {
+      "id": "s42-d3d4d5-c100-on",
+      "implementation": "daily_activity_controls_historical",
+      "external_schedule_state": "none-loaded",
+      "original_configuration_sha256": "d662d81c3e9acd2d04060a2eb56b831d820b057f9355ee1df94c9865969ed150",
+      "original_settings_sha256": "7ca449b5ee40ee8020b969fd2207928142a966b93037f83759b4050de27693cc",
+      "portable_settings_sha256": "0cb6d66263cecb022336be71455bf55b75dfc819e00ccaa0fc39145316e828fc",
+      "prior_disabled_descriptor_settings_sha256": "49f348a2c100f409ae6a8e128a9c0ecc0a6a3a4e081ed4e1ac8aedb635202c96",
+      "portable_settings_without_labels_sha256": "9b8db1fb6ae82dda562d5f8c68ecb65b6a5962111886418c505660dabd2232cc",
+      "original_reference_sha256": "487f8e01fe57523a27fbbddba089a6a2d8b1f3e95e0e3a8529ad2fb3164930cf",
+      "expected_inputs": [
+        {
+          "engine_path": "data/sources/rbts_hourly_base_load_profile.csv",
+          "sha256": "38c7d6df9bcaee88718acce0e5b22ab4e184a510efd14144daea51f30b96db6b"
+        },
+        {
+          "engine_path": "data/network_cache_ls2p0/city_network.json",
+          "sha256": "59fa7fefd3d8d0c7655993df118280bbf57728f48e7f5b0fd362354459975138"
+        },
+        {
+          "engine_path": "data/population_cache/population_35k_seed42.csv",
+          "sha256": "72d5b310e0e9ee7709642f9232c35e4948f3d038e478b0843f477a05ac920132"
+        },
+        {
+          "engine_path": "data/sources/german_tariffs_2026.csv",
+          "sha256": "b78b27c2f3616b43869f701ad0acb9cbc54f611d30d20e90c85d16dd90693e11"
+        },
+        {
+          "engine_path": "data/station_path_cache/cache.pkl",
+          "sha256": "199d2d86ead324152576136a71e5b40af9d6c607043de5f79a61843846041c8e"
+        }
+      ],
+      "station_cache": {
+        "sha256": "199d2d86ead324152576136a71e5b40af9d6c607043de5f79a61843846041c8e",
+        "graph_station_fingerprint": "3f5bf98ad7d0d91c227ef23311c0c879af518281cef23b7ec61e26841941e96d",
+        "k": 30,
+        "implementation": "daily_activity_controls_historical",
+        "original_shared_group": "8ac22a68__station_path_cache"
+      },
+      "source_log_name": "shard_05.log",
+      "source_log_sha256": "613f333466dc9a906164550d86aaf0922d30ee51706d50ae9254a0d0b6408a8d",
+      "source_warning_line": 361,
+      "source_warning_byte_offset": 32400,
+      "source_warning_line_sha256": "23d3d42e2cb1472745918a1c65caf1842a7cb72c9ddab7134b9b0ceb8379e0bc",
+      "forensic_report_sha256": "dd067cf8eb01e251003c3cbc1af23a6e30d3a00e74ba53c1e4aa0d590f5ba403",
+      "source_archive_sha256": "871f9ca6de2ad4b7745a6372e39536f23710a14aaf7d7c660949dfe4654c941d"
+    }
+  ],
+  "meaning": "Only the two exact evidenced configurations use an explicitly absent external schedule. Automatic reactive grid controls retain their configured operation."
+}

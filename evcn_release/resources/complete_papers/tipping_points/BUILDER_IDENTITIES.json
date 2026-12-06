@@ -1,0 +1,82 @@
+[
+  {
+    "name": "build_table_options_duration_columns.py",
+    "original_sha256": "e07ae883063d314d4047e94da98e14acc57beda045218d7a27265e0aae0996a6",
+    "portable_sha256": "d3b2cfe925f6b38a7c608ce73ba86446fdf430ad738423fd488814530f38cd06",
+    "changed_assignments": [
+      "ROOT",
+      "COMBO_HOLD",
+      "OUT"
+    ],
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "name": "build_figure_v6.py",
+    "original_sha256": "43aa3f33e2dc0e79c123cdf1dac442c9b4c949847b4df88fcadaca9040e14519",
+    "portable_sha256": "72b320949d628b654136ec00aeeeb560eb0339acf748a3601c8a96daed31e9f4",
+    "changed_assignments": [
+      "OUT"
+    ],
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "name": "build_tables_v9.py",
+    "original_sha256": "4599c7c684549ae3e362e3e55e8b33d6aef174c328142cd3dc9a76e8399e49f7",
+    "portable_sha256": "4ad32493b2c968ca1e81be89b15eaa7487cc702bdb1453cc4211f4e7c92e24d7",
+    "changed_assignments": [
+      "SUP",
+      "STAGE"
+    ],
+    "non_numerical_execution_guard": "Original four top-level LaTeX rendering build calls now require __main__; statistic calculation and all function bodies remain unchanged.",
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "name": "build_recovery_curve.py",
+    "original_sha256": "8b0501c9f0a9a01dab988d99f2336eb7cd00e1bf92c06c06538b8183fc3c221b",
+    "portable_sha256": "8ea25a4e99418defc35816292dab15649c20ecb86870fe705753eda3718abe2c",
+    "changed_assignments": [
+      "OUT",
+      "R2"
+    ],
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "sha256": "19cc019532b1ffb3bd3120ca55f01f9d7887541b393fb6aa5f35c23055bfcec2",
+    "unchanged": false,
+    "package_path": "selection_chain/results_decision_package_v4/scripts/build_tables_v4.py",
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "sha256": "af16592152ef3ffdb5438ba6d90643cf6593f66ea22e3f58d862108ee0018408",
+    "unchanged": false,
+    "package_path": "selection_chain/results_final_artifacts_v7/build_final_maximum_tables_v7.py",
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "sha256": "f49b8f6c6f7512fe018528537fe075e2db63e827fa78e241fd4d45c1948d8120",
+    "unchanged": false,
+    "package_path": "selection_chain/results_final_artifacts_v9/build_table3_paper_format_v9.py",
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "sha256": "f77faffcc6d641ad0a0f9269df3eee8d91d564541c07ee6f0d268744c1d6f426",
+    "unchanged": false,
+    "package_path": "selection_chain/results_final_artifacts_v10/build_paper_review_v10.py",
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  },
+  {
+    "sha256": "d0e4a3dd101093f34969f59b766513698715eb83da25709b886badeee44e3c9b",
+    "unchanged": false,
+    "package_path": "selection_chain/results_final_artifacts_v14/build_paper_review_v14.py",
+    "figure_code_removed": true,
+    "kept_function_bodies_unchanged": true
+  }
+]

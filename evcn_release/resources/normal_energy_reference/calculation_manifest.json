@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "input_stage": "Author-generated daily charging energy observations used by the original normal-operation comparison",
+  "observations_file": "OFFICIAL_DAILY_ENERGY.csv",
+  "observations_sha256": "ce6168a32c746fee7fa4c6e95d3c9256b7a4014a12725e7d5550bad8af5e5a79",
+  "observation_rows": 36,
+  "selected_label": "Berlin 2030 normal",
+  "selected_days": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "original_expressions": [
+    {
+      "source": "normal_data.py",
+      "function": "dev38_energy",
+      "lines": "120-124",
+      "operation": "Read the daily observation CSV; retain normal-labelled runs on days 3\u20139."
+    },
+    {
+      "source": "normal_common.py",
+      "function": "berlin_energy",
+      "lines": "138-144",
+      "operation": "Select Berlin 2030 normal; construct columns in home, work, public order."
+    },
+    {
+      "source": "normal_berlin.py",
+      "function": "energy_numbers",
+      "lines": "88-93",
+      "operation": "Sum each day with pandas sum(1), then calculate mean(), min() and max()."
+    }
+  ],
+  "source_files": [
+    {
+      "file": "normal_data.py",
+      "sha256": "27d991e8941467953ee9ed82267f5a4c19663317e80ac3f5ad5f03ac64e3731b"
+    },
+    {
+      "file": "normal_common.py",
+      "sha256": "3dcaa182143b2508f0cc97cd2d8ff7b2b8ae9e92c01dc94932041867cbe63ccf"
+    },
+    {
+      "file": "normal_berlin.py",
+      "sha256": "4f686b41173d368881e9d4c5388cbc659e433864b347e68e9dc64c217ceb9f37"
+    }
+  ],
+  "physical_reexecution_verified": false,
+  "note": "The observations precede the seven-day summary; expected statistics are stored separately and checked after calculation."
+}

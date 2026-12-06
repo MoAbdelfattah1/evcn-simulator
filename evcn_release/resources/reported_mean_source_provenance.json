@@ -1,0 +1,294 @@
+{
+  "scope": "Original result calculations with portable input adapters; no physical model changes.",
+  "functions": {
+    "v25_data.py:clock": {
+      "source_file": "v25_data.py",
+      "source_sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+      "source_line": 54,
+      "end_line": 56,
+      "source_function_AST_sha256": "c4c8210c55741fe35a3263b71f6cbba8ddc10c7d716d57ed67b6a54f8917b554"
+    },
+    "v25_data.py:ratio": {
+      "source_file": "v25_data.py",
+      "source_sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+      "source_line": 59,
+      "end_line": 61,
+      "source_function_AST_sha256": "b940e370cb749ac661fb61e39fcde781ff6945202cd8371cd99f996a65183305"
+    },
+    "v25_data.py:wf": {
+      "source_file": "v25_data.py",
+      "source_sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+      "source_line": 64,
+      "end_line": 65,
+      "source_function_AST_sha256": "598857cc952bab25acdc702730c62211130df651df8d1fe44a1125af274f60f8"
+    },
+    "v25_data.py:window": {
+      "source_file": "v25_data.py",
+      "source_sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+      "source_line": 181,
+      "end_line": 184,
+      "source_function_AST_sha256": "acad3f86faa055ecde2f0d046c254d04153ce637f9f64fef93380ce80cee1b1a"
+    },
+    "v25_data.py:stats": {
+      "source_file": "v25_data.py",
+      "source_sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+      "source_line": 187,
+      "end_line": 222,
+      "source_function_AST_sha256": "917875d5842022dad3dadc8c5763de45254d72d3b1b69b9a037f3d1c9361b678"
+    },
+    "v25_data.py:six_series": {
+      "source_file": "v25_data.py",
+      "source_sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+      "source_line": 69,
+      "end_line": 91,
+      "adaptation": "Input signature and private pickle reads only; all calculation statements after those reads are retained unchanged."
+    },
+    "indicators.py:clock": {
+      "source_file": "indicators.py",
+      "source_sha256": "2fea59e776d0f70c69c99b4c1d6b3863686c4788998a62156053c35fd1cd2887",
+      "source_line": 44,
+      "end_line": 46,
+      "source_function_AST_sha256": "40819c0d8f0e5a39eec1e805978bc2187f141c959363664be3db9bed1e66372a"
+    },
+    "indicators.py:arr": {
+      "source_file": "indicators.py",
+      "source_sha256": "2fea59e776d0f70c69c99b4c1d6b3863686c4788998a62156053c35fd1cd2887",
+      "source_line": 59,
+      "end_line": 79,
+      "source_function_AST_sha256": "498ce0615a0691ea6b5694b8ac7bbdc9f0d37f90b5846191c51f0ab3842f25bb"
+    },
+    "indicators.py:table3": {
+      "source_file": "indicators.py",
+      "source_sha256": "2fea59e776d0f70c69c99b4c1d6b3863686c4788998a62156053c35fd1cd2887",
+      "source_line": 82,
+      "end_line": 104,
+      "source_function_AST_sha256": "2d7db978ef2c7015fd8d9419fa9078122639732ce12a44a31b45aafa6fe6292a"
+    },
+    "dash.py:_ws": {
+      "source_file": "dash.py",
+      "source_sha256": "fcf8fb5fdeb02db5fe21759c673a62fe0659a2c0a34eca7ed556adbefd7dcc32",
+      "source_line": 60,
+      "end_line": 73,
+      "source_function_AST_sha256": "390c8d1b58493894ca6e03062c4c7c38714f0d6c53ed395a60483b64da94c7a0"
+    },
+    "dash.py:prepare": {
+      "source_file": "dash.py",
+      "source_sha256": "fcf8fb5fdeb02db5fe21759c673a62fe0659a2c0a34eca7ed556adbefd7dcc32",
+      "source_line": 77,
+      "end_line": 125,
+      "source_function_AST_sha256": "a724c287ccfce18a929ac181fa39424a79ba7b53f4f45d01e034a894a45410f0"
+    },
+    "dash.py:ratio": {
+      "source_file": "dash.py",
+      "source_sha256": "fcf8fb5fdeb02db5fe21759c673a62fe0659a2c0a34eca7ed556adbefd7dcc32",
+      "source_line": 128,
+      "end_line": 130,
+      "source_function_AST_sha256": "ac6ec3ba018115f53eb393a969fe079896bc8dedecdad9b36c8e5a8fbdde78c0"
+    },
+    "dash.py:normal_profile": {
+      "source_file": "dash.py",
+      "source_sha256": "fcf8fb5fdeb02db5fe21759c673a62fe0659a2c0a34eca7ed556adbefd7dcc32",
+      "source_line": 134,
+      "end_line": 142,
+      "source_function_AST_sha256": "6f88a4a008213e66d6e7fa5a07a3f5fad4ed160307299095909ef28181ce4b31"
+    },
+    "dash.py:curves": {
+      "source_file": "dash.py",
+      "source_sha256": "fcf8fb5fdeb02db5fe21759c673a62fe0659a2c0a34eca7ed556adbefd7dcc32",
+      "source_line": 145,
+      "end_line": 169,
+      "source_function_AST_sha256": "460835a4b8a1f0dc86b169a466c6f6ef4a6c9428d77b0c27954ef0040183da90"
+    },
+    "v25_final4_render.py:fmt": {
+      "source_file": "v25_final4_render.py",
+      "source_sha256": "efe1acda6ae11f47d46e90bf41809f0bc8d99572d5651a56a53e6209fc1f03bb",
+      "source_line": 39,
+      "end_line": 43,
+      "source_function_AST_sha256": "70fc974d97607fa2af9ccd42fb8d0df51f9408f34703fcc1a5757d3d2dbde068"
+    }
+  },
+  "copied_arithmetic_verified_by_AST": true,
+  "configuration_bindings": [
+    {
+      "id": "mixed-42",
+      "original_input_configuration_sha256": "e7c104487cdaaf01726fe016298c88ecc89a3603a613d538098f20da232beb9d",
+      "original_snapshot_sha256": "0402c4cf012a077b596a6a236d7dbcd7abbee43bc6384881dc95ef503070f2f4",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-42.json",
+      "packaged_sha256": "551f0ed1a8b7b1dcddf0b6baff986f6673b37fbd4169fdc068443aaffb10191b",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-42",
+      "original_input_configuration_sha256": "e5c05f18823653c7501dc171589d8530256ab1765f6e6435ae720d4ec94bf67a",
+      "original_snapshot_sha256": "aa5f9859e66f6b09009c2ae860dd842d2c35ae77d83c0b7f480f36ecf7b9d3e0",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-42.json",
+      "packaged_sha256": "a8d02202c181014d03ad052b004f4113b442e3aff86349c90f9e4086492a1a87",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "mixed-100042",
+      "original_input_configuration_sha256": "94ece996891aea2a546e400897cc1f1624e5df902a099c068adc772fb42e0abe",
+      "original_snapshot_sha256": "62f68fdb04bbc40ad0f8f3458c626ee29dd4e7c37e1e2b3601804c1bb1f77cbd",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-100042.json",
+      "packaged_sha256": "0f6e6492195cbfa40530fbdab8d5d9f3d5a7862814bd0a177604597209cc5a28",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-100042",
+      "original_input_configuration_sha256": "67747d674050a33784cc2a66a642c0990a68f23488216e05be64ccdadfc2f7b2",
+      "original_snapshot_sha256": "9381717371287898fa28793dbdf6a919837eeedd27c599abfd8a692b96792dc1",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-100042.json",
+      "packaged_sha256": "18b9b6cb6589ba54dd3618c9a1b34ae35a5a9c5ebe74d65a24624e19648d6e58",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "mixed-200042",
+      "original_input_configuration_sha256": "26f2f4db6ce7602344d495b9346ef38edc1a2ad50735539af936ef030961f7d9",
+      "original_snapshot_sha256": "956ce59038d91d5d2cd5702ef8b415d5d9fe8b430950133ffc65f9c6e069614c",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-200042.json",
+      "packaged_sha256": "05d3a5957a408b769f6763403e2b4e2d41b3e3ccb9b720b173f58fed75bec1b6",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-200042",
+      "original_input_configuration_sha256": "c3f61dd1391d00e2da6ad4257ef4ad0e0a39e6c41f924f21c72c70c911127663",
+      "original_snapshot_sha256": "e645d9748fe2605bad706a509b015bb6f902f082028d49e26d233d2c843fdc34",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-200042.json",
+      "packaged_sha256": "ad0696f3172d6846138d64df0cec6870dde853945919f817b88b25fb9182e8d4",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "mixed-300042",
+      "original_input_configuration_sha256": "cbb43f09d178a92705f69e785ab3ecbfa633037ad2ec1e326f66c7228b9828ab",
+      "original_snapshot_sha256": "ff2b3cc0ee576882396b47d21c62bf53c60d9c6b9892f01c0d53d408b7fca34e",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-300042.json",
+      "packaged_sha256": "101c1cfbb74f99aebd9a90ecc27e51077fc4b30c93b8928e85244fd72b54ba9a",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-300042",
+      "original_input_configuration_sha256": "c4c0f30ac3695b8802330ce68ca13288b2f065761f674c937f18d695fdbc7f12",
+      "original_snapshot_sha256": "b4d694154df3bdb5b38deacc6cdcbc961fae3abf20b4c243749eb1767a973039",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-300042.json",
+      "packaged_sha256": "947f264ed5a702226c1278ab1c31173623b687cabc52442047b23e0b9e462bfc",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "mixed-400042",
+      "original_input_configuration_sha256": "e7c104487cdaaf01726fe016298c88ecc89a3603a613d538098f20da232beb9d",
+      "original_snapshot_sha256": "6b2a6323cedd04b799c447411a5cab87adc5eb5d9f750cfb28d04d5a417c8c8c",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-400042.json",
+      "packaged_sha256": "06eb39578ec2be8abbb135163ba863c97b69afbd197a5c9b668b44fa5530ebcf",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "precautionary-400042",
+      "original_input_configuration_sha256": "e5c05f18823653c7501dc171589d8530256ab1765f6e6435ae720d4ec94bf67a",
+      "original_snapshot_sha256": "2c886cc197402df0188f3df807343def93f4a0989215eae0c07b38a2b59daf53",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-400042.json",
+      "packaged_sha256": "060d77cce173810d18ccefe55caafffb8b4450e4afb59e4f36cb36bf264b861e",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "mixed-500042",
+      "original_input_configuration_sha256": "3b6d19ef80562f1b0de1449ec014fe61ca197b80ce158f2664db334fe188ef89",
+      "original_snapshot_sha256": "2330927f8c0e742c93ff8772a110cd8f7b0055d57dab9c70dd631ccf38466905",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-500042.json",
+      "packaged_sha256": "21dddebb126bc88f4e5b8076905b4e4685f523ca63618fda7f5f15cbc72252d9",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-500042",
+      "original_input_configuration_sha256": "4aec2a42e83344e765ef7c9fa2eb1bbcac3099fa7edaf195f05e9cab72f89007",
+      "original_snapshot_sha256": "5884921fd5df7e870b7cb901da33ed87e8812652d7dcea44cce12b8475555842",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-500042.json",
+      "packaged_sha256": "57d303732bb8baf441e04e3362faac9289a8bad747da994e6e475329226b9954",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "mixed-600042",
+      "original_input_configuration_sha256": "f55bde508a8ca0c4973dea49d1b3c1d9efe6315e3c81addd2ce1f218222736fd",
+      "original_snapshot_sha256": "93b92a415d7a4886ab02efe1074c759c56b5a3f3601939e1a2923e21978c6f9a",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-600042.json",
+      "packaged_sha256": "c13766305ff098d70a53666a4b1141a03007d4d848d335fdce2461e2525228a1",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-600042",
+      "original_input_configuration_sha256": "e5c05f18823653c7501dc171589d8530256ab1765f6e6435ae720d4ec94bf67a",
+      "original_snapshot_sha256": "7616e2097b98332d6a92ef1335165f2b8078bcf21b1195abd4058da7fa8482d1",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-600042.json",
+      "packaged_sha256": "5bfb78d908ae0f312d9f65011433bb1fb4ac903368d996f3069db502671b7b95",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "mixed-700042",
+      "original_input_configuration_sha256": "23b25ec117920315f7d603d50689c3eff0959bb39b7e7583d122f4eea0696332",
+      "original_snapshot_sha256": "f50ef647367bb792dfab10b3cff39e961e11d1ad060b002f8c2e449d16c4d89f",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-700042.json",
+      "packaged_sha256": "062cb716076f13eab011a41d8d1384621f978ef72ada78f0e595ea7e3f566621",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "retained original execution-start configuration"
+    },
+    {
+      "id": "precautionary-700042",
+      "original_input_configuration_sha256": "e5c05f18823653c7501dc171589d8530256ab1765f6e6435ae720d4ec94bf67a",
+      "original_snapshot_sha256": "6066ac3805eaad33b685d5f8d8dfff6ce6d05281b4245af467a6e191a2f03573",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-700042.json",
+      "packaged_sha256": "dff6393b128c969f95016946dd47e4c0c4f02e5ffe8eabf339898c99c202b8cd",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "mixed-800042",
+      "original_input_configuration_sha256": "e7c104487cdaaf01726fe016298c88ecc89a3603a613d538098f20da232beb9d",
+      "original_snapshot_sha256": "3f719178d925e66b4cf6eca710b4c3db848918c95061971f031e87479d4efb23",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-800042.json",
+      "packaged_sha256": "928201c6d79c1a9a0aad6b4e568d29426902c817f0472ae335ce5d86e46f6a19",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "precautionary-800042",
+      "original_input_configuration_sha256": "e5c05f18823653c7501dc171589d8530256ab1765f6e6435ae720d4ec94bf67a",
+      "original_snapshot_sha256": "26700f396b2e331d3e8e25c06a51a5361ee9ee453d40c5c2fa812ccf9165f1ee",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-800042.json",
+      "packaged_sha256": "566451bb1bec9d23c1d43658522d2dc51007c4e5cccbf3f7ce14e9b8713e1378",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "mixed-900042",
+      "original_input_configuration_sha256": "e7c104487cdaaf01726fe016298c88ecc89a3603a613d538098f20da232beb9d",
+      "original_snapshot_sha256": "ddd2811370e25f981739e52bdaaa7c20e1762382ec47f56342844dc6d6378bb5",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/mixed-900042.json",
+      "packaged_sha256": "78bb6b29ebd0b41ca5696a580343f0547791b9d1509215c034c8ece3325d3a69",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    },
+    {
+      "id": "precautionary-900042",
+      "original_input_configuration_sha256": "e5c05f18823653c7501dc171589d8530256ab1765f6e6435ae720d4ec94bf67a",
+      "original_snapshot_sha256": "469b7498c069f55cddd73044ffe01ca09648a488974002c54f671e14078792ac",
+      "packaged_configuration": "study_configs/reproduction/simulator_response_means/precautionary-900042.json",
+      "packaged_sha256": "e448645eb8bea93a6c85d6f10b2c9c2e4bbdf7e5ea1ca0367836ddcc93e05edf",
+      "effective_settings_identity_equal": true,
+      "binding_basis": "same-family original start template with seed/campaign identity rebound; completed snapshot equality verified excluding realized diagnostics"
+    }
+  ],
+  "configuration_scope": "Additional mixed and precautionary configurations. The registry separately records every selected configuration, effective execution-start identity, completed historical snapshot identity and input hash. Descriptive output/provenance fields do not define model settings."
+}

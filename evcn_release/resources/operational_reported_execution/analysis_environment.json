@@ -1,0 +1,9 @@
+{
+  "recorded_at": "2026-11-25T01:58:42.237822+01:00",
+  "python": "3.11.7",
+  "pandas": "2.2.2",
+  "numpy": "1.26.3",
+  "scipy": "1.15.2",
+  "platform": "macOS26.6.2arm64",
+  "scope": "Observed checking environment for original CSV parser/serialization and numerical analysis; not a cross-platform lockfile or claim for arbitrary future parser/dependency versions."
+}

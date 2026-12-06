@@ -1,0 +1,123 @@
+{
+  "recorded_utc": "2026-11-26T03:04:56.006724+00:00",
+  "scope": "Standalone recorded-analysis integration candidate; no original or frozen package changed",
+  "entry_point": "reproduce.py",
+  "callable": "main(argv=None)",
+  "arguments": {
+    "--analysis-inputs": "Explicit data-root path containing INPUTS_MANIFEST.json and runs; no original mount required",
+    "--output": "New or empty output directory",
+    "--check-reference": "Validate only after all calculations and display exports"
+  },
+  "software_code": [
+    {
+      "path": "plain_plots.py",
+      "bytes": 2113,
+      "sha256": "134a598f868172d3ca5f9bca6f027b3d1b98343fb6d279e2f5d2e1c0714edf6f"
+    },
+    {
+      "path": "portable_builders/build_figure_v6.py",
+      "bytes": 3117,
+      "sha256": "72b320949d628b654136ec00aeeeb560eb0339acf748a3601c8a96daed31e9f4"
+    },
+    {
+      "path": "portable_builders/build_recovery_curve.py",
+      "bytes": 1347,
+      "sha256": "8ea25a4e99418defc35816292dab15649c20ecb86870fe705753eda3718abe2c"
+    },
+    {
+      "path": "portable_builders/build_table_options_duration_columns.py",
+      "bytes": 2643,
+      "sha256": "d3b2cfe925f6b38a7c608ce73ba86446fdf430ad738423fd488814530f38cd06"
+    },
+    {
+      "path": "portable_builders/build_tables_v9.py",
+      "bytes": 3429,
+      "sha256": "4ad32493b2c968ca1e81be89b15eaa7487cc702bdb1453cc4211f4e7c92e24d7"
+    },
+    {
+      "path": "render_views.py",
+      "bytes": 2146,
+      "sha256": "02f9dd0da6ea090b78f32c9c71f6c29110e2c5a9cd56771616025f8dcd44b6db"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 10370,
+      "sha256": "635e2a2d40d62b78c57edecf3cd3fee6f6df48d9f6415089f3ce3991184ab0c5"
+    },
+    {
+      "path": "selection_chain/results_decision_package_v4/scripts/build_tables_v4.py",
+      "bytes": 3492,
+      "sha256": "19cc019532b1ffb3bd3120ca55f01f9d7887541b393fb6aa5f35c23055bfcec2"
+    },
+    {
+      "path": "selection_chain/results_final_artifacts_v10/build_paper_review_v10.py",
+      "bytes": 770,
+      "sha256": "f77faffcc6d641ad0a0f9269df3eee8d91d564541c07ee6f0d268744c1d6f426"
+    },
+    {
+      "path": "selection_chain/results_final_artifacts_v14/build_paper_review_v14.py",
+      "bytes": 5002,
+      "sha256": "d0e4a3dd101093f34969f59b766513698715eb83da25709b886badeee44e3c9b"
+    },
+    {
+      "path": "selection_chain/results_final_artifacts_v7/build_final_maximum_tables_v7.py",
+      "bytes": 1897,
+      "sha256": "af16592152ef3ffdb5438ba6d90643cf6593f66ea22e3f58d862108ee0018408"
+    },
+    {
+      "path": "selection_chain/results_final_artifacts_v9/build_table3_paper_format_v9.py",
+      "bytes": 3982,
+      "sha256": "f49b8f6c6f7512fe018528537fe075e2db63e827fa78e241fd4d45c1948d8120"
+    }
+  ],
+  "code_supporting_documents": [
+    {
+      "path": "README.md",
+      "bytes": 3126,
+      "sha256": "b35b89c222e119e850cfdd66e59bc95ab3db4b5abb931c31bdc537e96648359f"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 60,
+      "sha256": "c3a03eb02830911cf439c8ba0050969b93031efdd6bbc6cff1b309a18e350594"
+    },
+    {
+      "path": "BUILDER_IDENTITIES.json",
+      "bytes": 3096,
+      "sha256": "1b584b2070da61284687488b6343c11bf0a8a8eaf05d352a83f6dfbeab5a845c"
+    }
+  ],
+  "recorded_scientific_observations": {
+    "suggested_dataset_component": "six_district/tipping_points_recorded_inputs",
+    "file_count": 544,
+    "total_bytes": 1159281600,
+    "manifest": "recorded_inputs/INPUTS_MANIFEST.json",
+    "all_paths_relative_to_package": "recorded_inputs/",
+    "physical_simulation_inputs": false
+  },
+  "post_calculation_assertions": [
+    {
+      "path": "reference_targets/all_180_maximum_values_v4.csv",
+      "bytes": 19161,
+      "sha256": "ab9297862286268b381d4637364f4c3f53d47a84911f9f4c374c17a298decb1e"
+    },
+    {
+      "path": "reference_targets/original_cache_values.json",
+      "bytes": 169226,
+      "sha256": "bf4fa03c8b1a368654bb1e97d0562c355712b667760eb5ba432231cebddf73d2"
+    },
+    {
+      "path": "reference_targets/paper_display_reference.json",
+      "bytes": 85164,
+      "sha256": "af362341a760cbf8697ef8523dcff7bb683d3135b741d9d418c79ae5986c07c0"
+    },
+    {
+      "path": "reference_targets/selected84_v14.csv",
+      "bytes": 7779,
+      "sha256": "3c48419dce0adb0e5ddcce0cd7f0c4742e1c26a2a1a5c8628f82b24ec919e819"
+    }
+  ],
+  "integration_suggestion": "Keep code/builders in software, recorded_inputs in the corresponding dataset, and reference_targets as assertion-only resources. Pass explicit roots in dispatcher. Do not load expected targets before deriving outputs.",
+  "licence_boundary": "Carry original author/software notices through the parent repository process. Code and recorded observations have distinct publication metadata; this mapping assigns no new licence.",
+  "public_actions_performed": false
+}

@@ -1,0 +1,45 @@
+% v9 FIXED (29 Oct 2026, author: "rule the table"): v8 without the dash sentence. Based on v8:
+% v8 (29 Oct 2026): v7 with the caption sentence in active voice. Based on v7:
+% v7 (29 Oct 2026): v6 without the scaling sentence; Berlin header and caption without the number 13; caption states maximum of the mean line. Based on v6:
+% v6 (29 Oct 2026): six district grid rows = the tipping point study D4 24/36 h (+0.187 p.u., +2.039) scaled by current response ratios (NVD 1/0.788/1.054; TLR 1/0.976/1.135, data/v25_long.csv peak of mean line). Based on v5:
+% v5 (29 Oct 2026): copy of v3; only the two Berlin grid rows replaced by the tipping point study rule values of data/v25_final4_grid_long.csv.
+% Final outage table. Built by scripts/v25_outage_table_options/v25_final3_render.py
+% from data/v25_long.csv (six district, Figure 8 rule) and data/v25_final3_ring.csv (Berlin ring, same rule,
+% 13 ring areas pooled). Settings of the EVCAR study Table 1. Needs booktabs, float, setspace.
+\begin{table}[H]
+\centering
+\setstretch{1}
+\caption{\textbf{Change in utilisation, driver service and the grid during and after a power outage, by driver response.} The three driver responses are defined in Section~\ref{sec:driver_response}. For utilisation factor, connection reliability and waiting time, values give the maximum of the mean of 10 random replications, calculated at each time step. We average the change from the matched normal run over the replications and report the largest deterioration between the outage onset and 48 hours after power returns, in the districts that keep power for the six district case and pooled over the 13 planning areas surrounding the outage for Berlin. Positive changes mean deterioration, except for connection reliability, where negative changes indicate deterioration. Bold marks the largest deterioration in each row.}
+\label{tab:outage_overview}
+\vspace{1pt}
+\begingroup
+\setstretch{1}
+\fontsize{7.4pt}{8.5pt}\selectfont
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.92}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+\multicolumn{4}{c}{\textbf{Six district case: districts that keep power}}\\
+\cmidrule(lr){1-4}
+\textbf{Indicator} & \shortstack[c]{\textbf{Routine}\\\textbf{behaviour}} & \shortstack[c]{\textbf{Mixed}\\\textbf{response}} & \shortstack[c]{\textbf{Precautionary}\\\textbf{response}}\\
+\midrule
+Utilisation factor increase (\%) & +410 & +381 & \textbf{+464}\\
+$\Delta$ Connection reliability drop & $-$0.92 & $-$0.94 & \textbf{$-$0.99}\\
+Waiting time rise (min) & +62 & +93 & \textbf{+103}\\
+Nodal voltage deviation rise (p.u.) & +0.045 & +0.048 & \textbf{+0.081}\\
+Thermal loading ratio change & +1.34 & +1.33 & \textbf{+1.35}\\
+\midrule
+\multicolumn{4}{c}{\textbf{Berlin: planning areas surrounding the outage}}\\
+\cmidrule(lr){1-4}
+\textbf{Indicator} & \shortstack[c]{\textbf{Routine}\\\textbf{behaviour}} & \shortstack[c]{\textbf{Mixed}\\\textbf{response}} & \shortstack[c]{\textbf{Precautionary}\\\textbf{response}}\\
+\midrule
+Utilisation factor increase (\%) & +112 & +141 & \textbf{+239}\\
+$\Delta$ Connection reliability drop & $-$0.49 & $-$0.50 & \textbf{$-$0.54}\\
+Waiting time rise (min) & +319 & +352 & \textbf{+378}\\
+Nodal voltage deviation rise (p.u.) & +0.002 & +0.002 & \textbf{+0.002}\\
+Thermal loading ratio change & +0.12 & +0.12 & +0.12\\
+\bottomrule
+\end{tabular*}
+\endgroup
+\end{table}

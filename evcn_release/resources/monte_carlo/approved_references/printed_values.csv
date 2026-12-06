@@ -1,0 +1,540 @@
+table,quantity,part,printed,printed_number,decimals,full_precision
+"Table 3, six district case",routine.uf,value,+416,416,0,416.29890686035156
+"Table 3, six district case",routine.uf,interval_low,412,412,0,411.56598325602209
+"Table 3, six district case",routine.uf,interval_high,421,421,0,420.89705474853514
+"Table 3, six district case",mixed.uf,value,+357,357,0,357.0476045735677
+"Table 3, six district case",mixed.uf,interval_low,353,353,0,352.84961047999064
+"Table 3, six district case",mixed.uf,interval_high,361,361,0,361.38393950017291
+"Table 3, six district case",precautionary.uf,value,+474,474,0,473.72901916503906
+"Table 3, six district case",precautionary.uf,interval_low,469,469,0,469.16830998484289
+"Table 3, six district case",precautionary.uf,interval_high,478,478,0,478.36218155670167
+"Table 3, six district case",routine.rel,value,$-$0.91,-0.91000000000000003,2,-0.90992402643303616
+"Table 3, six district case",routine.rel,interval_low,$-$0.91,-0.91000000000000003,2,-0.91157524611338758
+"Table 3, six district case",routine.rel,interval_high,$-$0.91,-0.91000000000000003,2,-0.90840640452911381
+"Table 3, six district case",mixed.rel,value,$-$0.93,-0.93000000000000005,2,-0.92985705803802643
+"Table 3, six district case",mixed.rel,interval_low,$-$0.93,-0.93000000000000005,2,-0.93120273444171586
+"Table 3, six district case",mixed.rel,interval_high,$-$0.93,-0.93000000000000005,2,-0.92847754425630835
+"Table 3, six district case",precautionary.rel,value,$-$0.98,-0.97999999999999998,2,-0.98338228376065784
+"Table 3, six district case",precautionary.rel,interval_low,$-$0.98,-0.97999999999999998,2,-0.98397018272656012
+"Table 3, six district case",precautionary.rel,interval_high,$-$0.98,-0.97999999999999998,2,-0.98283636275660491
+"Table 3, six district case",routine.wt,value,+59,59,0,59.302466156442264
+"Table 3, six district case",routine.wt,interval_low,59,59,0,58.578289417376745
+"Table 3, six district case",routine.wt,interval_high,60,60,0,59.988369766964574
+"Table 3, six district case",mixed.wt,value,+92,92,0,91.554952804535617
+"Table 3, six district case",mixed.wt,interval_low,91,91,0,90.614703939021098
+"Table 3, six district case",mixed.wt,interval_high,92,92,0,92.471885760333677
+"Table 3, six district case",precautionary.wt,value,+103,103,0,102.63318815879614
+"Table 3, six district case",precautionary.wt,interval_low,102,102,0,101.84260582221869
+"Table 3, six district case",precautionary.wt,interval_high,104,104,0,103.54880469046496
+"Table 3, six district case",routine.nvd,value,+0.043,0.042999999999999997,3,0.043240713850750005
+"Table 3, six district case",routine.nvd,interval_low,0.043,0.042999999999999997,3,0.042921302381881805
+"Table 3, six district case",routine.nvd,interval_high,0.044,0.043999999999999997,3,0.043555306043766305
+"Table 3, six district case",mixed.nvd,value,+0.048,0.048000000000000001,3,0.04804434354393089
+"Table 3, six district case",mixed.nvd,interval_low,0.048,0.048000000000000001,3,0.047773548638135988
+"Table 3, six district case",mixed.nvd,interval_high,0.048,0.048000000000000001,3,0.048318637232945924
+"Table 3, six district case",precautionary.nvd,value,+0.082,0.082000000000000003,3,0.081664090164483977
+"Table 3, six district case",precautionary.nvd,interval_low,0.081,0.081000000000000003,3,0.081283639876366762
+"Table 3, six district case",precautionary.nvd,interval_high,0.082,0.082000000000000003,3,0.082050309918987221
+"Table 3, six district case",routine.tlr,value,+1.33,1.3300000000000001,2,1.3345786956834675
+"Table 3, six district case",routine.tlr,interval_low,1.33,1.3300000000000001,2,1.3340769087815303
+"Table 3, six district case",routine.tlr,interval_high,1.34,1.3400000000000001,2,1.3351364239888961
+"Table 3, six district case",mixed.tlr,value,+1.33,1.3300000000000001,2,1.3282536028143161
+"Table 3, six district case",mixed.tlr,interval_low,1.33,1.3300000000000001,2,1.3275673156322116
+"Table 3, six district case",mixed.tlr,interval_high,1.33,1.3300000000000001,2,1.3290479267359756
+"Table 3, six district case",precautionary.tlr,value,+1.35,1.3500000000000001,2,1.3452357005925213
+"Table 3, six district case",precautionary.tlr,interval_low,1.34,1.3400000000000001,2,1.3447100612849081
+"Table 3, six district case",precautionary.tlr,interval_high,1.35,1.3500000000000001,2,1.3457595487903473
+Section 4 exhibit (b),normal.uf,uncertainty_10,$\pm$3.5\%,3.5,1,3.4512734852172566
+Section 4 exhibit (b),normal.uf,uncertainty_100,$\pm$1.0\%,1,1,1.0047685280318097
+Section 4 exhibit (b),normal.uf,uncertainty_300,$\pm$0.7\%,0.69999999999999996,1,0.67286337212684721
+Section 4 exhibit (b),normal.rel,uncertainty_10,$\pm$2.2\%,2.2000000000000002,1,2.2160514398185698
+Section 4 exhibit (b),normal.rel,uncertainty_100,$\pm$0.3\%,0.29999999999999999,1,0.30249512025693515
+Section 4 exhibit (b),normal.rel,uncertainty_300,$\pm$0.16\%,0.16,2,0.15859541405616187
+Section 4 exhibit (b),normal.wt,uncertainty_10,0~min\rlap{\textsuperscript{a}},,,
+Section 4 exhibit (b),normal.wt,uncertainty_100,0~min\rlap{\textsuperscript{a}},,,
+Section 4 exhibit (b),normal.wt,uncertainty_300,0~min\rlap{\textsuperscript{a}},,,
+Section 4 exhibit (b),normal.nvd,uncertainty_10,$\pm$2.0\%,2,1,2.002625498053026
+Section 4 exhibit (b),normal.nvd,uncertainty_100,$\pm$0.5\%,0.5,1,0.50773032826784714
+Section 4 exhibit (b),normal.nvd,uncertainty_300,$\pm$0.3\%,0.29999999999999999,1,0.30232591589488028
+Section 4 exhibit (b),normal.tlr,uncertainty_10,$\pm$0.6\%,0.59999999999999998,1,0.56406629853754886
+Section 4 exhibit (b),normal.tlr,uncertainty_100,$\pm$0.1\%,0.10000000000000001,1,0.14376154290300933
+Section 4 exhibit (b),normal.tlr,uncertainty_300,$\pm$0.09\%,0.089999999999999997,2,0.093030072400708236
+Section 4 exhibit (b),routine.uf.during,uncertainty_10,$\pm$5.7\%,5.7000000000000002,1,5.6952176715942633
+Section 4 exhibit (b),routine.uf.during,uncertainty_100,$\pm$1.8\%,1.8,1,1.7867493685621376
+Section 4 exhibit (b),routine.uf.during,uncertainty_300,$\pm$1.1\%,1.1000000000000001,1,1.1369051242589838
+Section 4 exhibit (b),routine.uf.after,uncertainty_10,$\pm$12.4\%,12.4,1,12.435117604184869
+Section 4 exhibit (b),routine.uf.after,uncertainty_100,$\pm$3.5\%,3.5,1,3.50133437996422
+Section 4 exhibit (b),routine.uf.after,uncertainty_300,$\pm$2.0\%,2,1,2.02014578124371
+Section 4 exhibit (b),routine.rel.during,uncertainty_10,$\pm$1.4\%,1.3999999999999999,1,1.446916339014644
+Section 4 exhibit (b),routine.rel.during,uncertainty_100,$\pm$0.4\%,0.40000000000000002,1,0.44558665704207456
+Section 4 exhibit (b),routine.rel.during,uncertainty_300,$\pm$0.2\%,0.20000000000000001,1,0.18146786241311996
+Section 4 exhibit (b),routine.rel.after,uncertainty_10,$\pm$5.3\%,5.2999999999999998,1,5.2907787512983697
+Section 4 exhibit (b),routine.rel.after,uncertainty_100,$\pm$2.1\%,2.1000000000000001,1,2.0874831492124595
+Section 4 exhibit (b),routine.rel.after,uncertainty_300,$\pm$1.3\%,1.3,1,1.2871465308438019
+Section 4 exhibit (b),routine.wt.during,uncertainty_10,$\pm$4.3\%,4.2999999999999998,1,4.2645466469840665
+Section 4 exhibit (b),routine.wt.during,uncertainty_100,$\pm$1.1\%,1.1000000000000001,1,1.0598635068414526
+Section 4 exhibit (b),routine.wt.during,uncertainty_300,$\pm$0.6\%,0.59999999999999998,1,0.60941718568631675
+Section 4 exhibit (b),routine.wt.after,uncertainty_10,$\pm$4.1\%,4.0999999999999996,1,4.0813740778177436
+Section 4 exhibit (b),routine.wt.after,uncertainty_100,$\pm$1.9\%,1.8999999999999999,1,1.9148610709183307
+Section 4 exhibit (b),routine.wt.after,uncertainty_300,$\pm$1.2\%,1.2,1,1.2211578809473334
+Section 4 exhibit (b),routine.nvd.during,uncertainty_10,$\pm$1.9\%,1.8999999999999999,1,1.8732093888314485
+Section 4 exhibit (b),routine.nvd.during,uncertainty_100,$\pm$1.2\%,1.2,1,1.2146083569567434
+Section 4 exhibit (b),routine.nvd.during,uncertainty_300,$\pm$0.7\%,0.69999999999999996,1,0.73868222890742052
+Section 4 exhibit (b),routine.nvd.after,uncertainty_10,$\pm$6.4\%,6.4000000000000004,1,6.4311523901216789
+Section 4 exhibit (b),routine.nvd.after,uncertainty_100,$\pm$2.3\%,2.2999999999999998,1,2.281031534123569
+Section 4 exhibit (b),routine.nvd.after,uncertainty_300,$\pm$1.3\%,1.3,1,1.267201386757967
+Section 4 exhibit (b),routine.tlr.during,uncertainty_10,$\pm$0.2\%,0.20000000000000001,1,0.15116890201827402
+Section 4 exhibit (b),routine.tlr.during,uncertainty_100,$\pm$0.08\%,0.080000000000000002,2,0.076904064733835806
+Section 4 exhibit (b),routine.tlr.during,uncertainty_300,$\pm$0.04\%,0.040000000000000001,2,0.04179058958699515
+Section 4 exhibit (b),routine.tlr.after,uncertainty_10,$\pm$6.1\%,6.0999999999999996,1,6.0757269374216225
+Section 4 exhibit (b),routine.tlr.after,uncertainty_100,$\pm$2.2\%,2.2000000000000002,1,2.1551942030418902
+Section 4 exhibit (b),routine.tlr.after,uncertainty_300,$\pm$1.3\%,1.3,1,1.2581444182945016
+Section 4 exhibit (b),precautionary.uf.during,uncertainty_10,$\pm$15.3\%,15.300000000000001,1,15.269071918275563
+Section 4 exhibit (b),precautionary.uf.during,uncertainty_100,$\pm$1.8\%,1.8,1,1.7652302242521567
+Section 4 exhibit (b),precautionary.uf.during,uncertainty_300,$\pm$1.0\%,1,1,0.9780195437105984
+Section 4 exhibit (b),precautionary.uf.after,uncertainty_10,$\pm$13.0\%,13,1,13.02583451198727
+Section 4 exhibit (b),precautionary.uf.after,uncertainty_100,$\pm$4.1\%,4.0999999999999996,1,4.1294006900781906
+Section 4 exhibit (b),precautionary.uf.after,uncertainty_300,$\pm$2.3\%,2.2999999999999998,1,2.2801622924300453
+Section 4 exhibit (b),precautionary.rel.during,uncertainty_10,$\pm$0.7\%,0.69999999999999996,1,0.69953224547440029
+Section 4 exhibit (b),precautionary.rel.during,uncertainty_100,$\pm$0.10\%,0.10000000000000001,2,0.099480740926593619
+Section 4 exhibit (b),precautionary.rel.during,uncertainty_300,$\pm$0.06\%,0.059999999999999998,2,0.059783359494135956
+Section 4 exhibit (b),precautionary.rel.after,uncertainty_10,$\pm$40.5\%,40.5,1,40.51668138784509
+Section 4 exhibit (b),precautionary.rel.after,uncertainty_100,$\pm$12.6\%,12.6,1,12.61498599958394
+Section 4 exhibit (b),precautionary.rel.after,uncertainty_300,$\pm$7.1\%,7.0999999999999996,1,7.0818084109913348
+Section 4 exhibit (b),precautionary.wt.during,uncertainty_10,$\pm$4.7\%,4.7000000000000002,1,4.6634796477242251
+Section 4 exhibit (b),precautionary.wt.during,uncertainty_100,$\pm$1.4\%,1.3999999999999999,1,1.3607027224796124
+Section 4 exhibit (b),precautionary.wt.during,uncertainty_300,$\pm$0.9\%,0.90000000000000002,1,0.89212519662953171
+Section 4 exhibit (b),precautionary.wt.after,uncertainty_10,$\pm$52.7\%,52.700000000000003,1,52.661875397165829
+Section 4 exhibit (b),precautionary.wt.after,uncertainty_100,$\pm$15.5\%,15.5,1,15.49438701713478
+Section 4 exhibit (b),precautionary.wt.after,uncertainty_300,$\pm$9.3\%,9.3000000000000007,1,9.3291054734657646
+Section 4 exhibit (b),precautionary.nvd.during,uncertainty_10,$\pm$3.5\%,3.5,1,3.4691124549891676
+Section 4 exhibit (b),precautionary.nvd.during,uncertainty_100,$\pm$0.8\%,0.80000000000000004,1,0.84771136063369157
+Section 4 exhibit (b),precautionary.nvd.during,uncertainty_300,$\pm$0.5\%,0.5,1,0.47293706906590038
+Section 4 exhibit (b),precautionary.nvd.after,uncertainty_10,$\pm$11.4\%,11.4,1,11.415673824358571
+Section 4 exhibit (b),precautionary.nvd.after,uncertainty_100,$\pm$4.2\%,4.2000000000000002,1,4.2096990107717938
+Section 4 exhibit (b),precautionary.nvd.after,uncertainty_300,$\pm$2.7\%,2.7000000000000002,1,2.6689383892593024
+Section 4 exhibit (b),precautionary.tlr.during,uncertainty_10,$\pm$0.2\%,0.20000000000000001,1,0.23976096445571105
+Section 4 exhibit (b),precautionary.tlr.during,uncertainty_100,$\pm$0.09\%,0.089999999999999997,2,0.088079537316848908
+Section 4 exhibit (b),precautionary.tlr.during,uncertainty_300,$\pm$0.04\%,0.040000000000000001,2,0.03907414197985206
+Section 4 exhibit (b),precautionary.tlr.after,uncertainty_10,$\pm$4.2\%,4.2000000000000002,1,4.2097185199231486
+Section 4 exhibit (b),precautionary.tlr.after,uncertainty_100,$\pm$2.2\%,2.2000000000000002,1,2.220189084239232
+Section 4 exhibit (b),precautionary.tlr.after,uncertainty_300,$\pm$1.3\%,1.3,1,1.3229263368348652
+Section 4 exhibit (b),mixed.uf.during,uncertainty_10,$\pm$5.8\%,5.7999999999999998,1,5.8271482936711774
+Section 4 exhibit (b),mixed.uf.during,uncertainty_100,$\pm$2.0\%,2,1,2.0089670650510514
+Section 4 exhibit (b),mixed.uf.during,uncertainty_300,$\pm$1.2\%,1.2,1,1.2144976947217525
+Section 4 exhibit (b),mixed.uf.after,uncertainty_10,$\pm$28.3\%,28.300000000000001,1,28.329931434512709
+Section 4 exhibit (b),mixed.uf.after,uncertainty_100,$\pm$7.6\%,7.5999999999999996,1,7.5641838588274943
+Section 4 exhibit (b),mixed.uf.after,uncertainty_300,$\pm$4.1\%,4.0999999999999996,1,4.1493672954737546
+Section 4 exhibit (b),mixed.rel.during,uncertainty_10,$\pm$1.2\%,1.2,1,1.2035236190914698
+Section 4 exhibit (b),mixed.rel.during,uncertainty_100,$\pm$0.3\%,0.29999999999999999,1,0.26863888466380981
+Section 4 exhibit (b),mixed.rel.during,uncertainty_300,$\pm$0.1\%,0.10000000000000001,1,0.1483576179578413
+Section 4 exhibit (b),mixed.rel.after,uncertainty_10,$\pm$3.6\%,3.6000000000000001,1,3.5733466702308707
+Section 4 exhibit (b),mixed.rel.after,uncertainty_100,$\pm$1.6\%,1.6000000000000001,1,1.5663734799201037
+Section 4 exhibit (b),mixed.rel.after,uncertainty_300,$\pm$0.9\%,0.90000000000000002,1,0.9345733742161656
+Section 4 exhibit (b),mixed.wt.during,uncertainty_10,$\pm$6.0\%,6,1,5.9700982411378494
+Section 4 exhibit (b),mixed.wt.during,uncertainty_100,$\pm$1.6\%,1.6000000000000001,1,1.5726727276988564
+Section 4 exhibit (b),mixed.wt.during,uncertainty_300,$\pm$0.9\%,0.90000000000000002,1,0.92689141728047464
+Section 4 exhibit (b),mixed.wt.after,uncertainty_10,$\pm$4.6\%,4.5999999999999996,1,4.5946412637531964
+Section 4 exhibit (b),mixed.wt.after,uncertainty_100,$\pm$1.8\%,1.8,1,1.8263857704578288
+Section 4 exhibit (b),mixed.wt.after,uncertainty_300,$\pm$1.0\%,1,1,1.026977609307379
+Section 4 exhibit (b),mixed.nvd.during,uncertainty_10,$\pm$4.3\%,4.2999999999999998,1,4.2815222840592613
+Section 4 exhibit (b),mixed.nvd.during,uncertainty_100,$\pm$1.0\%,1,1,1.0131665428939167
+Section 4 exhibit (b),mixed.nvd.during,uncertainty_300,$\pm$0.6\%,0.59999999999999998,1,0.57091775801708089
+Section 4 exhibit (b),mixed.nvd.after,uncertainty_10,$\pm$8.0\%,8,1,7.956884828754462
+Section 4 exhibit (b),mixed.nvd.after,uncertainty_100,$\pm$2.9\%,2.8999999999999999,1,2.9104239423949996
+Section 4 exhibit (b),mixed.nvd.after,uncertainty_300,$\pm$1.6\%,1.6000000000000001,1,1.60493037535799
+Section 4 exhibit (b),mixed.tlr.during,uncertainty_10,$\pm$0.2\%,0.20000000000000001,1,0.2229829631926411
+Section 4 exhibit (b),mixed.tlr.during,uncertainty_100,$\pm$0.09\%,0.089999999999999997,2,0.093918048701748719
+Section 4 exhibit (b),mixed.tlr.during,uncertainty_300,$\pm$0.06\%,0.059999999999999998,2,0.059802128146043472
+Section 4 exhibit (b),mixed.tlr.after,uncertainty_10,$\pm$6.4\%,6.4000000000000004,1,6.3618384587761927
+Section 4 exhibit (b),mixed.tlr.after,uncertainty_100,$\pm$2.4\%,2.3999999999999999,1,2.3645227932939452
+Section 4 exhibit (b),mixed.tlr.after,uncertainty_300,$\pm$1.4\%,1.3999999999999999,1,1.4324769709282117
+SD Table S28,normal.uf,estimate_300,0.49,0.48999999999999999,2,0.48842154333333326
+SD Table S28,normal.uf,uncertainty_10,$\pm3.5\%$,3.5,1,3.4512734852172566
+SD Table S28,normal.uf,uncertainty_25,$\pm2.4\%$,2.3999999999999999,1,2.4160980815778701
+SD Table S28,normal.uf,uncertainty_50,$\pm1.6\%$,1.6000000000000001,1,1.598535975223947
+SD Table S28,normal.uf,uncertainty_100,$\pm1.0\%$,1,1,1.0047685280318097
+SD Table S28,normal.uf,uncertainty_150,$\pm0.9\%$,0.90000000000000002,1,0.86195213717390362
+SD Table S28,normal.uf,uncertainty_200,$\pm0.8\%$,0.80000000000000004,1,0.76336334130874739
+SD Table S28,normal.uf,uncertainty_250,$\pm0.7\%$,0.69999999999999996,1,0.694079588866793
+SD Table S28,normal.uf,uncertainty_300,$\pm0.7\%$,0.69999999999999996,1,0.67286337212684721
+SD Table S28,normal.rel,estimate_300,0.990,0.98999999999999999,3,0.98990916806846907
+SD Table S28,normal.rel,uncertainty_10,$\pm2.2\%$,2.2000000000000002,1,2.2160514398185698
+SD Table S28,normal.rel,uncertainty_25,$\pm1.4\%$,1.3999999999999999,1,1.3999316473000736
+SD Table S28,normal.rel,uncertainty_50,$\pm0.9\%$,0.90000000000000002,1,0.92334777288760839
+SD Table S28,normal.rel,uncertainty_100,$\pm0.3\%$,0.29999999999999999,1,0.30249512025693515
+SD Table S28,normal.rel,uncertainty_150,$\pm0.3\%$,0.29999999999999999,1,0.31341937602549486
+SD Table S28,normal.rel,uncertainty_200,$\pm0.2\%$,0.20000000000000001,1,0.19911518632438888
+SD Table S28,normal.rel,uncertainty_250,$\pm0.2\%$,0.20000000000000001,1,0.17448381203309773
+SD Table S28,normal.rel,uncertainty_300,$\pm0.2\%$,0.20000000000000001,1,0.15859541405616187
+SD Table S28,normal.nvd,estimate_300,0.053,0.052999999999999999,3,0.052838396666666669
+SD Table S28,normal.nvd,uncertainty_10,$\pm2.0\%$,2,1,2.002625498053026
+SD Table S28,normal.nvd,uncertainty_25,$\pm1.0\%$,1,1,0.95372949352539516
+SD Table S28,normal.nvd,uncertainty_50,$\pm0.9\%$,0.90000000000000002,1,0.92047232298795001
+SD Table S28,normal.nvd,uncertainty_100,$\pm0.5\%$,0.5,1,0.50773032826784714
+SD Table S28,normal.nvd,uncertainty_150,$\pm0.4\%$,0.40000000000000002,1,0.42231869815592982
+SD Table S28,normal.nvd,uncertainty_200,$\pm0.4\%$,0.40000000000000002,1,0.36404065448840767
+SD Table S28,normal.nvd,uncertainty_250,$\pm0.3\%$,0.29999999999999999,1,0.31198576610035389
+SD Table S28,normal.nvd,uncertainty_300,$\pm0.3\%$,0.29999999999999999,1,0.30232591589488028
+SD Table S28,normal.tlr,estimate_300,0.86,0.85999999999999999,2,0.85796763999999992
+SD Table S28,normal.tlr,uncertainty_10,$\pm0.6\%$,0.59999999999999998,1,0.56406629853754886
+SD Table S28,normal.tlr,uncertainty_25,$\pm0.3\%$,0.29999999999999999,1,0.30912016641383122
+SD Table S28,normal.tlr,uncertainty_50,$\pm0.2\%$,0.20000000000000001,1,0.23131837339425451
+SD Table S28,normal.tlr,uncertainty_100,$\pm0.1\%$,0.10000000000000001,1,0.14376154290300933
+SD Table S28,normal.tlr,uncertainty_150,$\pm0.1\%$,0.10000000000000001,1,0.11354969201981102
+SD Table S28,normal.tlr,uncertainty_200,$\pm0.1\%$,0.10000000000000001,1,0.10355250063292591
+SD Table S28,normal.tlr,uncertainty_250,$\pm0.1\%$,0.10000000000000001,1,0.10064165103120476
+SD Table S28,normal.tlr,uncertainty_300,$\pm0.09\%$,0.089999999999999997,2,0.093030072400708236
+SD Table S28,routine.uf.during,estimate_300,+416,416,0,416.29890686035156
+SD Table S28,routine.uf.during,uncertainty_10,$\pm5.7\%$,5.7000000000000002,1,5.6952176715942633
+SD Table S28,routine.uf.during,uncertainty_25,$\pm3.1\%$,3.1000000000000001,1,3.1482373507295573
+SD Table S28,routine.uf.during,uncertainty_50,$\pm2.7\%$,2.7000000000000002,1,2.7024940589310211
+SD Table S28,routine.uf.during,uncertainty_100,$\pm1.8\%$,1.8,1,1.7867493685621376
+SD Table S28,routine.uf.during,uncertainty_150,$\pm1.6\%$,1.6000000000000001,1,1.5988101196878675
+SD Table S28,routine.uf.during,uncertainty_200,$\pm1.4\%$,1.3999999999999999,1,1.3588104673306496
+SD Table S28,routine.uf.during,uncertainty_250,$\pm1.2\%$,1.2,1,1.1768433249216941
+SD Table S28,routine.uf.during,uncertainty_300,$\pm1.1\%$,1.1000000000000001,1,1.1369051242589838
+SD Table S28,routine.uf.during,uncertainty_786,$\pm0.7\%$,0.69999999999999996,1,0.69118298740139061
+SD Table S28,routine.rel.during,estimate_300,$-$0.91,-0.91000000000000003,2,-0.90992402643303616
+SD Table S28,routine.rel.during,uncertainty_10,$\pm1.4\%$,1.3999999999999999,1,1.446916339014644
+SD Table S28,routine.rel.during,uncertainty_25,$\pm0.9\%$,0.90000000000000002,1,0.89410215108206537
+SD Table S28,routine.rel.during,uncertainty_50,$\pm0.6\%$,0.59999999999999998,1,0.61334759284205553
+SD Table S28,routine.rel.during,uncertainty_100,$\pm0.4\%$,0.40000000000000002,1,0.44558665704207456
+SD Table S28,routine.rel.during,uncertainty_150,$\pm0.3\%$,0.29999999999999999,1,0.2819206423703588
+SD Table S28,routine.rel.during,uncertainty_200,$\pm0.3\%$,0.29999999999999999,1,0.26674977944505796
+SD Table S28,routine.rel.during,uncertainty_250,$\pm0.2\%$,0.20000000000000001,1,0.22768662124918781
+SD Table S28,routine.rel.during,uncertainty_300,$\pm0.2\%$,0.20000000000000001,1,0.18146786241311996
+SD Table S28,routine.rel.during,uncertainty_786,$\pm0.1\%$,0.10000000000000001,1,0.13453431952684458
+SD Table S28,routine.wt.during,estimate_300,+47,47,0,47.0350627382036
+SD Table S28,routine.wt.during,uncertainty_10,$\pm4.3\%$,4.2999999999999998,1,4.2645466469840665
+SD Table S28,routine.wt.during,uncertainty_25,$\pm2.4\%$,2.3999999999999999,1,2.3749932115440839
+SD Table S28,routine.wt.during,uncertainty_50,$\pm1.6\%$,1.6000000000000001,1,1.6420296638270593
+SD Table S28,routine.wt.during,uncertainty_100,$\pm1.1\%$,1.1000000000000001,1,1.0598635068414526
+SD Table S28,routine.wt.during,uncertainty_150,$\pm0.9\%$,0.90000000000000002,1,0.88930879824594355
+SD Table S28,routine.wt.during,uncertainty_200,$\pm0.8\%$,0.80000000000000004,1,0.77535017873076595
+SD Table S28,routine.wt.during,uncertainty_250,$\pm0.7\%$,0.69999999999999996,1,0.6845034139055759
+SD Table S28,routine.wt.during,uncertainty_300,$\pm0.6\%$,0.59999999999999998,1,0.60941718568631675
+SD Table S28,routine.wt.during,uncertainty_786,$\pm0.4\%$,0.40000000000000002,1,0.37800115914243265
+SD Table S28,routine.nvd.during,estimate_300,+0.043,0.042999999999999997,3,0.043240713850750005
+SD Table S28,routine.nvd.during,uncertainty_10,$\pm1.9\%$,1.8999999999999999,1,1.8732093888314485
+SD Table S28,routine.nvd.during,uncertainty_25,$\pm1.7\%$,1.7,1,1.6877023100815689
+SD Table S28,routine.nvd.during,uncertainty_50,$\pm1.5\%$,1.5,1,1.4924033157693772
+SD Table S28,routine.nvd.during,uncertainty_100,$\pm1.2\%$,1.2,1,1.2146083569567434
+SD Table S28,routine.nvd.during,uncertainty_150,$\pm1.1\%$,1.1000000000000001,1,1.0503126330363832
+SD Table S28,routine.nvd.during,uncertainty_200,$\pm0.9\%$,0.90000000000000002,1,0.90207744561805392
+SD Table S28,routine.nvd.during,uncertainty_250,$\pm0.8\%$,0.80000000000000004,1,0.79958036155985579
+SD Table S28,routine.nvd.during,uncertainty_300,$\pm0.7\%$,0.69999999999999996,1,0.73868222890742052
+SD Table S28,routine.nvd.during,uncertainty_786,$\pm0.5\%$,0.5,1,0.48589826203401471
+SD Table S28,routine.tlr.during,estimate_300,+1.33,1.3300000000000001,2,1.3345786956834675
+SD Table S28,routine.tlr.during,uncertainty_10,$\pm0.2\%$,0.20000000000000001,1,0.15116890201827402
+SD Table S28,routine.tlr.during,uncertainty_25,$\pm0.1\%$,0.10000000000000001,1,0.12593878261365485
+SD Table S28,routine.tlr.during,uncertainty_50,$\pm0.1\%$,0.10000000000000001,1,0.10831384772704368
+SD Table S28,routine.tlr.during,uncertainty_100,$\pm0.08\%$,0.080000000000000002,2,0.076904064733835806
+SD Table S28,routine.tlr.during,uncertainty_150,$\pm0.06\%$,0.059999999999999998,2,0.063282869359701649
+SD Table S28,routine.tlr.during,uncertainty_200,$\pm0.05\%$,0.050000000000000003,2,0.049495470615478071
+SD Table S28,routine.tlr.during,uncertainty_250,$\pm0.05\%$,0.050000000000000003,2,0.046500649852546219
+SD Table S28,routine.tlr.during,uncertainty_300,$\pm0.04\%$,0.040000000000000001,2,0.04179058958699515
+SD Table S28,routine.tlr.during,uncertainty_786,$\pm0.03\%$,0.029999999999999999,2,0.025076194566558352
+SD Table S28,routine.uf.after,estimate_300,+64,64,0,64.397766558329266
+SD Table S28,routine.uf.after,uncertainty_10,$\pm12.4\%$,12.4,1,12.435117604184869
+SD Table S28,routine.uf.after,uncertainty_25,$\pm6.8\%$,6.7999999999999998,1,6.7818413329244267
+SD Table S28,routine.uf.after,uncertainty_50,$\pm5.4\%$,5.4000000000000004,1,5.3712974325609864
+SD Table S28,routine.uf.after,uncertainty_100,$\pm3.5\%$,3.5,1,3.50133437996422
+SD Table S28,routine.uf.after,uncertainty_150,$\pm2.8\%$,2.7999999999999998,1,2.7988374550666855
+SD Table S28,routine.uf.after,uncertainty_200,$\pm2.5\%$,2.5,1,2.4724519319782359
+SD Table S28,routine.uf.after,uncertainty_250,$\pm2.1\%$,2.1000000000000001,1,2.0714865104930595
+SD Table S28,routine.uf.after,uncertainty_300,$\pm2.0\%$,2,1,2.02014578124371
+SD Table S28,routine.uf.after,uncertainty_786,$\pm1.2\%$,1.2,1,1.1857760970490721
+SD Table S28,routine.rel.after,estimate_300,$-$0.48,-0.47999999999999998,2,-0.48252949011514507
+SD Table S28,routine.rel.after,uncertainty_10,$\pm5.3\%$,5.2999999999999998,1,5.2907787512983697
+SD Table S28,routine.rel.after,uncertainty_25,$\pm3.0\%$,3,1,3.0143063540513815
+SD Table S28,routine.rel.after,uncertainty_50,$\pm2.4\%$,2.3999999999999999,1,2.3821803202824121
+SD Table S28,routine.rel.after,uncertainty_100,$\pm2.1\%$,2.1000000000000001,1,2.0874831492124595
+SD Table S28,routine.rel.after,uncertainty_150,$\pm1.7\%$,1.7,1,1.717284281131739
+SD Table S28,routine.rel.after,uncertainty_200,$\pm1.5\%$,1.5,1,1.5011007116109858
+SD Table S28,routine.rel.after,uncertainty_250,$\pm1.4\%$,1.3999999999999999,1,1.3633991201648719
+SD Table S28,routine.rel.after,uncertainty_300,$\pm1.3\%$,1.3,1,1.2871465308438019
+SD Table S28,routine.rel.after,uncertainty_786,$\pm0.7\%$,0.69999999999999996,1,0.72852848043905527
+SD Table S28,routine.wt.after,estimate_300,+59,59,0,59.302466156442264
+SD Table S28,routine.wt.after,uncertainty_10,$\pm4.1\%$,4.0999999999999996,1,4.0813740778177436
+SD Table S28,routine.wt.after,uncertainty_25,$\pm3.1\%$,3.1000000000000001,1,3.0587006354255655
+SD Table S28,routine.wt.after,uncertainty_50,$\pm2.4\%$,2.3999999999999999,1,2.3765814269057084
+SD Table S28,routine.wt.after,uncertainty_100,$\pm1.9\%$,1.8999999999999999,1,1.9148610709183307
+SD Table S28,routine.wt.after,uncertainty_150,$\pm1.6\%$,1.6000000000000001,1,1.6485956346945092
+SD Table S28,routine.wt.after,uncertainty_200,$\pm1.5\%$,1.5,1,1.4630214597528921
+SD Table S28,routine.wt.after,uncertainty_250,$\pm1.3\%$,1.3,1,1.2892988028019303
+SD Table S28,routine.wt.after,uncertainty_300,$\pm1.2\%$,1.2,1,1.2211578809473334
+SD Table S28,routine.wt.after,uncertainty_786,$\pm0.7\%$,0.69999999999999996,1,0.71694415170411951
+SD Table S28,routine.nvd.after,estimate_300,+0.016,0.016,3,0.016445973408252521
+SD Table S28,routine.nvd.after,uncertainty_10,$\pm6.4\%$,6.4000000000000004,1,6.4311523901216789
+SD Table S28,routine.nvd.after,uncertainty_25,$\pm3.8\%$,3.7999999999999998,1,3.8193320343045056
+SD Table S28,routine.nvd.after,uncertainty_50,$\pm2.7\%$,2.7000000000000002,1,2.7410516262062306
+SD Table S28,routine.nvd.after,uncertainty_100,$\pm2.3\%$,2.2999999999999998,1,2.281031534123569
+SD Table S28,routine.nvd.after,uncertainty_150,$\pm1.8\%$,1.8,1,1.7896204009646477
+SD Table S28,routine.nvd.after,uncertainty_200,$\pm1.5\%$,1.5,1,1.4837449420005004
+SD Table S28,routine.nvd.after,uncertainty_250,$\pm1.3\%$,1.3,1,1.3179107416851179
+SD Table S28,routine.nvd.after,uncertainty_300,$\pm1.3\%$,1.3,1,1.267201386757967
+SD Table S28,routine.nvd.after,uncertainty_786,$\pm0.8\%$,0.80000000000000004,1,0.81226776557434388
+SD Table S28,routine.tlr.after,estimate_300,+0.08,0.080000000000000002,2,0.079438094572472306
+SD Table S28,routine.tlr.after,uncertainty_10,$\pm6.1\%$,6.0999999999999996,1,6.0757269374216225
+SD Table S28,routine.tlr.after,uncertainty_25,$\pm3.6\%$,3.6000000000000001,1,3.6127448762296424
+SD Table S28,routine.tlr.after,uncertainty_50,$\pm2.7\%$,2.7000000000000002,1,2.7145319763055773
+SD Table S28,routine.tlr.after,uncertainty_100,$\pm2.2\%$,2.2000000000000002,1,2.1551942030418902
+SD Table S28,routine.tlr.after,uncertainty_150,$\pm1.8\%$,1.8,1,1.7517862202209549
+SD Table S28,routine.tlr.after,uncertainty_200,$\pm1.5\%$,1.5,1,1.5307878792640783
+SD Table S28,routine.tlr.after,uncertainty_250,$\pm1.3\%$,1.3,1,1.3004173648605872
+SD Table S28,routine.tlr.after,uncertainty_300,$\pm1.3\%$,1.3,1,1.2581444182945016
+SD Table S28,routine.tlr.after,uncertainty_786,$\pm0.8\%$,0.80000000000000004,1,0.79761387007038254
+SD Table S28,precautionary.uf.during,estimate_300,+474,474,0,473.72901916503906
+SD Table S28,precautionary.uf.during,uncertainty_10,$\pm15.3\%$,15.300000000000001,1,15.269071918275563
+SD Table S28,precautionary.uf.during,uncertainty_25,$\pm3.9\%$,3.8999999999999999,1,3.9368141284393001
+SD Table S28,precautionary.uf.during,uncertainty_50,$\pm2.9\%$,2.8999999999999999,1,2.9202469503524755
+SD Table S28,precautionary.uf.during,uncertainty_100,$\pm1.8\%$,1.8,1,1.7652302242521567
+SD Table S28,precautionary.uf.during,uncertainty_150,$\pm1.4\%$,1.3999999999999999,1,1.4268231183733044
+SD Table S28,precautionary.uf.during,uncertainty_200,$\pm1.2\%$,1.2,1,1.1982888420645366
+SD Table S28,precautionary.uf.during,uncertainty_250,$\pm1.1\%$,1.1000000000000001,1,1.0501131293477199
+SD Table S28,precautionary.uf.during,uncertainty_300,$\pm1.0\%$,1,1,0.9780195437105984
+SD Table S28,precautionary.uf.during,uncertainty_786,$\pm0.6\%$,0.59999999999999998,1,0.60657275003018896
+SD Table S28,precautionary.rel.during,estimate_300,$-$0.98,-0.97999999999999998,2,-0.98338228376065784
+SD Table S28,precautionary.rel.during,uncertainty_10,$\pm0.7\%$,0.69999999999999996,1,0.69953224547440029
+SD Table S28,precautionary.rel.during,uncertainty_25,$\pm0.3\%$,0.29999999999999999,1,0.27272279247766756
+SD Table S28,precautionary.rel.during,uncertainty_50,$\pm0.1\%$,0.10000000000000001,1,0.14570349210674557
+SD Table S28,precautionary.rel.during,uncertainty_100,$\pm0.10\%$,0.10000000000000001,2,0.099480740926593619
+SD Table S28,precautionary.rel.during,uncertainty_150,$\pm0.09\%$,0.089999999999999997,2,0.089738878624696664
+SD Table S28,precautionary.rel.during,uncertainty_200,$\pm0.08\%$,0.080000000000000002,2,0.081949485093846558
+SD Table S28,precautionary.rel.during,uncertainty_250,$\pm0.07\%$,0.070000000000000007,2,0.068966418243331343
+SD Table S28,precautionary.rel.during,uncertainty_300,$\pm0.06\%$,0.059999999999999998,2,0.059783359494135956
+SD Table S28,precautionary.rel.during,uncertainty_786,$\pm0.04\%$,0.040000000000000001,2,0.040976574094506654
+SD Table S28,precautionary.wt.during,estimate_300,+103,103,0,102.63318815879614
+SD Table S28,precautionary.wt.during,uncertainty_10,$\pm4.7\%$,4.7000000000000002,1,4.6634796477242251
+SD Table S28,precautionary.wt.during,uncertainty_25,$\pm3.0\%$,3,1,2.9615600666241
+SD Table S28,precautionary.wt.during,uncertainty_50,$\pm2.0\%$,2,1,1.9698201972305844
+SD Table S28,precautionary.wt.during,uncertainty_100,$\pm1.4\%$,1.3999999999999999,1,1.3607027224796124
+SD Table S28,precautionary.wt.during,uncertainty_150,$\pm1.2\%$,1.2,1,1.243957738609603
+SD Table S28,precautionary.wt.during,uncertainty_200,$\pm1.0\%$,1,1,0.99823528452366694
+SD Table S28,precautionary.wt.during,uncertainty_250,$\pm1.0\%$,1,1,0.96139385649979736
+SD Table S28,precautionary.wt.during,uncertainty_300,$\pm0.9\%$,0.90000000000000002,1,0.89212519662953171
+SD Table S28,precautionary.wt.during,uncertainty_786,$\pm0.6\%$,0.59999999999999998,1,0.5649116502761562
+SD Table S28,precautionary.nvd.during,estimate_300,+0.082,0.082000000000000003,3,0.081664090164483977
+SD Table S28,precautionary.nvd.during,uncertainty_10,$\pm3.5\%$,3.5,1,3.4691124549891676
+SD Table S28,precautionary.nvd.during,uncertainty_25,$\pm1.9\%$,1.8999999999999999,1,1.8600589331251884
+SD Table S28,precautionary.nvd.during,uncertainty_50,$\pm1.2\%$,1.2,1,1.2119898781203433
+SD Table S28,precautionary.nvd.during,uncertainty_100,$\pm0.8\%$,0.80000000000000004,1,0.84771136063369157
+SD Table S28,precautionary.nvd.during,uncertainty_150,$\pm0.7\%$,0.69999999999999996,1,0.6594525818150565
+SD Table S28,precautionary.nvd.during,uncertainty_200,$\pm0.6\%$,0.59999999999999998,1,0.56965765737940133
+SD Table S28,precautionary.nvd.during,uncertainty_250,$\pm0.5\%$,0.5,1,0.51791124721342752
+SD Table S28,precautionary.nvd.during,uncertainty_300,$\pm0.5\%$,0.5,1,0.47293706906590038
+SD Table S28,precautionary.nvd.during,uncertainty_786,$\pm0.3\%$,0.29999999999999999,1,0.27256945130211963
+SD Table S28,precautionary.tlr.during,estimate_300,+1.35,1.3500000000000001,2,1.3452357005925213
+SD Table S28,precautionary.tlr.during,uncertainty_10,$\pm0.2\%$,0.20000000000000001,1,0.23976096445571105
+SD Table S28,precautionary.tlr.during,uncertainty_25,$\pm0.1\%$,0.10000000000000001,1,0.14682452230844109
+SD Table S28,precautionary.tlr.during,uncertainty_50,$\pm0.10\%$,0.10000000000000001,2,0.099180960817549582
+SD Table S28,precautionary.tlr.during,uncertainty_100,$\pm0.09\%$,0.089999999999999997,2,0.088079537316848908
+SD Table S28,precautionary.tlr.during,uncertainty_150,$\pm0.07\%$,0.070000000000000007,2,0.06561954913864243
+SD Table S28,precautionary.tlr.during,uncertainty_200,$\pm0.05\%$,0.050000000000000003,2,0.053238164087360339
+SD Table S28,precautionary.tlr.during,uncertainty_250,$\pm0.05\%$,0.050000000000000003,2,0.047057236969262416
+SD Table S28,precautionary.tlr.during,uncertainty_300,$\pm0.04\%$,0.040000000000000001,2,0.03907414197985206
+SD Table S28,precautionary.tlr.during,uncertainty_786,$\pm0.03\%$,0.029999999999999999,2,0.028203068899637803
+SD Table S28,precautionary.uf.after,estimate_300,+126,126,0,125.93989433288574
+SD Table S28,precautionary.uf.after,uncertainty_10,$\pm13.0\%$,13,1,13.02583451198727
+SD Table S28,precautionary.uf.after,uncertainty_25,$\pm9.4\%$,9.4000000000000004,1,9.3749787348601945
+SD Table S28,precautionary.uf.after,uncertainty_50,$\pm6.3\%$,6.2999999999999998,1,6.2660501767962842
+SD Table S28,precautionary.uf.after,uncertainty_100,$\pm4.1\%$,4.0999999999999996,1,4.1294006900781906
+SD Table S28,precautionary.uf.after,uncertainty_150,$\pm3.3\%$,3.2999999999999998,1,3.3495871600698006
+SD Table S28,precautionary.uf.after,uncertainty_200,$\pm3.0\%$,3,1,2.9516039213949807
+SD Table S28,precautionary.uf.after,uncertainty_250,$\pm2.5\%$,2.5,1,2.4513377551644786
+SD Table S28,precautionary.uf.after,uncertainty_300,$\pm2.3\%$,2.2999999999999998,1,2.2801622924300453
+SD Table S28,precautionary.uf.after,uncertainty_786,$\pm1.4\%$,1.3999999999999999,1,1.3626285567278431
+SD Table S28,precautionary.rel.after,estimate_300,$-$0.11,-0.11,2,-0.1145418718280779
+SD Table S28,precautionary.rel.after,uncertainty_10,$\pm40.5\%$,40.5,1,40.51668138784509
+SD Table S28,precautionary.rel.after,uncertainty_25,$\pm21.4\%$,21.399999999999999,1,21.374416167184577
+SD Table S28,precautionary.rel.after,uncertainty_50,$\pm15.1\%$,15.1,1,15.143640552276873
+SD Table S28,precautionary.rel.after,uncertainty_100,$\pm12.6\%$,12.6,1,12.61498599958394
+SD Table S28,precautionary.rel.after,uncertainty_150,$\pm10.3\%$,10.300000000000001,1,10.275763778240536
+SD Table S28,precautionary.rel.after,uncertainty_200,$\pm9.4\%$,9.4000000000000004,1,9.3989498227777375
+SD Table S28,precautionary.rel.after,uncertainty_250,$\pm7.5\%$,7.5,1,7.4709620393818703
+SD Table S28,precautionary.rel.after,uncertainty_300,$\pm7.1\%$,7.0999999999999996,1,7.0818084109913348
+SD Table S28,precautionary.rel.after,uncertainty_786,$\pm4.0\%$,4,1,4.0091523162064346
+SD Table S28,precautionary.wt.after,estimate_300,+33,33,0,33.14256866145012
+SD Table S28,precautionary.wt.after,uncertainty_10,$\pm52.7\%$,52.700000000000003,1,52.661875397165829
+SD Table S28,precautionary.wt.after,uncertainty_25,$\pm32.4\%$,32.399999999999999,1,32.384606322067107
+SD Table S28,precautionary.wt.after,uncertainty_50,$\pm23.5\%$,23.5,1,23.477616756461437
+SD Table S28,precautionary.wt.after,uncertainty_100,$\pm15.5\%$,15.5,1,15.49438701713478
+SD Table S28,precautionary.wt.after,uncertainty_150,$\pm12.3\%$,12.300000000000001,1,12.337498415371224
+SD Table S28,precautionary.wt.after,uncertainty_200,$\pm11.4\%$,11.4,1,11.432557448730526
+SD Table S28,precautionary.wt.after,uncertainty_250,$\pm9.5\%$,9.5,1,9.4618352227210281
+SD Table S28,precautionary.wt.after,uncertainty_300,$\pm9.3\%$,9.3000000000000007,1,9.3291054734657646
+SD Table S28,precautionary.wt.after,uncertainty_786,$\pm5.9\%$,5.9000000000000004,1,5.883442427585412
+SD Table S28,precautionary.nvd.after,estimate_300,+0.006,0.0060000000000000001,3,0.0055419054765660147
+SD Table S28,precautionary.nvd.after,uncertainty_10,$\pm11.4\%$,11.4,1,11.415673824358571
+SD Table S28,precautionary.nvd.after,uncertainty_25,$\pm9.6\%$,9.5999999999999996,1,9.6085280612037689
+SD Table S28,precautionary.nvd.after,uncertainty_50,$\pm6.1\%$,6.0999999999999996,1,6.0802254085880731
+SD Table S28,precautionary.nvd.after,uncertainty_100,$\pm4.2\%$,4.2000000000000002,1,4.2096990107717938
+SD Table S28,precautionary.nvd.after,uncertainty_150,$\pm3.6\%$,3.6000000000000001,1,3.5644167464907301
+SD Table S28,precautionary.nvd.after,uncertainty_200,$\pm3.2\%$,3.2000000000000002,1,3.1768333733076242
+SD Table S28,precautionary.nvd.after,uncertainty_250,$\pm2.7\%$,2.7000000000000002,1,2.7415655128633181
+SD Table S28,precautionary.nvd.after,uncertainty_300,$\pm2.7\%$,2.7000000000000002,1,2.6689383892593024
+SD Table S28,precautionary.nvd.after,uncertainty_786,$\pm1.6\%$,1.6000000000000001,1,1.6252702164200561
+SD Table S28,precautionary.tlr.after,estimate_300,+0.06,0.059999999999999998,2,0.06484997796906096
+SD Table S28,precautionary.tlr.after,uncertainty_10,$\pm4.2\%$,4.2000000000000002,1,4.2097185199231486
+SD Table S28,precautionary.tlr.after,uncertainty_25,$\pm4.9\%$,4.9000000000000004,1,4.8576511723299225
+SD Table S28,precautionary.tlr.after,uncertainty_50,$\pm3.5\%$,3.5,1,3.4779194575837811
+SD Table S28,precautionary.tlr.after,uncertainty_100,$\pm2.2\%$,2.2000000000000002,1,2.220189084239232
+SD Table S28,precautionary.tlr.after,uncertainty_150,$\pm1.9\%$,1.8999999999999999,1,1.9276806917537381
+SD Table S28,precautionary.tlr.after,uncertainty_200,$\pm1.7\%$,1.7,1,1.6905942385386981
+SD Table S28,precautionary.tlr.after,uncertainty_250,$\pm1.4\%$,1.3999999999999999,1,1.4489974318815539
+SD Table S28,precautionary.tlr.after,uncertainty_300,$\pm1.3\%$,1.3,1,1.3229263368348652
+SD Table S28,precautionary.tlr.after,uncertainty_786,$\pm0.8\%$,0.80000000000000004,1,0.79202359604426231
+SD Table S28,mixed.uf.during,estimate_300,+357,357,0,357.0476045735677
+SD Table S28,mixed.uf.during,uncertainty_10,$\pm5.8\%$,5.7999999999999998,1,5.8271482936711774
+SD Table S28,mixed.uf.during,uncertainty_25,$\pm4.4\%$,4.4000000000000004,1,4.3566453713286322
+SD Table S28,mixed.uf.during,uncertainty_50,$\pm3.0\%$,3,1,3.0087104769349522
+SD Table S28,mixed.uf.during,uncertainty_100,$\pm2.0\%$,2,1,2.0089670650510514
+SD Table S28,mixed.uf.during,uncertainty_150,$\pm1.7\%$,1.7,1,1.7065520574627642
+SD Table S28,mixed.uf.during,uncertainty_200,$\pm1.4\%$,1.3999999999999999,1,1.4360203113567862
+SD Table S28,mixed.uf.during,uncertainty_250,$\pm1.3\%$,1.3,1,1.3396684715530431
+SD Table S28,mixed.uf.during,uncertainty_300,$\pm1.2\%$,1.2,1,1.2144976947217525
+SD Table S28,mixed.uf.during,uncertainty_786,$\pm0.8\%$,0.80000000000000004,1,0.81048710304901428
+SD Table S28,mixed.rel.during,estimate_300,$-$0.93,-0.93000000000000005,2,-0.92985705803802643
+SD Table S28,mixed.rel.during,uncertainty_10,$\pm1.2\%$,1.2,1,1.2035236190914698
+SD Table S28,mixed.rel.during,uncertainty_25,$\pm0.6\%$,0.59999999999999998,1,0.63981273616239853
+SD Table S28,mixed.rel.during,uncertainty_50,$\pm0.5\%$,0.5,1,0.52051404686745772
+SD Table S28,mixed.rel.during,uncertainty_100,$\pm0.3\%$,0.29999999999999999,1,0.26863888466380981
+SD Table S28,mixed.rel.during,uncertainty_150,$\pm0.2\%$,0.20000000000000001,1,0.20953281690599612
+SD Table S28,mixed.rel.during,uncertainty_200,$\pm0.2\%$,0.20000000000000001,1,0.18369919178811875
+SD Table S28,mixed.rel.during,uncertainty_250,$\pm0.2\%$,0.20000000000000001,1,0.1700859211157299
+SD Table S28,mixed.rel.during,uncertainty_300,$\pm0.1\%$,0.10000000000000001,1,0.1483576179578413
+SD Table S28,mixed.rel.during,uncertainty_786,$\pm0.09\%$,0.089999999999999997,2,0.094634510162852306
+SD Table S28,mixed.wt.during,estimate_300,+79,79,0,78.96741053439861
+SD Table S28,mixed.wt.during,uncertainty_10,$\pm6.0\%$,6,1,5.9700982411378494
+SD Table S28,mixed.wt.during,uncertainty_25,$\pm3.6\%$,3.6000000000000001,1,3.6023954450559361
+SD Table S28,mixed.wt.during,uncertainty_50,$\pm2.2\%$,2.2000000000000002,1,2.2237935612648476
+SD Table S28,mixed.wt.during,uncertainty_100,$\pm1.6\%$,1.6000000000000001,1,1.5726727276988564
+SD Table S28,mixed.wt.during,uncertainty_150,$\pm1.4\%$,1.3999999999999999,1,1.3885365844847921
+SD Table S28,mixed.wt.during,uncertainty_200,$\pm1.1\%$,1.1000000000000001,1,1.0865217158140188
+SD Table S28,mixed.wt.during,uncertainty_250,$\pm1.0\%$,1,1,1.0068961804985452
+SD Table S28,mixed.wt.during,uncertainty_300,$\pm0.9\%$,0.90000000000000002,1,0.92689141728047464
+SD Table S28,mixed.wt.during,uncertainty_786,$\pm0.6\%$,0.59999999999999998,1,0.62130300715568687
+SD Table S28,mixed.nvd.during,estimate_300,+0.048,0.048000000000000001,3,0.04804434354393089
+SD Table S28,mixed.nvd.during,uncertainty_10,$\pm4.3\%$,4.2999999999999998,1,4.2815222840592613
+SD Table S28,mixed.nvd.during,uncertainty_25,$\pm2.5\%$,2.5,1,2.5054918215652346
+SD Table S28,mixed.nvd.during,uncertainty_50,$\pm1.5\%$,1.5,1,1.4592126314710556
+SD Table S28,mixed.nvd.during,uncertainty_100,$\pm1.0\%$,1,1,1.0131665428939167
+SD Table S28,mixed.nvd.during,uncertainty_150,$\pm0.8\%$,0.80000000000000004,1,0.82625720398779434
+SD Table S28,mixed.nvd.during,uncertainty_200,$\pm0.7\%$,0.69999999999999996,1,0.72925838580409241
+SD Table S28,mixed.nvd.during,uncertainty_250,$\pm0.6\%$,0.59999999999999998,1,0.64355773607057176
+SD Table S28,mixed.nvd.during,uncertainty_300,$\pm0.6\%$,0.59999999999999998,1,0.57091775801708089
+SD Table S28,mixed.nvd.during,uncertainty_786,$\pm0.4\%$,0.40000000000000002,1,0.35659814588662159
+SD Table S28,mixed.tlr.during,estimate_300,+1.33,1.3300000000000001,2,1.3282536028143161
+SD Table S28,mixed.tlr.during,uncertainty_10,$\pm0.2\%$,0.20000000000000001,1,0.2229829631926411
+SD Table S28,mixed.tlr.during,uncertainty_25,$\pm0.2\%$,0.20000000000000001,1,0.19365233455107042
+SD Table S28,mixed.tlr.during,uncertainty_50,$\pm0.1\%$,0.10000000000000001,1,0.13941368296313983
+SD Table S28,mixed.tlr.during,uncertainty_100,$\pm0.09\%$,0.089999999999999997,2,0.093918048701748719
+SD Table S28,mixed.tlr.during,uncertainty_150,$\pm0.09\%$,0.089999999999999997,2,0.089066820766214291
+SD Table S28,mixed.tlr.during,uncertainty_200,$\pm0.07\%$,0.070000000000000007,2,0.071165573191497841
+SD Table S28,mixed.tlr.during,uncertainty_250,$\pm0.06\%$,0.059999999999999998,2,0.062134113414750475
+SD Table S28,mixed.tlr.during,uncertainty_300,$\pm0.06\%$,0.059999999999999998,2,0.059802128146043472
+SD Table S28,mixed.tlr.during,uncertainty_786,$\pm0.03\%$,0.029999999999999999,2,0.032811390852558596
+SD Table S28,mixed.uf.after,estimate_300,+58,58,0,58.028798588116963
+SD Table S28,mixed.uf.after,uncertainty_10,$\pm28.3\%$,28.300000000000001,1,28.329931434512709
+SD Table S28,mixed.uf.after,uncertainty_25,$\pm14.9\%$,14.9,1,14.912147230790772
+SD Table S28,mixed.uf.after,uncertainty_50,$\pm10.5\%$,10.5,1,10.467123561575807
+SD Table S28,mixed.uf.after,uncertainty_100,$\pm7.6\%$,7.5999999999999996,1,7.5641838588274943
+SD Table S28,mixed.uf.after,uncertainty_150,$\pm6.4\%$,6.4000000000000004,1,6.4253990405275143
+SD Table S28,mixed.uf.after,uncertainty_200,$\pm5.7\%$,5.7000000000000002,1,5.6951206320837562
+SD Table S28,mixed.uf.after,uncertainty_250,$\pm5.5\%$,5.5,1,5.4823021099533715
+SD Table S28,mixed.uf.after,uncertainty_300,$\pm4.1\%$,4.0999999999999996,1,4.1493672954737546
+SD Table S28,mixed.uf.after,uncertainty_786,$\pm2.5\%$,2.5,1,2.4872785153273957
+SD Table S28,mixed.rel.after,estimate_300,$-$0.53,-0.53000000000000003,2,-0.53432242356092619
+SD Table S28,mixed.rel.after,uncertainty_10,$\pm3.6\%$,3.6000000000000001,1,3.5733466702308707
+SD Table S28,mixed.rel.after,uncertainty_25,$\pm2.6\%$,2.6000000000000001,1,2.5545599484620736
+SD Table S28,mixed.rel.after,uncertainty_50,$\pm2.0\%$,2,1,2.0452334093836693
+SD Table S28,mixed.rel.after,uncertainty_100,$\pm1.6\%$,1.6000000000000001,1,1.5663734799201037
+SD Table S28,mixed.rel.after,uncertainty_150,$\pm1.3\%$,1.3,1,1.2655229234265306
+SD Table S28,mixed.rel.after,uncertainty_200,$\pm1.2\%$,1.2,1,1.1505296516056802
+SD Table S28,mixed.rel.after,uncertainty_250,$\pm1.0\%$,1,1,0.96237456806319688
+SD Table S28,mixed.rel.after,uncertainty_300,$\pm0.9\%$,0.90000000000000002,1,0.9345733742161656
+SD Table S28,mixed.rel.after,uncertainty_786,$\pm0.6\%$,0.59999999999999998,1,0.58225229617077301
+SD Table S28,mixed.wt.after,estimate_300,+92,92,0,91.554952804535617
+SD Table S28,mixed.wt.after,uncertainty_10,$\pm4.6\%$,4.5999999999999996,1,4.5946412637531964
+SD Table S28,mixed.wt.after,uncertainty_25,$\pm3.1\%$,3.1000000000000001,1,3.1268452454713973
+SD Table S28,mixed.wt.after,uncertainty_50,$\pm2.5\%$,2.5,1,2.4771340522141667
+SD Table S28,mixed.wt.after,uncertainty_100,$\pm1.8\%$,1.8,1,1.8263857704578288
+SD Table S28,mixed.wt.after,uncertainty_150,$\pm1.5\%$,1.5,1,1.5042146426300209
+SD Table S28,mixed.wt.after,uncertainty_200,$\pm1.2\%$,1.2,1,1.2286302277368237
+SD Table S28,mixed.wt.after,uncertainty_250,$\pm1.1\%$,1.1000000000000001,1,1.0809611258422462
+SD Table S28,mixed.wt.after,uncertainty_300,$\pm1.0\%$,1,1,1.026977609307379
+SD Table S28,mixed.wt.after,uncertainty_786,$\pm0.7\%$,0.69999999999999996,1,0.67658888786602323
+SD Table S28,mixed.nvd.after,estimate_300,+0.011,0.010999999999999999,3,0.01124720606083382
+SD Table S28,mixed.nvd.after,uncertainty_10,$\pm8.0\%$,8,1,7.956884828754462
+SD Table S28,mixed.nvd.after,uncertainty_25,$\pm5.8\%$,5.7999999999999998,1,5.8421190287513651
+SD Table S28,mixed.nvd.after,uncertainty_50,$\pm4.1\%$,4.0999999999999996,1,4.0951256389511146
+SD Table S28,mixed.nvd.after,uncertainty_100,$\pm2.9\%$,2.8999999999999999,1,2.9104239423949996
+SD Table S28,mixed.nvd.after,uncertainty_150,$\pm2.3\%$,2.2999999999999998,1,2.2618479945887882
+SD Table S28,mixed.nvd.after,uncertainty_200,$\pm2.1\%$,2.1000000000000001,1,2.1362038684938693
+SD Table S28,mixed.nvd.after,uncertainty_250,$\pm1.8\%$,1.8,1,1.7687813827151404
+SD Table S28,mixed.nvd.after,uncertainty_300,$\pm1.6\%$,1.6000000000000001,1,1.60493037535799
+SD Table S28,mixed.nvd.after,uncertainty_786,$\pm1.0\%$,1,1,0.98461600662554416
+SD Table S28,mixed.tlr.after,estimate_300,+0.07,0.070000000000000007,2,0.06683298113235564
+SD Table S28,mixed.tlr.after,uncertainty_10,$\pm6.4\%$,6.4000000000000004,1,6.3618384587761927
+SD Table S28,mixed.tlr.after,uncertainty_25,$\pm4.6\%$,4.5999999999999996,1,4.5894333852495706
+SD Table S28,mixed.tlr.after,uncertainty_50,$\pm3.3\%$,3.2999999999999998,1,3.3315290905833046
+SD Table S28,mixed.tlr.after,uncertainty_100,$\pm2.4\%$,2.3999999999999999,1,2.3645227932939452
+SD Table S28,mixed.tlr.after,uncertainty_150,$\pm2.0\%$,2,1,1.9602787069545815
+SD Table S28,mixed.tlr.after,uncertainty_200,$\pm1.7\%$,1.7,1,1.7422151998609536
+SD Table S28,mixed.tlr.after,uncertainty_250,$\pm1.6\%$,1.6000000000000001,1,1.5548146569639325
+SD Table S28,mixed.tlr.after,uncertainty_300,$\pm1.4\%$,1.3999999999999999,1,1.4324769709282117
+SD Table S28,mixed.tlr.after,uncertainty_786,$\pm0.8\%$,0.80000000000000004,1,0.83590155096080232
+Normal operation table,six.uf,value:mean,0.45,0.45000000000000001,2,0.44515847784374996
+Normal operation table,six.uf,range_low:p05,0.41,0.40999999999999998,2,0.40888106562499998
+Normal operation table,six.uf,range_high:p95,0.48,0.47999999999999998,2,0.48051183125000002
+Normal operation table,bp.uf,value:mean,0.35,0.34999999999999998,2,0.35051704738829376
+Normal operation table,bp.uf,range_low:min,0.33,0.33000000000000002,2,0.33189692795360171
+Normal operation table,bp.uf,range_high:max,0.36,0.35999999999999999,2,0.36268685349633756
+Normal operation table,b30.uf,value:mean,0.23,0.23000000000000001,2,0.22763777779721334
+Normal operation table,b30.uf,range_low:min,0.21,0.20999999999999999,2,0.21400355690934314
+Normal operation table,b30.uf,range_high:max,0.24,0.23999999999999999,2,0.23918211562820435
+Normal operation table,six.rel,value:mean,0.999,0.999,3,0.99882717877593274
+Normal operation table,six.rel,range_low:p05,0.997,0.997,3,0.99668325041459371
+Normal operation table,six.rel,range_high:p95,1.000,1,3,1
+Normal operation table,bp.rel,value:mean,0.934,0.93400000000000005,3,0.93392293468609322
+Normal operation table,bp.rel,range_low:min,0.924,0.92400000000000004,3,0.92419248516809493
+Normal operation table,bp.rel,range_high:max,0.940,0.93999999999999995,3,0.9401431359791802
+Normal operation table,b30.rel,value:mean,0.944,0.94399999999999995,3,0.94404639856164541
+Normal operation table,b30.rel,range_low:min,0.935,0.93500000000000005,3,0.93544857768052514
+Normal operation table,b30.rel,range_high:max,0.955,0.95499999999999996,3,0.95469372961217835
+Normal operation table,six.wt,value:mean,0,0,0,0.0026598412541466486
+Normal operation table,bp.wt,value:mean,1.5,1.5,1,1.4993131828819601
+Normal operation table,bp.wt,range_low:min,0.9,0.90000000000000002,1,0.88886166918168463
+Normal operation table,bp.wt,range_high:max,2.4,2.3999999999999999,1,2.3598100618693039
+Normal operation table,b30.wt,value:mean,0.7,0.69999999999999996,1,0.67961089417268328
+Normal operation table,b30.wt,range_low:min,0.6,0.59999999999999998,1,0.57967477049680249
+Normal operation table,b30.wt,range_high:max,0.8,0.80000000000000004,1,0.76945246466037376
+Normal operation table,six.nvd,value:mean,0.036,0.035999999999999997,3,0.036458816666666664
+Normal operation table,six.nvd,range_low:p05,0.034,0.034000000000000002,3,0.034443000000000001
+Normal operation table,six.nvd,range_high:p95,0.038,0.037999999999999999,3,0.038483999999999997
+Normal operation table,bp.nvd,value:mean,0.0019,0.0019,4,0.0019099999999999998
+Normal operation table,bp.nvd,range_low:min,0.0017,0.0016999999999999999,4,0.001745
+Normal operation table,bp.nvd,range_high:max,0.0021,0.0020999999999999999,4,0.0020569999999999998
+Normal operation table,b30.nvd,value:mean,0.0031,0.0030999999999999999,4,0.0030764
+Normal operation table,b30.nvd,range_low:min,0.0030,0.0030000000000000001,4,0.0030140000000000002
+Normal operation table,b30.nvd,range_high:max,0.0031,0.0030999999999999999,4,0.0031470000000000001
+Normal operation table,six.tlr,value:mean,0.81,0.81000000000000005,2,0.81421449333333351
+Normal operation table,six.tlr,range_low:p05,0.80,0.80000000000000004,2,0.80378300000000003
+Normal operation table,six.tlr,range_high:p95,0.82,0.81999999999999995,2,0.82457999999999998
+Normal operation table,bp.tlr,value:mean,0.3050,0.30499999999999999,4,0.30496990000000002
+Normal operation table,bp.tlr,range_low:min,0.3045,0.30449999999999999,4,0.30450899999999997
+Normal operation table,bp.tlr,range_high:max,0.3055,0.30549999999999999,4,0.30549399999999999
+Normal operation table,b30.tlr,value:mean,0.3077,0.30769999999999997,4,0.30773919999999999
+Normal operation table,b30.tlr,range_low:min,0.3074,0.30740000000000001,4,0.30738500000000002
+Normal operation table,b30.tlr,range_high:max,0.3080,0.308,4,0.307973
+SD Table S27,energy_per_ev_kwh_day,mean,16.482,16.481999999999999,3,16.48196894530216
+SD Table S27,energy_per_ev_kwh_day,interval_half_width,0.002,0.002,3,0.001500529113753954
+SD Table S27,energy_per_ev_kwh_day,central_run_range_low_pct,$-0.15$,-0.14999999999999999,2,-0.15161854963117172
+SD Table S27,energy_per_ev_kwh_day,central_run_range_high_pct,$+0.16$,0.16,2,0.16013664533007788
+SD Table S27,energy_per_ev_kwh_day,week3_change_pct,$+0.06$,0.059999999999999998,2,0.057122569972190007
+SD Table S27,peak_ev_load_mw,mean,52.35,52.350000000000001,2,52.345697913333339
+SD Table S27,peak_ev_load_mw,interval_half_width,0.11,0.11,2,0.10745951482970478
+SD Table S27,peak_ev_load_mw,central_run_range_low_pct,$-3.2$,-3.2000000000000002,1,-3.1584216645093477
+SD Table S27,peak_ev_load_mw,central_run_range_high_pct,$+4.0$,4,1,3.9846257091079584
+SD Table S27,peak_ev_load_mw,week3_change_pct,$+1.1$,1.1000000000000001,1,1.0888100698239533

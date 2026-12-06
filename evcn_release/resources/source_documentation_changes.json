@@ -1,0 +1,710 @@
+{
+  "scope": "Comments and true Python docstrings only. All other AST nodes and ordinary string values are unchanged, except in the four copies of src/evcn/network/power_flow.py (executable_ast_equal false): there the default folder of the Matplotlib cache, used only when MPLCONFIGDIR is not set, is now a folder in the system temporary directory; no result changes. Original source-tree digests remain in runtime_specs.json.",
+  "changed_files": [
+    {
+      "path": "complete_papers/simulator/original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20S/scripts/v9/normal_data.py",
+      "original_sha256": "80a26749ed5598c62b834d27096f9dbe2661edbb64f7bfca05215d72e38de7cc",
+      "revised_sha256": "ea3554b0e71786aeab0d94a2cc109b7e08220cc19c093bfdf41b7e41ef9ad5e0",
+      "executable_ast_equal": false,
+      "note": "The variable that holds the original project folder is renamed from a drive label to DATA_ROOT, and one docstring line names the folder instead of the drive; the calculation is unchanged."
+    },
+    {
+      "path": "complete_papers/simulator/original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/six_district/rr_W20RS/scripts/v9/normal_data.py",
+      "original_sha256": "367177996690803215e9e2f67eee7af761b9abc560cbcf18c1bbd17f28e55180",
+      "revised_sha256": "9e88e6e2ac1bae4d31ec433626ed0f1b758b8bb62f44112b8cdcffdc273038bb",
+      "executable_ast_equal": false,
+      "note": "The variable that holds the original project folder is renamed from a drive label to DATA_ROOT, and one docstring line names the folder instead of the drive; the calculation is unchanged."
+    },
+    {
+      "path": "complete_papers/tipping_points/portable_builders/build_figure_v6.py",
+      "original_sha256": "2594208ae705e442f5ebad06b6778b6f4cdd4a1f7efd895ed11c2999dfd93456",
+      "revised_sha256": "72b320949d628b654136ec00aeeeb560eb0339acf748a3601c8a96daed31e9f4",
+      "executable_ast_equal": false,
+      "note": "Analysis source of the Tipping Points calculation, not an engine file. Its figure code is not part of this release; the kept statements are unchanged. CODE_DATA_SPLIT.json and BUILDER_IDENTITIES.json carry the revised hash."
+    },
+    {
+      "path": "operational_reported_execution/overlays/private_site_controls/src/evcn/simulation/agent_day.py",
+      "original_sha256": "db63c47454843f19b547716704858ce01ddcd97787a2174d3f5a601385184998",
+      "revised_sha256": "2a81955df19585d297385e747859cb8df8b87bb5099a35e333774c627937a9a1",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "operational_reported_execution/overlays/private_site_controls/src/evcn/simulation/master.py",
+      "original_sha256": "e4b7a8b10a8c9da929de4ba549c05d863c53ed3fa1ab8b3d7c1267dc39906c17",
+      "revised_sha256": "fdb6964f7a5bd87827e9f2d50c48d9951d7ee6d4cb5d0426934bf364f15b79c6",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/city_energy_reference/src/evcn/agents/trip_chain.py",
+      "original_sha256": "766aa988e63f6f9002860848095f5e6ec4547de4c376f9c3f316640a3a2e3a31",
+      "revised_sha256": "7c6919a61f9907b9871b56abb834945458e2606e1ecc89f270cc2e86fc654025",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/city_energy_reference/src/evcn/case_studies/exact_road.py",
+      "original_sha256": "331c1b36fb02d8f3541e3c272454259b1ca68eed70cc2891193a6cc0607b9256",
+      "revised_sha256": "f11ef5929b6a3ada274f434f993f02f8c5d268a0c5295bbe6b3b4a0c1c731c8d",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/city_energy_reference/src/evcn/network/power_flow.py",
+      "original_sha256": "8fa2a3a4c9647cf09f3b3b009fcb5091f0cf0feff5a03e6277c6e9b54ca92e4d",
+      "revised_sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176",
+      "executable_ast_equal": false
+    },
+    {
+      "path": "runtime_bases/city_energy_reference/src/evcn/simulation/agent_day.py",
+      "original_sha256": "04c0eb8e8c29c7b700708390d1e7633000d790e8dfbf648d3803781967f93356",
+      "revised_sha256": "c9b070f1792bd6134f9f54eb2ded1b91fb191b3b7198ca9595fc53f17a98efbd",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/city_energy_reference/src/evcn/simulation/master.py",
+      "original_sha256": "ecfe5a7239bd7f4f8ff1e52d5e03c08511f4a638fd111607a748fb672de6051c",
+      "revised_sha256": "a79cfa7b4d5d69a0c89038810f3921f5c37de4889d52533cefbe4544ff4adf8a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/city_energy_reference/src/evcn/viz/network_adapters.py",
+      "original_sha256": "65c6432ce318cfa652f0150b4c342b7551994f93f225fab969b92c56c6920ab1",
+      "revised_sha256": "1a3c751c7095f19987c545aad43166cb864cef0c1f6b685cba068a376ec21da4",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/_pa_toggles.py",
+      "original_sha256": "ee40fa1cf2d558b1b0dad50e53800174b956972c0e0c94ae193b90823345c93a",
+      "revised_sha256": "39deba09fce228ab897041585d4f543f20f3b0a58e02fbd1f03a12a33d1fc0d1",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/agents/population.py",
+      "original_sha256": "d55bbf2a7bbc2eeab20bbd33a3b09535451de156d347b22d8345b2e1fe35669a",
+      "revised_sha256": "e0586a3ff9bede52702f129ad6504a688f3487d1240e57c4e3bdd97a6630f690",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/agents/trip_chain.py",
+      "original_sha256": "b45b97305325c51086eff03f9574a926f67d186547c7a59baffb482035374722",
+      "revised_sha256": "2a93a7b9cc3692862d0a32203b68ec7cc7f2b64831d6988f81db24979cefcd03",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/charging/hierarchical.py",
+      "original_sha256": "d0751d0357db584c534061e04899d4a2ea95bb88e32e374d5c60683f626c327d",
+      "revised_sha256": "c2fe229a3aa5eb06e6d05ecdf80e258353d9069121ec25f6cb9792bdc6061e06",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/charging/station_selection.py",
+      "original_sha256": "359552ba867b31de1437b0a02a59ce1948fad6edd425a8b50ecdf7469178ba88",
+      "revised_sha256": "d5ceca5b92a4edb3ee18bff1817cea02199677cbc88fcdbd0bb9d79d594349c4",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/cli.py",
+      "original_sha256": "e73693248cf5df8c731cd9b8793d144cb7a95880debb53d0f9164489ffdbf946",
+      "revised_sha256": "2617673f77ed123d1c60dae25094e2fa429c73550807c5ab2613ed1b0ea559eb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/network/build_network.py",
+      "original_sha256": "d15ccfbfda5ab0dc9786ab1bbaaf6982931a18779e477ad99ec4eb8f59177da2",
+      "revised_sha256": "0787273b631280875ca362c242fb36bde7d1aa80a37f0378bee7a7b5a0f9915e",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/network/operations.py",
+      "original_sha256": "a678eaf222be674da239d052ff70814716b80a35eeda01dbb138a5304b75f750",
+      "revised_sha256": "4b3a6a4b9f06bc24b257d9f353243b6d8f02d14c3d1b349b3a1053ff8b705436",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/network/power_flow.py",
+      "original_sha256": "8fa2a3a4c9647cf09f3b3b009fcb5091f0cf0feff5a03e6277c6e9b54ca92e4d",
+      "revised_sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176",
+      "executable_ast_equal": false
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/network/relay_state.py",
+      "original_sha256": "06f4a79966c399d6664836997a00596b144df242cfcbdea3ace8eb809ecbd37f",
+      "revised_sha256": "1d4fb174022c3cb2ef4f3aef8c5cdc01840ba511eebc9060fe2d89946e75fd77",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/qos/energy_balance.py",
+      "original_sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c",
+      "revised_sha256": "585dcee715777596b4bbd84f873ea70a065a060ad937f7d2c8775307c2fed4a6",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/simulation/agent_day.py",
+      "original_sha256": "274760f1059cac9455be75c2863fa60b97036111b10e6910023b36ac8924277f",
+      "revised_sha256": "bee5c53bfcfeca1ca21b3f50a95e2c158283c8d6b227703448c6f882119a6f5a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/simulation/master.py",
+      "original_sha256": "90203cf1e9effce562cd39e5ba8362dbb85821a0db567efa5febd0c7e97138f5",
+      "revised_sha256": "86d049401b56a46757df3cde7c8d19238e6b858994111561e34f1577b1d9e126",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/daily_activities/src/evcn/simulation/outage.py",
+      "original_sha256": "042e838b37c2079af0bcc97db43a7a112444ce0af42ef7957ab7bdc3542849b2",
+      "revised_sha256": "7aea3587830524c44ae9b79c7e5fe1dae3418694066baaffec17b270922c95c5",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/agents/population.py",
+      "original_sha256": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f",
+      "revised_sha256": "5908a8874fc844d48f684805131ac535f8ef74e005bca5661ccfee3cbd6e6361",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/agents/trip_chain.py",
+      "original_sha256": "766aa988e63f6f9002860848095f5e6ec4547de4c376f9c3f316640a3a2e3a31",
+      "revised_sha256": "e2a913b626d8e5ff3dd88cacada1ba1c56031a66efdf9a3cf9bdf00ebdac7b5c",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/case_studies/exact_road.py",
+      "original_sha256": "b5385dd159201cf4437536a6b4f6130721ce32be7b6878f908bd6b1dce00a38a",
+      "revised_sha256": "222e0ceb0cfcd6b05f1765a020bb71781bbad7d54ff271eb82f1fe76fc15db14",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/case_studies/power_case.py",
+      "original_sha256": "6fb092b55f05cc77ad2c6549db282c5f6375aa04f9f3689bcd03ea14737e8221",
+      "revised_sha256": "58a8dd87ebf4c45e1b4278ee4883cbb8a730991ae011db5c6b3814866a8ecaea",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/case_studies/road_context.py",
+      "original_sha256": "5b2daa9d2450e456e342571a94de4604300cea782ba599770e3fe2351af6c811",
+      "revised_sha256": "144b1e38a509bb9758aa459ac85401e90040143c9bdcf92aeaeee0c205a4bdfb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/charging/fis_27rule.py",
+      "original_sha256": "05a718c560f764071a43ab2e9475081f8297b038c0d68e74cb1e116ef8e31b2c",
+      "revised_sha256": "0e0596bf9571b31cf234a6f3bf0ed995a631afa79f1708f8e71450d84f4d080c",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/charging/hierarchical.py",
+      "original_sha256": "d0751d0357db584c534061e04899d4a2ea95bb88e32e374d5c60683f626c327d",
+      "revised_sha256": "c2fe229a3aa5eb06e6d05ecdf80e258353d9069121ec25f6cb9792bdc6061e06",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/charging/station_selection.py",
+      "original_sha256": "8ec52ec1e55e2c1f875f385b69e209aa9f2381b5d47cd83eeead15ac186b699f",
+      "revised_sha256": "b7ab7cab4150a45f973a76b97b0812fa5b24d065fe627e5d0e8dc050e03bbc9d",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/cli.py",
+      "original_sha256": "e73693248cf5df8c731cd9b8793d144cb7a95880debb53d0f9164489ffdbf946",
+      "revised_sha256": "2617673f77ed123d1c60dae25094e2fa429c73550807c5ab2613ed1b0ea559eb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/network/build_network.py",
+      "original_sha256": "10068db9799145d86a255c5163b498bf90f0c929b99eebe3d63d5768f006eecd",
+      "revised_sha256": "fd6a5b6eeac3727951dc2e19719aeecae1df518f952003fd3316b6da36355e3f",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/network/operations.py",
+      "original_sha256": "60963a972ac36659bd074f6fdbfaefc77d16b6fcb08cd17ee65b2672a5c74089",
+      "revised_sha256": "cfca6b04aed19c0a8d6df6473f33fe013033bd803ee179c9feec956623719194",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/network/power_flow.py",
+      "original_sha256": "8fa2a3a4c9647cf09f3b3b009fcb5091f0cf0feff5a03e6277c6e9b54ca92e4d",
+      "revised_sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176",
+      "executable_ast_equal": false
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/network/relay_state.py",
+      "original_sha256": "06f4a79966c399d6664836997a00596b144df242cfcbdea3ace8eb809ecbd37f",
+      "revised_sha256": "1d4fb174022c3cb2ef4f3aef8c5cdc01840ba511eebc9060fe2d89946e75fd77",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/qos/causal_metrics.py",
+      "original_sha256": "3817e79d358ffaa6f169dc565b16adc8ad4b82569e1c1cff04043fa4de280244",
+      "revised_sha256": "f6025e5b578b796f05d6c1263f82eb9114701909cca7b45fd94d772ddbc8eda5",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/qos/energy_balance.py",
+      "original_sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c",
+      "revised_sha256": "585dcee715777596b4bbd84f873ea70a065a060ad937f7d2c8775307c2fed4a6",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/qos/episode_export.py",
+      "original_sha256": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb",
+      "revised_sha256": "a22a9a2efcf08410df387acc54931c4cb49cdedd78dbedc375fe67e2cd8aa4bc",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/queuing/erlang.py",
+      "original_sha256": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81",
+      "revised_sha256": "348c44ca4142bd697f235d7e63677c9b9bdb6c60f5e435301d980e615847bb64",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/agent_day.py",
+      "original_sha256": "d9564bf4716f602d48f55c9cfad3275471b52352c50580811832e29d64abd29c",
+      "revised_sha256": "244a99d84952c6adde43c7a3d2a6e4d8b38efc322b6f4bd4ef0d5542b0c8bac6",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/causal_driver.py",
+      "original_sha256": "bf9f52f9890fb4028bd33b67cc5850a9c7f11f3d290f1a02f20a4d55d592e323",
+      "revised_sha256": "a0e4b81fefd218a0bf4dd0f3dfc4bf71f0bceefe75253e6b2791244577dbd62a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/causal_grid.py",
+      "original_sha256": "44a4d587d0cafedf774c5da1c5c8222f1983b82991e9417523c175f83f6d9da4",
+      "revised_sha256": "13daa108a0a8ca1b26121a27f405d263ee5534995dc58b60c86eb35b9a88f093",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/causal_observation.py",
+      "original_sha256": "e623d7020a7b4b25e9a04e036f6d3bd3f20815001faaf58bd2e7eb38b4968338",
+      "revised_sha256": "34fbd62b9e99e236b49468068bbd246b693aca206c3d22d427f2c34c350c0cb3",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/causal_runtime.py",
+      "original_sha256": "d00210a61c7a24222114534d5f3a8368a8103c6940b594f5f7d4bfa6eca172db",
+      "revised_sha256": "554b1941e147c61c0af8c6018586790b3d7e1fb98222695f5cda50ab41937cb7",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/master.py",
+      "original_sha256": "d5af7c72fdd8dfa5a784af237cdf47a54d88cdcf78ceed5d350c455d29ae15ac",
+      "revised_sha256": "e2c93099d4900adac93ffb08f37ef4b34f6043c7d29248908010020835b75346",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/movement_routes.py",
+      "original_sha256": "f9ceeecded345757b958c63f3fcaf07fa5627b665c96b1cf6fbd2b74c881ce29",
+      "revised_sha256": "c7d65c9af260d2a5fcfc13abcab8d138f4a18ad83c604178ed721ff6c0f45d64",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/outage.py",
+      "original_sha256": "eb5b6fc8aa395637ddc9b03641cb1ade8fd3d6cf8fa4f57b447686d31ce0ea71",
+      "revised_sha256": "737ecc25be631eaf15e81a6cf83c1cf33048cafe32d2c5082a888752ae46f5e8",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/outage_response.py",
+      "original_sha256": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9",
+      "revised_sha256": "ba939ad573a3189b3f53d38f42947afe34b7189aeea90bcdb5d7042bbf8c26cb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/individual_private/src/evcn/simulation/spill.py",
+      "original_sha256": "b0be00838371cc896d45e1c125a466a53666642a8e392de28d8e28b16b4785a9",
+      "revised_sha256": "60794626045e5bb423117a606211694f485522aeaa950cd6bbcadb13bd5cc499",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/agents/ev_agent.py",
+      "original_sha256": "b765f1bb9bf3b3191bf9e4b4e00cdef306e7f5bb364291d23005d7985cddb6a6",
+      "revised_sha256": "6462e0314a013d66f24ff6a484330b73ab880ab27e49f88bf9649be58f8a54c3",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/agents/population.py",
+      "original_sha256": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f",
+      "revised_sha256": "5908a8874fc844d48f684805131ac535f8ef74e005bca5661ccfee3cbd6e6361",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/agents/population_schema.py",
+      "original_sha256": "227a5d704d7d3e4f4c97b683269a3975422eb6bd90e38e84bf59849dc9dae27b",
+      "revised_sha256": "e1e6080f404e8b63744be529cdd888ff80d17d3572c70cbbb34fa64c13f550bd",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/agents/trip_chain.py",
+      "original_sha256": "acdff65c1c2093f6f218ad634d7ea5b0dfad19c3d753294e6c60d036dd6a065b",
+      "revised_sha256": "e127a6d08ab64c0079cbf13a1cac86cd45cc3eff18e61aa9c008b9cd6341ee70",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/case_studies/exact_road.py",
+      "original_sha256": "ab9bd9a93557cab3c848aec8d9e63a7902fbea7a820f5207437732d7f7eae152",
+      "revised_sha256": "5868668ca03067758c3fb8075efea518d12c283ef79681efae1a217e4f010229",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/case_studies/power_case.py",
+      "original_sha256": "61a64df4b79e9ed79286f1a4bc9a3cabc5f444cc843773942161d67289c327b5",
+      "revised_sha256": "f3cd59eee6048d56449d2354b36d9c7cf034e82649989cdc29aafc3f06fb8972",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/case_studies/road_context.py",
+      "original_sha256": "eb3ab033df12c305f1e45a0118d214074b670a69081fa12d82e843505481a904",
+      "revised_sha256": "6888ddbd2ada4d8261ea8f2892f10656f74e7ce6ca107c40d4f920a86db0fd22",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/charging/dc_curves.py",
+      "original_sha256": "74a3b6136ac29c1ec7f9c1bff03381a79096b3513fdd74e2999a3c9f05b67106",
+      "revised_sha256": "1edfdc33fd53188868c8b3ac74db8e55f0414f25b1da50c73699710e667d8906",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/charging/fis_27rule.py",
+      "original_sha256": "67476b27be6093feef82acdc3da0cb59d53e7a1c40bb82c964033f2b787bcc12",
+      "revised_sha256": "e365af695a5a6d4295af7ff014a0a32b32b92ed740cfdceacded3852f8840fee",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/charging/fis_6rule.py",
+      "original_sha256": "b16012dbe8e93a27907d46620f6ddc2327d510456c95f5bba2e299a1e0c3befb",
+      "revised_sha256": "30f8fbe16de8540ce49bbd88dd24df39debc1c64aabbc02ffda8cda4dee8024a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/charging/hierarchical.py",
+      "original_sha256": "2677174f29d93b612acdcd52b369b97b9daf8445815e30d7b22d9a453b96fec3",
+      "revised_sha256": "46d569e0f8298fdd4ef58e79132800771315ab13f04468c220b4ae68b5770e43",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/charging/station_selection.py",
+      "original_sha256": "4ffe8745bd981aa82162770e0e8835e687006c4d08271aa0d13fe8fbab1ef914",
+      "revised_sha256": "e78463b0e8fc4c739374a597797fe74ba7734276ca5e6b575ad6ee6522dbba55",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/cli.py",
+      "original_sha256": "1966afecbef42504fa89429593ff1ad0e8bf317c849df3746c0d1600f1a5481e",
+      "revised_sha256": "267220aafe1b7e4f92f82c93779c877ba046ede8066d50ee5644f0bcc74f3453",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/config_effective.py",
+      "original_sha256": "d39c49b64226ce27f3c7ca3c930baa45909e57c1a1876e424bdf1d38269fd499",
+      "revised_sha256": "280dd39138fd121ce47b29ab40911b3dd50e7c854e187fd455f5fa3df5c7f74e",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/berlin_builder.py",
+      "original_sha256": "0c90a3f284fe554b7c3204bf94ca0bfebe2486eca864e615a243b21d7a25eee6",
+      "revised_sha256": "d8fc20f9275fd0c3b7ad900e725863b2a3f9b5a18d1af222f6c69c63e214d5db",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/build_network.py",
+      "original_sha256": "dd64e5ae66cbf660dcb8d2a5b35ffd5e4fa1660ab53c373e4e501ba0f77b928e",
+      "revised_sha256": "c93f940e3fd93d999524f0bbfafc135b47d74221d090a716beb561d20e2ab740",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/network_source.py",
+      "original_sha256": "245cbe96eb1f0a3c5c4d8bc144b11eb7610fb5752ee55c2e2b104d247e067699",
+      "revised_sha256": "7dd3c20bead22b8fd91844692fa34ba4a89b6af448c0b651c33f47243eebe6f5",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/operations.py",
+      "original_sha256": "3b4e5e81af58a038d7747ef9256bb615aa60f7975838be6008b9a98baae5964e",
+      "revised_sha256": "ffac898b3ae1fb1307517b6d749391dbbd4f034ad447b0dd32568c56183b37cd",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/power_flow.py",
+      "original_sha256": "8fa2a3a4c9647cf09f3b3b009fcb5091f0cf0feff5a03e6277c6e9b54ca92e4d",
+      "revised_sha256": "6c8f0a93502502bf1bf9f8754891b74811fec3c9d0123c0b012faade5e277176",
+      "executable_ast_equal": false
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/protection_aware.py",
+      "original_sha256": "394042d816695fbc9244804d6169c1f7711a5a3d82a48c1426e2c64be3071b75",
+      "revised_sha256": "99f705e701c1b98202cf4e7b92470e9d344671459a623cbe495a5c30e15da57e",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/network/relay_state.py",
+      "original_sha256": "321a7cedfafad1d95e48b3742ab05a9c39e79f459ec9150c42709b4b7da97351",
+      "revised_sha256": "8e191490b6dafc1e9ca3f3266d1771b6e09a327bc064a8f22ef9529f0c2708fd",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/observability/schema.py",
+      "original_sha256": "b40c4f63400d78880a72ea2883cdc1693e8a9dc42f9d2a678e917c46fd8ecde7",
+      "revised_sha256": "65a02add1f07a3c549880cd35e46da2856983c3e53042462c90b2a21249cb016",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/qos/causal_metrics.py",
+      "original_sha256": "7fc1cefe8f1e1d2c9c61f7bdcb1a1f52745a11abd2a85a7891746c4f4a85c3be",
+      "revised_sha256": "dfe1d4ca8ef60e19998d9f83bc69a08fe254a97b7af47f7663515b7267e5a124",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/qos/charging_episodes.py",
+      "original_sha256": "89c9961582fb893b772a94eea88968316545c3df0ce0fc643cce99ef5b18efb4",
+      "revised_sha256": "3a946d0c00d7c6a00b3b6e227127ab3c486db49155859ac1c99db363ec96a51f",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/qos/energy_balance.py",
+      "original_sha256": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c",
+      "revised_sha256": "585dcee715777596b4bbd84f873ea70a065a060ad937f7d2c8775307c2fed4a6",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/qos/episode_export.py",
+      "original_sha256": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb",
+      "revised_sha256": "a22a9a2efcf08410df387acc54931c4cb49cdedd78dbedc375fe67e2cd8aa4bc",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/queuing/erlang.py",
+      "original_sha256": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81",
+      "revised_sha256": "348c44ca4142bd697f235d7e63677c9b9bdb6c60f5e435301d980e615847bb64",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/agent_day.py",
+      "original_sha256": "d945a67ad6f30faec6beb670f7c78fa4c09776780beb9aa0a30f8f82b80bf0bc",
+      "revised_sha256": "09c128d3e2109ed02059aea649d902c9e77a85239ef74913e8b65cd6c2303c6c",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/causal_driver.py",
+      "original_sha256": "f909629492cf4e0198536a87185e4952ae0063b2292acc5cc33d5dbc354aff16",
+      "revised_sha256": "348ca43d9e09bba3b67348c6939f96a47507d628b04cf90ad196a52e7503b7fe",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/causal_events.py",
+      "original_sha256": "4dd6e6dc860c791b4b757d64758aa77f5302806d3a3713b9f321b54eac6bc78b",
+      "revised_sha256": "bbe7fbdfa7d059430eb79d9bbc6267b71fb6efee3264918eb428d820ed918e23",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/causal_grid.py",
+      "original_sha256": "055b3349c0a82a9598f8d4991c98b136e15c5c6653b65e299055d50ee9b95236",
+      "revised_sha256": "77bf7d75977c15a85ab6c7f81c5a959801544b9a08ae7c52428f0492e2922239",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/causal_observation.py",
+      "original_sha256": "664db7a2c8c7c9e041aa56555c236508bb54196cf2d859a2a40f5eefe11f00ec",
+      "revised_sha256": "1db609441d964489ab11b0e730cda0ac87b6241758f9668e63212225a7a368fb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/causal_positions.py",
+      "original_sha256": "6cc232ed48354d1b967bdb04a4b0f3ff9f62a2adc7596915c2818ff1d067406e",
+      "revised_sha256": "1499a0e745c1d4f07b944bf2f396720fd4658259a09cb5c70e8476e5a0d65651",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/causal_runtime.py",
+      "original_sha256": "ce75f7a6021afc961c0320d0b96121c0a5a89e58c978a90ec255bf31d851a3e7",
+      "revised_sha256": "9e98ee0a85bb9e614bb4f67f6c0717b135fcbc42caeecee987d5a15432ef69b4",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix10.py",
+      "original_sha256": "260a88f2bb7be73844af3534bfd24e2dbaad4608ae669236f4a4afc86c8a3345",
+      "revised_sha256": "22e43b0cbb99d8ae80daa98d95d8b8821c4a355269efe7518914e38fcfc77d6a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix11.py",
+      "original_sha256": "a07feded1c1e9a4fe86e20a34fd953088a1679ef179b0572128b01b3e38ac8df",
+      "revised_sha256": "823445db48b78bf84d4559f8c58b00a6f092f59c88a89bb7a7221d11da4b40c0",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix12.py",
+      "original_sha256": "ab16cac2dcbd0cd0f0d75a58ab24270f7fa6f05ae9b99741008c39b6174b4aa1",
+      "revised_sha256": "1bc75370871e2210126994a1961a4072e9c31f68e4266f3edf90d140c08fc3cb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix16.py",
+      "original_sha256": "170e36dc2c1ca72490fe179af5c76020b30789f6f333c331b9be37dd090b4f99",
+      "revised_sha256": "c3ace4c81256c21a6638ca3d72078e552464a684688f8291ce2b6c0ca2e29430",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix17.py",
+      "original_sha256": "862373b8af46561f6590e2b8f0eb224a94533c8dbf27611e2ab9a3bb3701ae2b",
+      "revised_sha256": "6d5e9124150e9d186a5e953009ad838b5e5523145961914c65bc38c1fcdcff28",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix18.py",
+      "original_sha256": "c1daee7d55799c60c4034ff68fd15f000243711c9f19bb526e500b9308cfe99f",
+      "revised_sha256": "2809955fd8b95778752b1936a4857cbbf0d5615f901f0efb6d48416f38909a92",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix7.py",
+      "original_sha256": "275cf9b4afde0e9b8ff71fa41afcf129bb809d4ee39fce25d754184178f6e40f",
+      "revised_sha256": "b5056d7ba3839e9e89817919491bc40f6633131912605021f51d96cef95b07f1",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix8.py",
+      "original_sha256": "5b432c7b2f5dca7702ea5e4a0a1ef87faaf10ea8cff4a11878a5502d88bc06a9",
+      "revised_sha256": "e2e0788f97243557ee1d83ed78d05cdf2bafb3ddc60285b21421b5d774de8acd",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/gridfix9.py",
+      "original_sha256": "b4b64d53f47bcea520b2e250aad5a2c27447464629e6335768305d64326d52c8",
+      "revised_sha256": "5142bef8abb75342884d7d76263855a4e764dae20d605678468096beada9bd7b",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/interval_causal_grid.py",
+      "original_sha256": "720be070e1a0e5368926c7457215c76e8cdcb749e7f4234ec3c853214bc322fc",
+      "revised_sha256": "94ecc31ed26d5d111d98e413cea1f2936dfdeae18967280babeb0cfb4d4907a1",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/legacy_grid.py",
+      "original_sha256": "381a99ede2430f46b79e3e850ec85c730d181fd629fd42d1064f66001ecae8d7",
+      "revised_sha256": "8b91d921b47db15d3d28d27f663a09eb1a1c06a689b3b7073869c419aaa50615",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/master.py",
+      "original_sha256": "a58bfa3b5685d2be73b34be4a913bc71d31ef3bd84ee2313b55144fc5c2002fe",
+      "revised_sha256": "784a3a2f7eb2488248d1c39ad983aea5e6a84aeb00e0be3635414ab97bc90ef6",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/movement_routes.py",
+      "original_sha256": "78e6a13d3cf56c2e25f650a73398310f6135dae692164165973aed4879367230",
+      "revised_sha256": "1ce683f508f59cbea9fa7187c38c9a6d822085907b471ba83c8ba32fcdc5b73b",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/outage.py",
+      "original_sha256": "6b723651b477a5951bb6aa02c9545be278cf445c0643f5bd253965207dce238b",
+      "revised_sha256": "e4f1a6254a06851a83dd29c9458bc9c6d235ea76ef91befee3c09194699fd5b1",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/outage_response.py",
+      "original_sha256": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9",
+      "revised_sha256": "ba939ad573a3189b3f53d38f42947afe34b7189aeea90bcdb5d7042bbf8c26cb",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_bases/shared_private/src/evcn/simulation/spill.py",
+      "original_sha256": "d6f6cf88b70b5aae8e654d2802ed23ba55754e2d56818c31414c4583331f2730",
+      "revised_sha256": "a2295b20b913e911d20f4135fb01608722326b0db7f6b4d7544987b3e30492c1",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_assessment/src/evcn/charging/hierarchical.py",
+      "original_sha256": "689633f50339f13eb5ef02cd061e3dae92b537c464e704170c57d609ab29c78c",
+      "revised_sha256": "e6ce6ee77fb4af83c8e6c85744ddc507b2b10fc32bbdfa6f2b94fc3e84ef3f5d",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_assessment/src/evcn/simulation/agent_day.py",
+      "original_sha256": "4bc42f32e5a1825b76bdece6b3d488f0d011f24fe3799b0f68149f46990aac44",
+      "revised_sha256": "b24cb66cb61a7c8267707c24cd6f7496cf2e44246b86879730e43a8d54968427",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/case_studies/power_case.py",
+      "original_sha256": "ef82cd316e4510b2e7fd5b77a617775a4f14b930cd0157a4502654ce7673630b",
+      "revised_sha256": "34730af766fafb3393edd902121e140c4e6f199ebc2668a26daefab07b68b0ef",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/network/operations.py",
+      "original_sha256": "50df8955fcdabdaf9a19b1c781afde1fda27ed5986b4b2c8fdec7c70528320f2",
+      "revised_sha256": "34d46f366d2c5b765bb68f67caf9920232d69ddf67eeb417b574e2cf063ce443",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/simulation/agent_day.py",
+      "original_sha256": "04c0eb8e8c29c7b700708390d1e7633000d790e8dfbf648d3803781967f93356",
+      "revised_sha256": "5377cbed32c326f29c362edc73092134eb6cf381e0f07df07caaed10b2b99866",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/simulation/causal_driver.py",
+      "original_sha256": "8ec40d2f87f8bf37c1a772ea4e49c599c82ae244aed39c83e73db2ceb66eb1d1",
+      "revised_sha256": "f2f47f87f1b025c300fb99d5ef002d0d9a2767592a58bb8d9969c616a42a230a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/simulation/causal_grid.py",
+      "original_sha256": "335c36463d0f9823f9431d7af81a90a1e0605d90ca4b1c54c65f3c7c79d72c67",
+      "revised_sha256": "9d143adefe18546d5b24801c95f4d6b5bb193a7bc21633f12e0c24c2dc7387a4",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/simulation/causal_runtime.py",
+      "original_sha256": "91222bfdad0043ba904acb8c9e244efe2e311e7b5b75a8d82c667816a49e0ebb",
+      "revised_sha256": "784a8dfa83be05fca249353c82ee176bc6772e22692bace16d5418ed883e3e3d",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_city_reference/src/evcn/simulation/master.py",
+      "original_sha256": "da22878cf54482dea0d3166574ac8c2ce40a327661ab21a21af0acfdc1801e42",
+      "revised_sha256": "eb753f825862e90845fcd1ff70383adc7a4bb9a7f6d6c1a28945671e37eadc0a",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_individual_compact/src/evcn/case_studies/exact_road.py",
+      "original_sha256": "ebe11040a514fa31b0f3c4417daa3b720e1964d27329a1b56042bf481d9bb288",
+      "revised_sha256": "9cacc957a8c7e1483466078465a590e5e1c63255ac08597056f3d1ea3caebd00",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/chronological_shared_city/src/evcn/simulation/agent_day.py",
+      "original_sha256": "8c2c897d45731af7c7ab12c52316c40019783573457c4b517acfb6aa6cae208d",
+      "revised_sha256": "69f4ded47bba69049b6f318586e50d4791a5400e3a0982c52a92d271d69a2842",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/daily_activity_controls_replicates/src/evcn/simulation/master.py",
+      "original_sha256": "8f1c1cf9378a9d202325a9e416b31c579621054280cf409e97652027bc63f6b3",
+      "revised_sha256": "8395cbdd75b72934badbbb373287e65819a439e6a05ca77ae6f95064bccf8fb5",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/daily_activity_reference/src/evcn/charging/station_selection.py",
+      "original_sha256": "04ba90e4500eb7dd6e8baf87b684e1a013d46d1538c1f9ad14332eecc8cac269",
+      "revised_sha256": "b33bc03b9a74a1220d066db598488327c8fc66ea58d0bb51d370959ab8e03ac8",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/daily_activity_reference/src/evcn/simulation/agent_day.py",
+      "original_sha256": "0299e0983fc99fb1c15d77ed6b793f243b82e9c58b368d6ce0a3d129c82c1225",
+      "revised_sha256": "3d4091f3a1f963ccb67ccef6d286d6720e095ae4c10e775a1909cbbb4a9f538e",
+      "executable_ast_equal": true
+    },
+    {
+      "path": "runtime_overlays/daily_activity_reference/src/evcn/simulation/master.py",
+      "original_sha256": "bee9004bfe5c3c2304f71e59f7444d93c94581f7546ea0b1eff9021335699097",
+      "revised_sha256": "fdb6964f7a5bd87827e9f2d50c48d9951d7ee6d4cb5d0426934bf364f15b79c6",
+      "executable_ast_equal": true
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "source_archive": {
+    "name": "EVCN_AUDIT_20260911.tar.zst",
+    "bytes": 16463683,
+    "sha256": "23a516cdb3de556b4d9827f687a98299add29f3db950016b463803cff10d4c28",
+    "member": "EVCN_AUDIT_20260911/compile_official_results.py"
+  },
+  "original_compiler_sha256": "0da55441e919ef727e790919c1aae6c4ec5d00e07e85b272a29b0c20c9900483",
+  "portable_calculator_sha256": "fe556fe83f509338d0346706973035b2e43e23db70c2b442a73d00ac3a21acfe",
+  "preserved_functions": {
+    "rd": {
+      "original_lines": [
+        8,
+        10
+      ],
+      "ast_unchanged": true
+    },
+    "daily": {
+      "original_lines": [
+        39,
+        43
+      ],
+      "ast_unchanged": true
+    }
+  },
+  "inputs": {
+    "charging_events.csv": {
+      "bytes": 188396886,
+      "sha256": "688bd29dd860ebc029403a3eb24a67986178bdf35c1519e8d272588142021d60",
+      "calculation_role": "Original charging sessions grouped by recorded session day and location kind."
+    },
+    "daily_metrics.csv": {
+      "bytes": 145327,
+      "sha256": "8b9166fc376570ff852bcef61473000030c7c5dd9a4e4170d135e09e991ffeca",
+      "calculation_role": "Read by the original daily function, then unused by its energy calculation."
+    }
+  },
+  "run_label": "Berlin 2030 normal",
+  "recorded_case": {
+    "vehicles": 168595,
+    "vehicle_model_labels": 12,
+    "seed": 42,
+    "num_days": 9,
+    "warmup_days": 2
+  },
+  "stage": "Original native charging events to original daily CSV serialization/reparse to original seven-day summary",
+  "final_four_run_compiler_invocation_or_alias": "Not established or needed for the checked selected-run numerical replay.",
+  "verification": "All nine selected row bytes,27 serialized/reparsed daily components,7analysed daily totals and3statistics match. The original CSV roundtrip is retained; two pre-CSV values differ by1ULP."
+}

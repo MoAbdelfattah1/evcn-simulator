@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "stage": "original per-condition measurements; no simulation or raw-event remeasurement",
+  "inputs": [
+    {
+      "file": "partial_charging_effects_sustained_with_36_60.csv",
+      "sha256": "aee77f4a73612daca858284f47f85169facce1bf73bc4b4788a247466d0e5fb9"
+    },
+    {
+      "file": "seed_runs_measures_own_normal.csv",
+      "sha256": "1fa583c93349f303768d205a3319c1eb200d42bada2d2342c52b4a6007621a87"
+    }
+  ],
+  "original_helpers": [
+    {
+      "function": "half_up",
+      "source": "d56.py",
+      "source_sha256": "585a727817fca5282ef1e6baee46d0930e7df0dc07d3cfce51ea119b053d1d38",
+      "first_line": 50,
+      "last_line": 53,
+      "function_ast_sha256": "3d2101b9ea51ee6cfb26a4e075aae03970783bb68b80f033d0006e1393743af5"
+    },
+    {
+      "function": "r05",
+      "source": "d56.py",
+      "source_sha256": "585a727817fca5282ef1e6baee46d0930e7df0dc07d3cfce51ea119b053d1d38",
+      "first_line": 60,
+      "last_line": 61,
+      "function_ast_sha256": "b78a1752ac46f23d8926ed52a4e4a34883c53d59ae1eb22480ed1387ea54848a"
+    },
+    {
+      "function": "fmt_tex",
+      "source": "d56.py",
+      "source_sha256": "585a727817fca5282ef1e6baee46d0930e7df0dc07d3cfce51ea119b053d1d38",
+      "first_line": 68,
+      "last_line": 74,
+      "function_ast_sha256": "bd666f5edfe92c3f7cf700013a98f81de885a19cde5d5e3672e0afc58b8dddf5"
+    },
+    {
+      "function": "worse",
+      "source": "part2_43.py",
+      "source_sha256": "9ab992a196dd8597c2c02f7d18e41c11c7921ed6e40001fa6952ac2dc8afdf5d",
+      "first_line": 83,
+      "last_line": 84,
+      "function_ast_sha256": "dfaad8c8bd1d97b25afba7681633949a66c5c7958d96045f3fb5330f9a7fc498"
+    },
+    {
+      "function": "better",
+      "source": "part2_43.py",
+      "source_sha256": "9ab992a196dd8597c2c02f7d18e41c11c7921ed6e40001fa6952ac2dc8afdf5d",
+      "first_line": 87,
+      "last_line": 88,
+      "function_ast_sha256": "4a96c06e343aeb16357a9760b76e6ef360fc44eb174d21ef7c6f8a158eecd806"
+    },
+    {
+      "function": "pcell",
+      "source": "seeds72.py",
+      "source_sha256": "1ff13acb26e09e1681317a158bbf87ef5f661b3aa65b69f4735b4b2a5301e923",
+      "first_line": 156,
+      "last_line": 170,
+      "function_ast_sha256": "13666cd792039a71cd043c45d49581aca424b31bba789048b52360a29e623c29"
+    },
+    {
+      "function": "tfac",
+      "source": "opts80.py",
+      "source_sha256": "b264a6a4f0e28c37075a5c20cc5a2da708f7576051e0c1ae11d7ddb01d8d3bd9",
+      "first_line": 49,
+      "last_line": 50,
+      "function_ast_sha256": "631321aaafe2a2a894230e5c6954e8b4f4d0447982deac8ed7d4a85b21f28bed"
+    },
+    {
+      "function": "t2_seed",
+      "source": "opts80.py",
+      "source_sha256": "b264a6a4f0e28c37075a5c20cc5a2da708f7576051e0c1ae11d7ddb01d8d3bd9",
+      "first_line": 66,
+      "last_line": 71,
+      "function_ast_sha256": "7f9b9ca3e8870b9f5461f831c04bd9264246e8c5c94d559b63271bd1c6391df6"
+    },
+    {
+      "function": "summ",
+      "source": "opts80.py",
+      "source_sha256": "b264a6a4f0e28c37075a5c20cc5a2da708f7576051e0c1ae11d7ddb01d8d3bd9",
+      "first_line": 74,
+      "last_line": 80,
+      "function_ast_sha256": "1ab90b6fafd6aca6b9ac372a5ad0cbdadcd1d520a999fd6f3223d9ef34dd9b58"
+    },
+    {
+      "function": "is_dash",
+      "source": "exhibits72.py",
+      "source_sha256": "4a8e9e7eb6acee0fb152e1000f9b18ac19a13f08282e052bd3bd03c6cf367618",
+      "first_line": 44,
+      "last_line": 45,
+      "function_ast_sha256": "997d08423c854fbb47d9ae0f3394add09d5a912350013668d8c61f34ecb04ad4"
+    },
+    {
+      "function": "pfmt",
+      "source": "b2h76.py",
+      "source_sha256": "85d8ab5306f6a37283996f49d1f84b48ecbf3c2f5cc15273d0c75a590fb7cb3e",
+      "first_line": 107,
+      "last_line": 108,
+      "function_ast_sha256": "40997ba76179a6de468d8efe1b653c6e3874abc360e8ccf7a9c9dc4a74a9ec1e"
+    },
+    {
+      "function": "base_str",
+      "source": "part2_43.py",
+      "source_sha256": "9ab992a196dd8597c2c02f7d18e41c11c7921ed6e40001fa6952ac2dc8afdf5d",
+      "first_line": 72,
+      "last_line": 80,
+      "function_ast_sha256": "8bc7630ce9b99e8047988df5de3922fe2845dda42b49f1129af75551beb65ba0"
+    },
+    {
+      "function": "pbase",
+      "source": "seeds72.py",
+      "source_sha256": "1ff13acb26e09e1681317a158bbf87ef5f661b3aa65b69f4735b4b2a5301e923",
+      "first_line": 173,
+      "last_line": 175,
+      "function_ast_sha256": "372316498e5b8ce887cf5c1a9343ca27e292fb7b16be7d81d04f1d4aa0484db3"
+    }
+  ],
+  "passive_provenance": "The original CSV byte streams retain historical machine and leaf/ce_file strings as provenance. This calculator never opens those strings; only the two explicitly selected measurement CSVs are read."
+}

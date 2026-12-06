@@ -1,0 +1,19 @@
+{
+  "description": "Checksums of the original six district map of the results dashboard: road nodes, roads, charging stations, and homes, workplaces and shops per road node with their largest counts. evcn dashboard-map compares the map it builds from the user's Sioux Falls files with these checksums. No map positions are stored here.",
+  "checksum": "SHA-256 of the compact JSON text of each part (separators ',' and ':'), in the order of the map; for the homes, workplaces and shops per node with the keys sorted, so that their order does not matter",
+  "counts": {
+    "road_nodes": 123,
+    "roads": 436,
+    "charging_stations": 228,
+    "nodes_with_homes": 55,
+    "nodes_with_workplaces": 32,
+    "nodes_with_shops": 15
+  },
+  "parts": {
+    "nodes": "30c12495f972f4ded397daf2f8fcee6701204035db6e118c98d74028d71bb167",
+    "edges": "77de3bf9bc4c76346d47be38de974fde901b47462073d5ef57c825c50706fe4c",
+    "stations": "704bb2933172d88f23492bf608c2f08ee8ce59428c45f2b4e8e1bfcb52a0affd",
+    "places": "dcda80a5ab901ad1b4d2023154ba4de0d2e147f6bf5417e3ae920f99ee48a7e7",
+    "places_max": "061a60258de92bca7d9380282eb57a212402aa0355fc70f243d892e16dfc096d"
+  }
+}

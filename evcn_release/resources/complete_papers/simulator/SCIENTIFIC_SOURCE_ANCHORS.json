@@ -1,0 +1,116 @@
+[
+  {
+    "original_source": "<original_home>/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20RS/scripts/v25_outage_table_options/v25_final3.py",
+    "package_source": "original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20RS/scripts/v25_outage_table_options/v25_final3.py",
+    "sha256": "4643401da269c9d71071a9cd094411041626ba11403b46b07b5c543d377de946",
+    "functions": [
+      {
+        "name": "main",
+        "line": 50,
+        "end_line": 100
+      }
+    ]
+  },
+  {
+    "original_source": "<original_home>/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20RS/scripts/v25_outage_table_options/v25_final4_grid.py",
+    "package_source": "original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20RS/scripts/v25_outage_table_options/v25_final4_grid.py",
+    "sha256": "1aca4b62fab040442b543ec452f059e1caae0860b793c816db6a1e8239c50bca",
+    "functions": [
+      {
+        "name": "read",
+        "line": 47,
+        "end_line": 52
+      },
+      {
+        "name": "in_win",
+        "line": 55,
+        "end_line": 57
+      },
+      {
+        "name": "main",
+        "line": 60,
+        "end_line": 101
+      }
+    ]
+  },
+  {
+    "original_source": "<original_home>/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20S/scripts/v9/normal_common.py",
+    "package_source": "original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/rrB_W20S/scripts/v9/normal_common.py",
+    "sha256": "2a1854caf5f8e0c859aff565554877eb1408e016633d75c878b7b070e8545b66",
+    "functions": [
+      {
+        "name": "tang_shapes",
+        "line": 71,
+        "end_line": 82
+      },
+      {
+        "name": "berlin_energy",
+        "line": 90,
+        "end_line": 104
+      }
+    ]
+  },
+  {
+    "original_source": "<original_home>/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/six_district/rr_W20RS/scripts/v25_outage_table_options/v25_data.py",
+    "package_source": "original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/six_district/rr_W20RS/scripts/v25_outage_table_options/v25_data.py",
+    "sha256": "f14cbbd6167d7724825a040ab69ac867f57e7e0fcb9f7ad56f02ea56eb0aa747",
+    "functions": [
+      {
+        "name": "six_series",
+        "line": 69,
+        "end_line": 91
+      },
+      {
+        "name": "stats",
+        "line": 187,
+        "end_line": 222
+      }
+    ]
+  },
+  {
+    "original_source": "<original_home>/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/six_district/rr_W20RS/scripts/v9/normal_common.py",
+    "package_source": "original_sources/EVCN_RUNS/W20_BERLIN_FIGURE_REBUILD_20261123/six_district/rr_W20RS/scripts/v9/normal_common.py",
+    "sha256": "1d0054857263395b4043ca3e540d1dc0e97f020eea0ce22229378d35d64d5ad4",
+    "functions": [
+      {
+        "name": "tang_shapes",
+        "line": 71,
+        "end_line": 82
+      },
+      {
+        "name": "berlin_energy",
+        "line": 85,
+        "end_line": 99
+      }
+    ]
+  },
+  {
+    "original_source": "<original_home>/EVCN_RUNS/SIMULATOR_PAPER_EXTREME_GRID_20261112/tipping_replay/tools/indicators.py",
+    "package_source": "original_sources/EVCN_RUNS/SIMULATOR_PAPER_EXTREME_GRID_20261112/tipping_replay/tools/indicators.py",
+    "sha256": "2fea59e776d0f70c69c99b4c1d6b3863686c4788998a62156053c35fd1cd2887",
+    "functions": [
+      {
+        "name": "arr",
+        "line": 59,
+        "end_line": 79
+      },
+      {
+        "name": "table3",
+        "line": 82,
+        "end_line": 104
+      }
+    ]
+  },
+  {
+    "original_source": "<original_archive_drive>/W20_NORMAL_MC_20261114_engine-1.1.0.dev44+gridfix34variants1/review_vs_dev44_gridfix34/scripts/compare_w20.py",
+    "package_source": "original_sources/mc/review_vs_dev44_gridfix34/scripts/compare_w20.py",
+    "sha256": "16ac3e25477709679da0e61eb907a50b76a9fb8d5191e541a3fcd69f525d43bb",
+    "functions": [
+      {
+        "name": "weeks",
+        "line": 71,
+        "end_line": 74
+      }
+    ]
+  }
+]

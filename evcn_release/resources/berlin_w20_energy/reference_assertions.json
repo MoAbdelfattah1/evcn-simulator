@@ -1,0 +1,9 @@
+{
+  "mean_mwh_per_day": 870.0462850175858,
+  "minimum_mwh_per_day": 787.9038492230002,
+  "maximum_mwh_per_day": 942.850361293,
+  "selected_run_days": 70,
+  "display_mean_mwh_per_day": "870",
+  "display_minimum_mwh_per_day": "788",
+  "display_maximum_mwh_per_day": "943"
+}

@@ -1,0 +1,3729 @@
+{
+  "purpose": "Post-calculation display assertion only; not a scientific calculation input",
+  "cells": [
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "D3",
+      "printed": "+203"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "D4",
+      "printed": "+462"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "D5",
+      "printed": "+320"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "D6",
+      "printed": "+302"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "D4+D6",
+      "printed": "+510"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+293"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 3.0,
+      "configuration": "mean",
+      "printed": "+348.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "D3",
+      "printed": "+472"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "D4",
+      "printed": "+430"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "D5",
+      "printed": "+381"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "D6",
+      "printed": "+406"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "D4+D6",
+      "printed": "+478"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+420"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 6.0,
+      "configuration": "mean",
+      "printed": "+431.1"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "D3",
+      "printed": "+440"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "D4",
+      "printed": "+439"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "D5",
+      "printed": "+403"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "D6",
+      "printed": "+399"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "D4+D6",
+      "printed": "+458"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+610"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 9.0,
+      "configuration": "mean",
+      "printed": "+458.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "D3",
+      "printed": "+645"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "D4",
+      "printed": "+524"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "D5",
+      "printed": "+442"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "D6",
+      "printed": "+632"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "D4+D6",
+      "printed": "+595"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+594"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 12.0,
+      "configuration": "mean",
+      "printed": "+572.0"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "D3",
+      "printed": "+487"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "D4",
+      "printed": "+449"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "D5",
+      "printed": "+392"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "D6",
+      "printed": "+510"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "D4+D6",
+      "printed": "+505"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+594"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 15.0,
+      "configuration": "mean",
+      "printed": "+489.7"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "D3",
+      "printed": "+1450"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "D4",
+      "printed": "+992"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "D5",
+      "printed": "+621"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "D6",
+      "printed": "+1309"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "D4+D6",
+      "printed": "+1284"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1079"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 18.0,
+      "configuration": "mean",
+      "printed": "+1122.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "D3",
+      "printed": "+1378"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "D4",
+      "printed": "+1008"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "D5",
+      "printed": "+628"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "D6",
+      "printed": "+1191"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "D4+D6",
+      "printed": "+1359"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1265"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 21.0,
+      "configuration": "mean",
+      "printed": "+1138.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "D3",
+      "printed": "+1467"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "D4",
+      "printed": "+1001"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "D5",
+      "printed": "+656"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "D6",
+      "printed": "+1211"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "D4+D6",
+      "printed": "+1273"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1135"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 24.0,
+      "configuration": "mean",
+      "printed": "+1124.0"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "D3",
+      "printed": "+1349"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "D4",
+      "printed": "+1005"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "D5",
+      "printed": "+549"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "D6",
+      "printed": "+1240"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "D4+D6",
+      "printed": "+1274"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1143"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 36.0,
+      "configuration": "mean",
+      "printed": "+1093.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "D3",
+      "printed": "+1349"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "D4",
+      "printed": "+1042"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "D5",
+      "printed": "+549"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "D6",
+      "printed": "+1240"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "D4+D6",
+      "printed": "+1365"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1143"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 48.0,
+      "configuration": "mean",
+      "printed": "+1114.6"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "D3",
+      "printed": "+1349"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "D4",
+      "printed": "+1034"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "D5",
+      "printed": "+549"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "D6",
+      "printed": "+1240"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "D4+D6",
+      "printed": "+1329"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1143"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 60.0,
+      "configuration": "mean",
+      "printed": "+1107.3"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "D3",
+      "printed": "+1349"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "D4",
+      "printed": "+1034"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "D5",
+      "printed": "+549"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "D6",
+      "printed": "+1240"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "D4+D6",
+      "printed": "+1379"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1143"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 72.0,
+      "configuration": "mean",
+      "printed": "+1115.8"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "D3",
+      "printed": "+1349"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "D4",
+      "printed": "+1121"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "D5",
+      "printed": "+549"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "D6",
+      "printed": "+1240"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "D4+D6",
+      "printed": "+1420"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1143"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 96.0,
+      "configuration": "mean",
+      "printed": "+1136.9"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "D3",
+      "printed": "+1349"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "D4",
+      "printed": "+1161"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "D5",
+      "printed": "+549"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "D6",
+      "printed": "+1240"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "D4+D6",
+      "printed": "+1602"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1143"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_increase_pct",
+      "duration_h": 120.0,
+      "configuration": "mean",
+      "printed": "+1174.0"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "D3",
+      "printed": "5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "D4",
+      "printed": "5.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "D5",
+      "printed": "5.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "D6",
+      "printed": "5.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "D4+D6",
+      "printed": "4.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "D3+D4+D5",
+      "printed": "2.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 3.0,
+      "configuration": "mean",
+      "printed": "4.7"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "D3",
+      "printed": "12"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "D4",
+      "printed": "12"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "D5",
+      "printed": "12.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "D6",
+      "printed": "12.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "D4+D6",
+      "printed": "12"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "D3+D4+D5",
+      "printed": "12"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 6.0,
+      "configuration": "mean",
+      "printed": "12.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "D3",
+      "printed": "11"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "D4",
+      "printed": "11.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "D5",
+      "printed": "11"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "D6",
+      "printed": "11"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "D4+D6",
+      "printed": "11.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "D3+D4+D5",
+      "printed": "11"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 9.0,
+      "configuration": "mean",
+      "printed": "11.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "D3",
+      "printed": "8"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "D4",
+      "printed": "8"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "D5",
+      "printed": "8.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "D6",
+      "printed": "8.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "D4+D6",
+      "printed": "9.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "D3+D4+D5",
+      "printed": "8.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 12.0,
+      "configuration": "mean",
+      "printed": "8.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "D3",
+      "printed": "27"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "D4",
+      "printed": "26"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "D5",
+      "printed": "26.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "D6",
+      "printed": "26.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "D4+D6",
+      "printed": "25.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "D3+D4+D5",
+      "printed": "5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 15.0,
+      "configuration": "mean",
+      "printed": "22.8"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "D3",
+      "printed": "26"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "D4",
+      "printed": "26.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "D5",
+      "printed": "26.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "D6",
+      "printed": "26.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "D4+D6",
+      "printed": "26.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "D3+D4+D5",
+      "printed": "25.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 18.0,
+      "configuration": "mean",
+      "printed": "26.3"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "D3",
+      "printed": "23.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "D4",
+      "printed": "24.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "D5",
+      "printed": "24.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "D6",
+      "printed": "24"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "D4+D6",
+      "printed": "25"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "D3+D4+D5",
+      "printed": "23.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 21.0,
+      "configuration": "mean",
+      "printed": "24.2"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "D3",
+      "printed": "43"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "D4",
+      "printed": "42.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "D5",
+      "printed": "43"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "D6",
+      "printed": "43"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "D4+D6",
+      "printed": "42.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "D3+D4+D5",
+      "printed": "42.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 24.0,
+      "configuration": "mean",
+      "printed": "42.8"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "D3",
+      "printed": "56"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "D4",
+      "printed": "56"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "D5",
+      "printed": "56"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "D6",
+      "printed": "56"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "D4+D6",
+      "printed": "56"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "D3+D4+D5",
+      "printed": "56"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 36.0,
+      "configuration": "mean",
+      "printed": "56.0"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "D3",
+      "printed": "69"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "D4",
+      "printed": "70.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "D5",
+      "printed": "69.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "D6",
+      "printed": "69.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "D4+D6",
+      "printed": "70"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "D3+D4+D5",
+      "printed": "68.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 48.0,
+      "configuration": "mean",
+      "printed": "69.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "D3",
+      "printed": "104"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "D4",
+      "printed": "104.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "D5",
+      "printed": "104.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "D6",
+      "printed": "104.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "D4+D6",
+      "printed": "105"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "D3+D4+D5",
+      "printed": "104"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 60.0,
+      "configuration": "mean",
+      "printed": "104.4"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "D3",
+      "printed": "140"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "D4",
+      "printed": "140.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "D5",
+      "printed": "140"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "D6",
+      "printed": "140.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "D4+D6",
+      "printed": "140.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "D3+D4+D5",
+      "printed": "140"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 72.0,
+      "configuration": "mean",
+      "printed": "140.3"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "D3",
+      "printed": "189.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "D4",
+      "printed": "189"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "D5",
+      "printed": "189.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "D6",
+      "printed": "189.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "D4+D6",
+      "printed": "190"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "D3+D4+D5",
+      "printed": "189"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 96.0,
+      "configuration": "mean",
+      "printed": "189.4"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "D3",
+      "printed": "236"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "D4",
+      "printed": "236.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "D5",
+      "printed": "236"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "D6",
+      "printed": "236.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "D4+D6",
+      "printed": "236.5"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "D3+D4+D5",
+      "printed": "236"
+    },
+    {
+      "table": "table3",
+      "metric": "uf_recovery_h",
+      "duration_h": 120.0,
+      "configuration": "mean",
+      "printed": "236.3"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 3.0,
+      "configuration": "D3",
+      "printed": "-0.18"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 3.0,
+      "configuration": "D4",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 3.0,
+      "configuration": "D5",
+      "printed": "-0.22"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 3.0,
+      "configuration": "D6",
+      "printed": "-0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 3.0,
+      "configuration": "D4+D6",
+      "printed": "-0.34"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 3.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.14"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 6.0,
+      "configuration": "D3",
+      "printed": "-0.21"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 6.0,
+      "configuration": "D4",
+      "printed": "-0.29"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 6.0,
+      "configuration": "D5",
+      "printed": "-0.21"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 6.0,
+      "configuration": "D6",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 6.0,
+      "configuration": "D4+D6",
+      "printed": "-0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 6.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 9.0,
+      "configuration": "D3",
+      "printed": "-0.35"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 9.0,
+      "configuration": "D4",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 9.0,
+      "configuration": "D5",
+      "printed": "-0.34"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 9.0,
+      "configuration": "D6",
+      "printed": "-0.43"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 9.0,
+      "configuration": "D4+D6",
+      "printed": "-0.39"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 9.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.40"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 12.0,
+      "configuration": "D3",
+      "printed": "-0.28"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 12.0,
+      "configuration": "D4",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 12.0,
+      "configuration": "D5",
+      "printed": "-0.25"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 12.0,
+      "configuration": "D6",
+      "printed": "-0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 12.0,
+      "configuration": "D4+D6",
+      "printed": "-0.39"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 12.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 15.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 15.0,
+      "configuration": "D4",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 15.0,
+      "configuration": "D5",
+      "printed": "-0.25"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 15.0,
+      "configuration": "D6",
+      "printed": "-0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 15.0,
+      "configuration": "D4+D6",
+      "printed": "-0.39"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 15.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 18.0,
+      "configuration": "D3",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 18.0,
+      "configuration": "D4",
+      "printed": "-0.30"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 18.0,
+      "configuration": "D5",
+      "printed": "-0.26"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 18.0,
+      "configuration": "D6",
+      "printed": "-0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 18.0,
+      "configuration": "D4+D6",
+      "printed": "-0.39"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 18.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 21.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 21.0,
+      "configuration": "D4",
+      "printed": "-0.50"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 21.0,
+      "configuration": "D5",
+      "printed": "-0.47"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 21.0,
+      "configuration": "D6",
+      "printed": "-0.51"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 21.0,
+      "configuration": "D4+D6",
+      "printed": "-0.57"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 21.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 24.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 24.0,
+      "configuration": "D4",
+      "printed": "-0.49"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 24.0,
+      "configuration": "D5",
+      "printed": "-0.48"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 24.0,
+      "configuration": "D6",
+      "printed": "-0.50"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 24.0,
+      "configuration": "D4+D6",
+      "printed": "-0.57"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 24.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 36.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 36.0,
+      "configuration": "D4",
+      "printed": "-0.49"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 36.0,
+      "configuration": "D5",
+      "printed": "-0.47"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 36.0,
+      "configuration": "D6",
+      "printed": "-0.51"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 36.0,
+      "configuration": "D4+D6",
+      "printed": "-0.57"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 36.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 48.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 48.0,
+      "configuration": "D4",
+      "printed": "-0.57"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 48.0,
+      "configuration": "D5",
+      "printed": "-0.51"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 48.0,
+      "configuration": "D6",
+      "printed": "-0.55"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 48.0,
+      "configuration": "D4+D6",
+      "printed": "-0.59"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 48.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 60.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 60.0,
+      "configuration": "D4",
+      "printed": "-0.58"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 60.0,
+      "configuration": "D5",
+      "printed": "-0.50"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 60.0,
+      "configuration": "D6",
+      "printed": "-0.54"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 60.0,
+      "configuration": "D4+D6",
+      "printed": "-0.59"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 60.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 72.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 72.0,
+      "configuration": "D4",
+      "printed": "-0.58"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 72.0,
+      "configuration": "D5",
+      "printed": "-0.50"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 72.0,
+      "configuration": "D6",
+      "printed": "-0.54"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 72.0,
+      "configuration": "D4+D6",
+      "printed": "-0.59"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 72.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 96.0,
+      "configuration": "D3",
+      "printed": "-0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 96.0,
+      "configuration": "D4",
+      "printed": "-0.58"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 96.0,
+      "configuration": "D5",
+      "printed": "-0.52"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 96.0,
+      "configuration": "D6",
+      "printed": "-0.56"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 96.0,
+      "configuration": "D4+D6",
+      "printed": "-0.59"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 96.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 120.0,
+      "configuration": "D3",
+      "printed": "-0.39"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 120.0,
+      "configuration": "D4",
+      "printed": "-0.58"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 120.0,
+      "configuration": "D5",
+      "printed": "-0.53"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 120.0,
+      "configuration": "D6",
+      "printed": "-0.57"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 120.0,
+      "configuration": "D4+D6",
+      "printed": "-0.59"
+    },
+    {
+      "table": "table4",
+      "metric": "connection_reliability_change",
+      "duration_h": 120.0,
+      "configuration": "D3+D4+D5",
+      "printed": "-0.38"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 3.0,
+      "configuration": "D3",
+      "printed": "+67"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 3.0,
+      "configuration": "D4",
+      "printed": "+71"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 3.0,
+      "configuration": "D5",
+      "printed": "+60"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 3.0,
+      "configuration": "D6",
+      "printed": "+72"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 3.0,
+      "configuration": "D4+D6",
+      "printed": "+66"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 3.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+39"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 6.0,
+      "configuration": "D3",
+      "printed": "+84"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 6.0,
+      "configuration": "D4",
+      "printed": "+84"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 6.0,
+      "configuration": "D5",
+      "printed": "+70"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 6.0,
+      "configuration": "D6",
+      "printed": "+72"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 6.0,
+      "configuration": "D4+D6",
+      "printed": "+72"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 6.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+68"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 9.0,
+      "configuration": "D3",
+      "printed": "+68"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 9.0,
+      "configuration": "D4",
+      "printed": "+66"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 9.0,
+      "configuration": "D5",
+      "printed": "+71"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 9.0,
+      "configuration": "D6",
+      "printed": "+70"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 9.0,
+      "configuration": "D4+D6",
+      "printed": "+70"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 9.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+96"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 12.0,
+      "configuration": "D3",
+      "printed": "+85"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 12.0,
+      "configuration": "D4",
+      "printed": "+82"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 12.0,
+      "configuration": "D5",
+      "printed": "+74"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 12.0,
+      "configuration": "D6",
+      "printed": "+103"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 12.0,
+      "configuration": "D4+D6",
+      "printed": "+110"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 12.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 15.0,
+      "configuration": "D3",
+      "printed": "+79"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 15.0,
+      "configuration": "D4",
+      "printed": "+82"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 15.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 15.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 15.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 15.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+90"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 18.0,
+      "configuration": "D3",
+      "printed": "+76"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 18.0,
+      "configuration": "D4",
+      "printed": "+82"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 18.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 18.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 18.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 18.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+88"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 21.0,
+      "configuration": "D3",
+      "printed": "+77"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 21.0,
+      "configuration": "D4",
+      "printed": "+82"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 21.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 21.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 21.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 21.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 24.0,
+      "configuration": "D3",
+      "printed": "+80"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 24.0,
+      "configuration": "D4",
+      "printed": "+89"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 24.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 24.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 24.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 24.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+92"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 36.0,
+      "configuration": "D3",
+      "printed": "+78"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 36.0,
+      "configuration": "D4",
+      "printed": "+92"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 36.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 36.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 36.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 36.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 48.0,
+      "configuration": "D3",
+      "printed": "+78"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 48.0,
+      "configuration": "D4",
+      "printed": "+92"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 48.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 48.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 48.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 48.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 60.0,
+      "configuration": "D3",
+      "printed": "+84"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 60.0,
+      "configuration": "D4",
+      "printed": "+93"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 60.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 60.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 60.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 60.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 72.0,
+      "configuration": "D3",
+      "printed": "+78"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 72.0,
+      "configuration": "D4",
+      "printed": "+93"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 72.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 72.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 72.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 72.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 96.0,
+      "configuration": "D3",
+      "printed": "+78"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 96.0,
+      "configuration": "D4",
+      "printed": "+93"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 96.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 96.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 96.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 96.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 120.0,
+      "configuration": "D3",
+      "printed": "+78"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 120.0,
+      "configuration": "D4",
+      "printed": "+93"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 120.0,
+      "configuration": "D5",
+      "printed": "+99"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 120.0,
+      "configuration": "D6",
+      "printed": "+163"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 120.0,
+      "configuration": "D4+D6",
+      "printed": "+144"
+    },
+    {
+      "table": "table4",
+      "metric": "waiting_time_change_min",
+      "duration_h": 120.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+94"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 3.0,
+      "configuration": "D3",
+      "printed": "+0.16"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 3.0,
+      "configuration": "D4",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 3.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 3.0,
+      "configuration": "D6",
+      "printed": "+0.03"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 3.0,
+      "configuration": "D4+D6",
+      "printed": "+0.03"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 3.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 6.0,
+      "configuration": "D3",
+      "printed": "+0.16"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 6.0,
+      "configuration": "D4",
+      "printed": "+0.11"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 6.0,
+      "configuration": "D5",
+      "printed": "+0.10"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 6.0,
+      "configuration": "D6",
+      "printed": "+0.08"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 6.0,
+      "configuration": "D4+D6",
+      "printed": "+0.08"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 6.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.10"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 9.0,
+      "configuration": "D3",
+      "printed": "+0.13"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 9.0,
+      "configuration": "D4",
+      "printed": "+0.11"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 9.0,
+      "configuration": "D5",
+      "printed": "+0.14"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 9.0,
+      "configuration": "D6",
+      "printed": "+0.08"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 9.0,
+      "configuration": "D4+D6",
+      "printed": "+0.10"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 9.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.15"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 12.0,
+      "configuration": "D3",
+      "printed": "+0.14"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 12.0,
+      "configuration": "D4",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 12.0,
+      "configuration": "D5",
+      "printed": "+0.11"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 12.0,
+      "configuration": "D6",
+      "printed": "+0.32"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 12.0,
+      "configuration": "D4+D6",
+      "printed": "+0.24"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 12.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.22"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 15.0,
+      "configuration": "D3",
+      "printed": "+0.12"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 15.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 15.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 15.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 15.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 15.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 18.0,
+      "configuration": "D3",
+      "printed": "+0.12"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 18.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 18.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 18.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 18.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 18.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 21.0,
+      "configuration": "D3",
+      "printed": "+0.18"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 21.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 21.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 21.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 21.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 21.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 24.0,
+      "configuration": "D3",
+      "printed": "+0.17"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 24.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 24.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 24.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 24.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 24.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 36.0,
+      "configuration": "D3",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 36.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 36.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 36.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 36.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 36.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 48.0,
+      "configuration": "D3",
+      "printed": "+0.25"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 48.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 48.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 48.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 48.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 48.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 60.0,
+      "configuration": "D3",
+      "printed": "+0.25"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 60.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 60.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 60.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 60.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 60.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 72.0,
+      "configuration": "D3",
+      "printed": "+0.25"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 72.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 72.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 72.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 72.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 72.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 96.0,
+      "configuration": "D3",
+      "printed": "+0.26"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 96.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 96.0,
+      "configuration": "D5",
+      "printed": "+0.05"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 96.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 96.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 96.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.05"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 120.0,
+      "configuration": "D3",
+      "printed": "+0.26"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 120.0,
+      "configuration": "D4",
+      "printed": "+0.19"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 120.0,
+      "configuration": "D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 120.0,
+      "configuration": "D6",
+      "printed": "+0.23"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 120.0,
+      "configuration": "D4+D6",
+      "printed": "+0.33"
+    },
+    {
+      "table": "table4",
+      "metric": "voltage_deviation_change_pu",
+      "duration_h": 120.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+0.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 3.0,
+      "configuration": "D3",
+      "printed": "+0.60"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 3.0,
+      "configuration": "D4",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 3.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 3.0,
+      "configuration": "D6",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 3.0,
+      "configuration": "D4+D6",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 3.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 6.0,
+      "configuration": "D3",
+      "printed": "+0.62"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 6.0,
+      "configuration": "D4",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 6.0,
+      "configuration": "D5",
+      "printed": "+0.52"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 6.0,
+      "configuration": "D6",
+      "printed": "+0.55"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 6.0,
+      "configuration": "D4+D6",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 6.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 9.0,
+      "configuration": "D3",
+      "printed": "+0.56"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 9.0,
+      "configuration": "D4",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 9.0,
+      "configuration": "D5",
+      "printed": "+0.71"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 9.0,
+      "configuration": "D6",
+      "printed": "+0.53"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 9.0,
+      "configuration": "D4+D6",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 9.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 12.0,
+      "configuration": "D3",
+      "printed": "+0.74"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 12.0,
+      "configuration": "D4",
+      "printed": "+1.92"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 12.0,
+      "configuration": "D5",
+      "printed": "+0.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 12.0,
+      "configuration": "D6",
+      "printed": "+1.91"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 12.0,
+      "configuration": "D4+D6",
+      "printed": "+1.51"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 12.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 15.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 15.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 15.0,
+      "configuration": "D5",
+      "printed": "+0.43"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 15.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 15.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 15.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.47"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 18.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 18.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 18.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 18.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 18.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 18.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.47"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 21.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 21.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 21.0,
+      "configuration": "D5",
+      "printed": "+0.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 21.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 21.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 21.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.47"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 24.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 24.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 24.0,
+      "configuration": "D5",
+      "printed": "+0.43"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 24.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 24.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 24.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.47"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 36.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 36.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 36.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 36.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 36.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 36.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.49"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 48.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 48.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 48.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 48.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 48.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 48.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.49"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 60.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 60.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 60.0,
+      "configuration": "D5",
+      "printed": "+0.43"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 60.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 60.0,
+      "configuration": "D4+D6",
+      "printed": "+2.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 60.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.49"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 72.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 72.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 72.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 72.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 72.0,
+      "configuration": "D4+D6",
+      "printed": "+2.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 72.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.49"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 96.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 96.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 96.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 96.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 96.0,
+      "configuration": "D4+D6",
+      "printed": "+2.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 96.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.49"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 120.0,
+      "configuration": "D3",
+      "printed": "+1.10"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 120.0,
+      "configuration": "D4",
+      "printed": "+2.04"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 120.0,
+      "configuration": "D5",
+      "printed": "+0.41"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 120.0,
+      "configuration": "D6",
+      "printed": "+1.28"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 120.0,
+      "configuration": "D4+D6",
+      "printed": "+2.44"
+    },
+    {
+      "table": "table4",
+      "metric": "thermal_loading_change",
+      "duration_h": 120.0,
+      "configuration": "D3+D4+D5",
+      "printed": "+1.49"
+    }
+  ]
+}

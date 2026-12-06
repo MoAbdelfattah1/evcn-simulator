@@ -1,0 +1,179 @@
+{
+  "schema_version": 2,
+  "default_profile": "six-district-normal",
+  "profiles": {
+    "six-district-normal": {
+      "id": "six-district-normal",
+      "title": "Six district case: normal operation",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_sites",
+      "configuration": "study_configs/six-district-normal.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "six-district-outage-routine": {
+      "id": "six-district-outage-routine",
+      "title": "Six district case: 31 hour outage in D4, routine response",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_sites",
+      "configuration": "study_configs/six-district-outage-routine.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "six-district-outage-mixed": {
+      "id": "six-district-outage-mixed",
+      "title": "Six district case: 31 hour outage in D4, mixed response",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_sites",
+      "configuration": "study_configs/six-district-outage-mixed.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "six-district-outage-precautionary": {
+      "id": "six-district-outage-precautionary",
+      "title": "Six district case: 31 hour outage in D4, precautionary response",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_sites",
+      "configuration": "study_configs/six-district-outage-precautionary.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "berlin-present-day-normal": {
+      "id": "berlin-present-day-normal",
+      "title": "Berlin present day: normal operation",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_city",
+      "configuration": "study_configs/berlin-present-day-normal.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "berlin-present-day-outage-routine": {
+      "id": "berlin-present-day-outage-routine",
+      "title": "Berlin present day: 31.2 hour K\u00f6penick outage, routine response",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_city",
+      "configuration": "study_configs/berlin-present-day-outage-routine.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "berlin-present-day-outage-mixed": {
+      "id": "berlin-present-day-outage-mixed",
+      "title": "Berlin present day: 31.2 hour K\u00f6penick outage, mixed response",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_city",
+      "configuration": "study_configs/berlin-present-day-outage-mixed.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "berlin-present-day-outage-precautionary": {
+      "id": "berlin-present-day-outage-precautionary",
+      "title": "Berlin present day: 31.2 hour K\u00f6penick outage, precautionary response",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_city",
+      "configuration": "study_configs/berlin-present-day-outage-precautionary.json",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions.",
+      "listing_group": "paper-example",
+      "recording_policy": "station-attempts"
+    },
+    "installation-check": {
+      "id": "installation-check",
+      "title": "Installation check: 20 drivers for one day",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_sites",
+      "configuration": "study_configs/installation-check.json",
+      "reproduction_status": "Installation check; not a reported scientific result.",
+      "listing_group": "installation-check"
+    },
+    "berlin-individual-private-normal": {
+      "id": "berlin-individual-private-normal",
+      "title": "Berlin present day: normal operation (individual private sites)",
+      "method": "chronological-individual-sites",
+      "implementation": "chronological_individual_sites",
+      "configuration": "study_configs/berlin-individual-private-normal.json",
+      "reproduction_status": "Configured case example; source and input identities are recorded for each run.",
+      "listing_group": "alternative-example",
+      "recording_policy": "raw"
+    },
+    "berlin-individual-private-outage-routine": {
+      "id": "berlin-individual-private-outage-routine",
+      "title": "Berlin present day: 31.2 hour K\u00f6penick outage, routine response (individual private sites)",
+      "method": "chronological-individual-sites",
+      "implementation": "chronological_individual_sites",
+      "configuration": "study_configs/berlin-individual-private-outage-routine.json",
+      "reproduction_status": "Configured case example; source and input identities are recorded for each run.",
+      "listing_group": "alternative-example",
+      "recording_policy": "raw"
+    },
+    "berlin-individual-private-outage-mixed": {
+      "id": "berlin-individual-private-outage-mixed",
+      "title": "Berlin present day: 31.2 hour K\u00f6penick outage, mixed response (individual private sites)",
+      "method": "chronological-individual-sites",
+      "implementation": "chronological_individual_sites",
+      "configuration": "study_configs/berlin-individual-private-outage-mixed.json",
+      "reproduction_status": "Configured case example; source and input identities are recorded for each run.",
+      "listing_group": "alternative-example",
+      "recording_policy": "raw"
+    },
+    "berlin-individual-private-outage-precautionary": {
+      "id": "berlin-individual-private-outage-precautionary",
+      "title": "Berlin present day: 31.2 hour K\u00f6penick outage, precautionary response (individual private sites)",
+      "method": "chronological-individual-sites",
+      "implementation": "chronological_individual_sites",
+      "configuration": "study_configs/berlin-individual-private-outage-precautionary.json",
+      "reproduction_status": "Configured case example; source and input identities are recorded for each run.",
+      "listing_group": "alternative-example",
+      "recording_policy": "raw"
+    },
+    "berlin-future-normal": {
+      "id": "berlin-future-normal",
+      "title": "Berlin 2030: normal operation",
+      "configuration": "study_configs/berlin-future-normal.json",
+      "listing_group": "paper-example",
+      "method": "chronological-shared-sites",
+      "implementation": "chronological_shared_city",
+      "recording_policy": "station-attempts",
+      "reproduction_status": "Selected chronological case settings; raw physical results are retained and selected records are derived automatically. Published comparisons additionally require their supplied analysis conventions."
+    },
+    "berlin-future-energy-reference": {
+      "id": "berlin-future-energy-reference",
+      "title": "Berlin 2030, earlier energy record: original fleet and execution settings",
+      "configuration": "study_configs/berlin-future-energy-reference.json",
+      "listing_group": "reference-source",
+      "method": "chronological-individual-sites",
+      "implementation": "chronological_city_energy_reference",
+      "recording_policy": "raw",
+      "reproduction_status": "Original 12-model, 168595-vehicle, seed-42, 9-day source/settings with strict input hashes and no supplied node-candidate cache. Optional isolated physical execution is available; the original builder creates its own derived cache. Historical cache identity and a fresh full-run numerical match are not claimed."
+    }
+  },
+  "catalogue_kind": "paper-examples",
+  "paper_examples": [
+    "six-district-normal",
+    "six-district-outage-routine",
+    "six-district-outage-mixed",
+    "six-district-outage-precautionary",
+    "berlin-present-day-normal",
+    "berlin-present-day-outage-routine",
+    "berlin-present-day-outage-mixed",
+    "berlin-present-day-outage-precautionary",
+    "berlin-future-normal"
+  ],
+  "installation_check": "installation-check",
+  "aliases": {
+    "synthetic-normal": "six-district-normal",
+    "synthetic-outage-routine": "six-district-outage-routine",
+    "synthetic-outage-mixed": "six-district-outage-mixed",
+    "synthetic-outage-precautionary": "six-district-outage-precautionary",
+    "berlin-normal": "berlin-present-day-normal",
+    "berlin-outage-routine": "berlin-present-day-outage-routine",
+    "berlin-outage-mixed": "berlin-present-day-outage-mixed",
+    "berlin-outage-precautionary": "berlin-present-day-outage-precautionary",
+    "small-example": "installation-check"
+  }
+}

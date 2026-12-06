@@ -1,0 +1,13 @@
+{
+  "2030": {
+    "rli": [
+      540.0,
+      658.0
+    ],
+    "straub": [
+      882.0,
+      983.0
+    ]
+  },
+  "basis": "Original normal_common.py REF_2030; already scaled to the 168,595-vehicle comparison. No further scaling in the figure renderer."
+}

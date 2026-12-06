@@ -1,0 +1,82 @@
+{
+ "table3": {
+  "file": "table3_v10.tex",
+  "sha256": "c81a35de3083266cd87b2074a9c9446f317532aabb841afd80e0aca485150f46"
+ },
+ "table3_values": {
+  "file": "outage_convergence_B2000.csv",
+  "sha256": "95a021dc3f34b51671d96994d81055afc4a3161cbf77667cc72afe9ed6293701"
+ },
+ "trace": {
+  "file": "precision_trace_v18.csv",
+  "sha256": "24f161f5a772966015b5d0e5f39a0b5ee43f0a76d29969addd4f0a57ed71b41b"
+ },
+ "normal_levels": {
+  "file": "normal_six_convergence_B2000.csv",
+  "sha256": "80290b9367fcad4010c2faac67bb6845a281b9ac784e88a29c27c9ffd9e675bd"
+ },
+ "all_sets": {
+  "file": "precision_45_all_sets.csv",
+  "sha256": "a482a9ac2168bcd1cfaa98077794cb472cf1d869f957c8c8600c96e3ae27d75f"
+ },
+ "all_sets_order": {
+  "file": "complete_sets_all.csv",
+  "sha256": "5180a1b8bfa970e423981e57137337dc36931a316950914f1cd2a971a041b821"
+ },
+ "all_sets_inputs": {
+  "file": "INPUT_FILES_all.json",
+  "sha256": "87f1e25cf8aa5dd95c4a471671ba9460d83547f1bd610e287407f998b7a20ef6"
+ },
+ "cohort": {
+  "file": "COHORT_A_300.json",
+  "sha256": "efb34f5bc2cf59930d6023d98969396cc277d984e786a1378c892bafe8383df6"
+ },
+ "curves300": {
+  "file": "curves.npz",
+  "sha256": "cfc07fbce6d35b7d5c1eca88e18dba7fd80c279a632a95c90e3a39c3704c24d5"
+ },
+ "exhibit": {
+  "file": "SECTION4_EXHIBIT_v25b_final.tex",
+  "sha256": "22367421750bb18bf9882e84ba87dfba3430d73854f3befbf818d237b3a68fda"
+ },
+ "exhibit_values": {
+  "file": "values_v25.json",
+  "sha256": "8b8d9d71c10cbfc42328da241d1a8d4a7e381effb36a57a227dac71150ca38c4"
+ },
+ "s28": {
+  "file": "SD_TABLE_S28_v2.tex",
+  "sha256": "3ed7482b762424dabd3f02035b4ceefa493e4fbb650147a05523733343a55ce3"
+ },
+ "fig7_values": {
+  "file": "FIG7_MC21_VALUES.json",
+  "sha256": "563dfef970d5817e21eeb5c62a44d07ad58e08481ae01a5153a9e82373e3eea3"
+ },
+ "fig7_extract": {
+  "file": "EXTRACT_MC21_RECORDS.json",
+  "sha256": "84dd244bf92142ad2c579b119b6f8563380431154fcb77bbe70bd85937bfd6f7"
+ },
+ "fig9_script": {
+  "file": "fig9_options.py",
+  "sha256": "c784c74fd08c280e4818a1f29de9fa0f44713ee2ca158c7bbb1ec33e2129dc5e"
+ },
+ "normal_table_csv": {
+  "file": "single_half_hour.csv",
+  "sha256": "954f2bf08cb4108d7efa3bc1be7ca0eb058d83c758cfc41e69f09b8cfc1b2f0f"
+ },
+ "normal_table_cells": {
+  "file": "PRINTED_CELLS_v26.csv",
+  "sha256": "8dcebbca4108f78177cc20a354e884320f79d55c707584745e61c58df3f0f94c"
+ },
+ "normal_table_tex": {
+  "file": "NORMAL_TABLE_v26_FINAL.tex",
+  "sha256": "c72ea232fcc20d69aacf734d7d1636292b02aa710aa67e51814188e3f8cb4cbc"
+ },
+ "s27_tex": {
+  "file": "04_experiments.tex",
+  "sha256": "68db2ed149e9d015e78d6c20398a2d3632e7e8b6ff5cac2eabeed855a2cd6ea8"
+ },
+ "ledger": {
+  "file": "seed_ledger_dev44_mc.json",
+  "sha256": "bf2281e29f43361c02765ad3f418b69aa96e0405cedf69d9b517c9200abf59cf"
+ }
+}

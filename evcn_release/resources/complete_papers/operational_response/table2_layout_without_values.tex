@@ -1,0 +1,65 @@
+\begin{table}[H]
+\centering
+\setstretch{1}
+\caption{\textbf{Impact of grid controls on utilisation, driver service and recovery across outage durations.} Positive changes mean deterioration, except for connection reliability, where negative changes mean a lower share of successful charging attempts. Values give the mean across five seeds; brackets give the observed minimum and maximum across these seeds. A dash indicates a reported change near zero compared with the same outage without grid controls.}
+\label{tab:p2_severity}
+\vspace{1pt}
+\begingroup
+\setstretch{1}
+\fontsize{7.4pt}{8.5pt}\selectfont
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.92}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ccccc@{}}
+\toprule
+\multicolumn{5}{c}{\textbf{Utilisation factor increase (\%)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & @@ufi_3_0@@ & @@ufi_3_1@@ & @@ufi_3_2@@ & @@ufi_3_3@@\\
+12 & @@ufi_12_0@@ & @@ufi_12_1@@ & @@ufi_12_2@@ & @@ufi_12_3@@\\
+15 & @@ufi_15_0@@ & @@ufi_15_1@@ & @@ufi_15_2@@ & @@ufi_15_3@@\\
+24 & @@ufi_24_0@@ & @@ufi_24_1@@ & @@ufi_24_2@@ & @@ufi_24_3@@\\
+36 & @@ufi_36_0@@ & @@ufi_36_1@@ & @@ufi_36_2@@ & @@ufi_36_3@@\\
+48 & @@ufi_48_0@@ & @@ufi_48_1@@ & @@ufi_48_2@@ & @@ufi_48_3@@\\
+120 & @@ufi_120_0@@ & @@ufi_120_1@@ & @@ufi_120_2@@ & @@ufi_120_3@@\\
+\midrule
+\multicolumn{5}{c}{$\Delta$ \textbf{Connection reliability drop}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & @@rconn_3_0@@ & @@rconn_3_1@@ & @@rconn_3_2@@ & @@rconn_3_3@@\\
+12 & @@rconn_12_0@@ & @@rconn_12_1@@ & @@rconn_12_2@@ & @@rconn_12_3@@\\
+15 & @@rconn_15_0@@ & @@rconn_15_1@@ & @@rconn_15_2@@ & @@rconn_15_3@@\\
+24 & @@rconn_24_0@@ & @@rconn_24_1@@ & @@rconn_24_2@@ & @@rconn_24_3@@\\
+36 & @@rconn_36_0@@ & @@rconn_36_1@@ & @@rconn_36_2@@ & @@rconn_36_3@@\\
+48 & @@rconn_48_0@@ & @@rconn_48_1@@ & @@rconn_48_2@@ & @@rconn_48_3@@\\
+120 & @@rconn_120_0@@ & @@rconn_120_1@@ & @@rconn_120_2@@ & @@rconn_120_3@@\\
+\midrule
+\multicolumn{5}{c}{$\Delta$ \textbf{Waiting time rise (min)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & @@wt_3_0@@ & @@wt_3_1@@ & @@wt_3_2@@ & @@wt_3_3@@\\
+12 & @@wt_12_0@@ & @@wt_12_1@@ & @@wt_12_2@@ & @@wt_12_3@@\\
+15 & @@wt_15_0@@ & @@wt_15_1@@ & @@wt_15_2@@ & @@wt_15_3@@\\
+24 & @@wt_24_0@@ & @@wt_24_1@@ & @@wt_24_2@@ & @@wt_24_3@@\\
+36 & @@wt_36_0@@ & @@wt_36_1@@ & @@wt_36_2@@ & @@wt_36_3@@\\
+48 & @@wt_48_0@@ & @@wt_48_1@@ & @@wt_48_2@@ & @@wt_48_3@@\\
+120 & @@wt_120_0@@ & @@wt_120_1@@ & @@wt_120_2@@ & @@wt_120_3@@\\
+\midrule
+\multicolumn{5}{c}{\textbf{Recovery time (h)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & @@ufr_3_0@@ & @@ufr_3_1@@ & @@ufr_3_2@@ & @@ufr_3_3@@\\
+12 & @@ufr_12_0@@ & @@ufr_12_1@@ & @@ufr_12_2@@ & @@ufr_12_3@@\\
+15 & @@ufr_15_0@@ & @@ufr_15_1@@ & @@ufr_15_2@@ & @@ufr_15_3@@\\
+24 & @@ufr_24_0@@ & @@ufr_24_1@@ & @@ufr_24_2@@ & @@ufr_24_3@@\\
+36 & @@ufr_36_0@@ & @@ufr_36_1@@ & @@ufr_36_2@@ & @@ufr_36_3@@\\
+48 & @@ufr_48_0@@ & @@ufr_48_1@@ & @@ufr_48_2@@ & @@ufr_48_3@@\\
+120 & @@ufr_120_0@@ & @@ufr_120_1@@ & @@ufr_120_2@@ & @@ufr_120_3@@\\
+\bottomrule
+\end{tabular*}
+\endgroup
+\end{table}

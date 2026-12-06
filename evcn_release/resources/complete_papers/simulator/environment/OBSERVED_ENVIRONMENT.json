@@ -1,0 +1,25 @@
+{
+  "python": "3.11.7 (v3.11.7:fa7a6f2303, Dec  4 2023, 15:22:56) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "executable": "<original_home>/EVCN_RUNS/SIMULATOR_PAPER_GRIDFIX34_PUBLICATION_RERUNS_20261029_v1/dashboard_venv/bin/python",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "versions": {
+    "numpy": "1.26.3",
+    "pandas": "2.2.2",
+    "scipy": "1.15.2",
+    "matplotlib": "3.8.2",
+    "shapely": "2.0.4",
+    "Pillow": "10.2.0",
+    "fonttools": "4.47.2",
+    "packaging": "26.2",
+    "cycler": "0.12.1",
+    "kiwisolver": "1.4.5",
+    "python-dateutil": "2.8.2",
+    "pyparsing": "3.1.1",
+    "contourpy": "1.2.0",
+    "pytz": "2024.1",
+    "tzdata": "2024.1",
+    "six": "1.16.0"
+  },
+  "scope": "Original recorded analysis and artwork only; no tested Linux/container claim."
+}

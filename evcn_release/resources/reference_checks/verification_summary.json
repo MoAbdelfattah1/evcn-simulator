@@ -1,0 +1,94 @@
+{
+  "software_version": "1.0.0rc4",
+  "scope": "Bounded source, observation-policy, numerical-reference and packaging checks; not empirical validation or complete-paper reproduction.",
+  "source_verification": {
+    "effective_setups": 9,
+    "effective_file_entries": 590,
+    "scientific_base_count": 3,
+    "producing_Berlin_overlay_files": 2,
+    "eligibility_cases_equal": 2160
+  },
+  "observation_edge_tests": 6,
+  "paired_installation": {
+    "drivers": 20,
+    "days": 1,
+    "physical_csv_files_byte_equal": 18,
+    "state_rows_equal_after_decompression": 960,
+    "metadata_exception": "Run paths and gzip container hashes differ in the partition manifest.",
+    "automatic_selected_results_completed": true
+  },
+  "six_district_stored_reference_checks": {
+    "seed": 42,
+    "normal": {
+      "stranding_rows_equal": 252,
+      "episode_rows_equal": 291839,
+      "served_uf_bins_equal": 4032
+    },
+    "routine_outage": {
+      "stranding_rows_equal": 981,
+      "episode_rows_equal": 293565,
+      "served_uf_bins_equal": 4032
+    },
+    "raw_physical_files_unchanged": true
+  },
+  "Berlin_stored_reference_check": {
+    "seed": 42,
+    "response": "routine",
+    "episode_rows_equal_after_serialization": 370349,
+    "event_uf_bins_equal_to_original_event_script": 38976,
+    "event_uf_max_difference": 0.0,
+    "difference_from_separate_request_ledger_uf_max": 1.993714549841652e-06,
+    "stranding_scope": "Existing receipt-verified trip-end projection reused; full movement archive was not newly extracted."
+  },
+  "electrical_replay_check": {
+    "case": "six district routine outage seed42",
+    "new_replayed_intervals": 672,
+    "non_AC_intervals": 0,
+    "district_step_rows": 4032,
+    "max_numeric_difference_from_existing_same_mode_replay": 4.107825191113079e-15,
+    "exact_bytes_claimed": false,
+    "mode": "isolated-area; separate from raw electrical trajectory"
+  },
+  "ten_seed_retained_summary": {
+    "retained_cached_table_rows_equal": 15,
+    "existing_replay_files_read": 40,
+    "extreme_grid_summary_max_difference": 8.326672684688674e-17,
+    "all40_event_projections_newly_rebuilt": false,
+    "new30_scenario_replay_campaign": false
+  },
+  "earlier_daily_examples": {
+    "fresh_full_population_runs_on_2026_11_22": 9,
+    "tipping_targets_exact": 2,
+    "unique_operational_observations_exact": 24,
+    "current_interface_regression_all_pass": true,
+    "pooled_printed_means_reproduced": false,
+    "tipping_waiting_rewrite_boundary": "Fresh raw wt_h equals retained wt_h_old; historical rewritten waiting column is not recreated by the utilisation/recovery example."
+  },
+  "input_contract_reciprocal_review": {
+    "selected_profiles": 9,
+    "missing_required_paths": 0,
+    "all_selected_recorded_hashes_match": true,
+    "Berlin_network_identity": "Original composite of seven cache-input hashes, not an optional visualization file."
+  },
+  "licence_and_access_boundary": "Software licensing and source-specific data terms are separate. Proposed public data subsets are labelled incomplete; complete local review inputs are not automatically cleared for redistribution.",
+  "complete_simulator_service_rule": {
+    "module": "evcn_release/result_metrics/simulator_service.py",
+    "automatic_primary_output": "derived_results/service_indicators.csv",
+    "paired_command": "measure-service",
+    "six_district_normal_and_routine": {
+      "steps": 216,
+      "areas": 6,
+      "rS_rN_wS_wN_max_difference": 0.0
+    },
+    "Berlin_normal_and_routine": {
+      "steps": 216,
+      "areas": 58,
+      "origin_h": 62.166666666666664,
+      "rS_rN_wS_wN_max_difference": 0.0
+    },
+    "time_grid": "Automatic output is clock aligned; paired paper comparison uses the outage onset for BOTH runs and the original -12..96h start grid. Interval-end columns identify plot times.",
+    "auxiliary_outputs": "episode_metrics is connected-episode diagnostics; derived aggregate engine service columns are explicitly *_engine_raw.",
+    "unit_zero": "Network pooled sums, separate from the six-district worst-powered-area curve.",
+    "towing_analysis_rng": "default_rng([20261028,agent_id,day]), distinct from the simulation seed."
+  }
+}

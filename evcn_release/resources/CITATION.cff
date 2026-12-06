@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software version you used, using these metadata."
+type: software
+title: "EVCN-Simulator: An Agent Based Simulator for Electric Vehicle Charging Networks under Power Outages"
+version: "1.0.0"
+doi: "10.5281/zenodo.24664738"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/MoAbdelfattah1/evcn-simulator"
+url: "https://github.com/MoAbdelfattah1/evcn-simulator"
+authors:
+  - family-names: Abdelfattah
+    given-names: Mohamed
+    email: m.abdelfattah.ibrahim.mohamed@tu-berlin.de
+    affiliation: "Technische Universität Berlin"
+    orcid: "https://orcid.org/0009-0007-9188-9923"
+keywords:
+  - electric vehicles
+  - charging networks
+  - charging infrastructure
+  - agent based simulation
+  - power outages
+  - power flow
+  - pandapower
+abstract: "Agent based simulator of electric vehicle charging networks in normal operation and during power outages. It couples the travel and charging decisions of individual drivers with charging stations of limited capacity and with power flow calculations of the electrical network. Battery states, journeys and charging history carry over between simulated days, so one run follows an outage and the recovery after power returns. The release contains the source code, a results dashboard, examples for a six district case and for Berlin, and commands that recalculate the study results from saved simulation results."

@@ -1,0 +1,12 @@
+# Recorded local checking environment; Python3.11.7. Not a cross-platform lockfile.
+numpy==1.26.3
+pandas==2.2.2
+networkx==3.2.1
+scipy==1.15.2
+pandapower==3.1.2
+PyYAML==6.0.3
+pyproj==3.6.1
+matplotlib==3.8.2
+tqdm==4.67.1
+# Optional speed optimisation present locally:
+numba==0.65.1

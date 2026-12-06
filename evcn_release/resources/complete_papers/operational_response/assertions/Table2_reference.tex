@@ -1,0 +1,65 @@
+\begin{table}[H]
+\centering
+\setstretch{1}
+\caption{\textbf{Impact of grid controls on utilisation, driver service and recovery across outage durations.} Positive changes mean deterioration, except for connection reliability, where negative changes mean a lower share of successful charging attempts. Values give the mean across five seeds; brackets give the observed minimum and maximum across these seeds. A dash indicates a reported change near zero compared with the same outage without grid controls.}
+\label{tab:p2_severity}
+\vspace{1pt}
+\begingroup
+\setstretch{1}
+\fontsize{7.4pt}{8.5pt}\selectfont
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{0.92}
+
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ccccc@{}}
+\toprule
+\multicolumn{5}{c}{\textbf{Utilisation factor increase (\%)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & +336{\scriptsize\,[+291, +372]} & -- & -- & +8{\scriptsize\,[0, +42]}\\
+12 & +579{\scriptsize\,[+548, +614]} & -- & $-$84{\scriptsize\,[$-$130, $-$53]} & +72{\scriptsize\,[$-$12, +110]}\\
+15 & +505{\scriptsize\,[+490, +535]} & -- & $-$21{\scriptsize\,[$-$45, 0]} & +218{\scriptsize\,[+74, +366]}\\
+24 & +1,138{\scriptsize\,[+1,124, +1,159]} & -- & +61{\scriptsize\,[$-$41, +133]} & +235{\scriptsize\,[+82, +328]}\\
+36 & +1,127{\scriptsize\,[+1,093, +1,156]} & -- & +264{\scriptsize\,[+190, +339]} & +140{\scriptsize\,[$-$112, +396]}\\
+48 & +1,144{\scriptsize\,[+1,115, +1,174]} & $-$93{\scriptsize\,[$-$183, $-$37]} & +399{\scriptsize\,[+235, +512]} & +120{\scriptsize\,[$-$77, +344]}\\
+120 & +1,207{\scriptsize\,[+1,174, +1,236]} & +52{\scriptsize\,[$-$19, +100]} & +599{\scriptsize\,[+567, +670]} & +328{\scriptsize\,[+269, +403]}\\
+\midrule
+\multicolumn{5}{c}{$\Delta$ \textbf{Connection reliability drop}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & $-$0.25{\scriptsize\,[$-$0.28, $-$0.23]} & -- & -- & $-$0.08{\scriptsize\,[$-$0.11, $-$0.07]}\\
+12 & $-$0.31{\scriptsize\,[$-$0.32, $-$0.30]} & $-$0.14{\scriptsize\,[$-$0.22, 0.00]} & $-$0.12{\scriptsize\,[$-$0.16, $-$0.11]} & $-$0.07{\scriptsize\,[$-$0.09, $-$0.04]}\\
+15 & $-$0.32{\scriptsize\,[$-$0.33, $-$0.31]} & $-$0.19{\scriptsize\,[$-$0.20, $-$0.18]} & $-$0.22{\scriptsize\,[$-$0.27, $-$0.20]} & $-$0.14{\scriptsize\,[$-$0.18, $-$0.11]}\\
+24 & $-$0.46{\scriptsize\,[$-$0.46, $-$0.45]} & -- & $-$0.02{\scriptsize\,[$-$0.07, +0.05]} & 0.00{\scriptsize\,[$-$0.05, +0.07]}\\
+36 & $-$0.46{\scriptsize\,[$-$0.46, $-$0.45]} & -- & $-$0.04{\scriptsize\,[$-$0.10, +0.02]} & +0.01{\scriptsize\,[0.00, +0.04]}\\
+48 & $-$0.48{\scriptsize\,[$-$0.49, $-$0.47]} & $-$0.10{\scriptsize\,[$-$0.13, $-$0.06]} & $-$0.02{\scriptsize\,[$-$0.04, 0.00]} & $-$0.04{\scriptsize\,[$-$0.05, $-$0.03]}\\
+120 & $-$0.49{\scriptsize\,[$-$0.51, $-$0.49]} & $-$0.10{\scriptsize\,[$-$0.11, $-$0.08]} & $-$0.03{\scriptsize\,[$-$0.04, 0.00]} & $-$0.06{\scriptsize\,[$-$0.08, $-$0.05]}\\
+\midrule
+\multicolumn{5}{c}{$\Delta$ \textbf{Waiting time rise (min)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & +68{\scriptsize\,[+62, +73]} & +2{\scriptsize\,[$-$20, +22]} & -- & +6{\scriptsize\,[+3, +9]}\\
+12 & +94{\scriptsize\,[+91, +97]} & +70{\scriptsize\,[0, +102]} & +26{\scriptsize\,[+7, +43]} & +20{\scriptsize\,[+8, +36]}\\
+15 & +105{\scriptsize\,[+96, +113]} & +34{\scriptsize\,[+16, +55]} & +29{\scriptsize\,[+14, +54]} & +22{\scriptsize\,[+8, +41]}\\
+24 & +107{\scriptsize\,[+100, +113]} & -- & +29{\scriptsize\,[+10, +58]} & +18{\scriptsize\,[+13, +22]}\\
+36 & +106{\scriptsize\,[+99, +112]} & +11{\scriptsize\,[0, +28]} & +37{\scriptsize\,[+11, +61]} & +19{\scriptsize\,[+13, +31]}\\
+48 & +107{\scriptsize\,[+99, +113]} & +8{\scriptsize\,[0, +28]} & +35{\scriptsize\,[+20, +44]} & +19{\scriptsize\,[+13, +30]}\\
+120 & +110{\scriptsize\,[+106, +115]} & 0{\scriptsize\,[$-$26, +20]} & +28{\scriptsize\,[+15, +44]} & +18{\scriptsize\,[+13, +33]}\\
+\midrule
+\multicolumn{5}{c}{\textbf{Recovery time (h)}}\\
+\cmidrule(lr){1-5}
+\shortstack[c]{\textbf{Outage}\\\textbf{length (h)}} & \shortstack[c]{\textbf{Baseline (no}\\\textbf{grid control)}} & \shortstack[c]{\textbf{Relay}\\\textbf{tripping only}} & \shortstack[c]{\textbf{Load}\\\textbf{shedding only}} & \shortstack[c]{\textbf{Both}\\\textbf{controls}}\\
+\midrule
+3 & 4.8{\scriptsize\,[4.4, 5.3]} & -- & -- & +44.3{\scriptsize\,[+41.5, +50.3]}\\
+12 & 8.4{\scriptsize\,[8.2, 8.6]} & +42.4{\scriptsize\,[0.0, +56.0]} & +28.3{\scriptsize\,[+22.3, +30.2]} & +53.0{\scriptsize\,[+41.9, +71.3]}\\
+15 & 22.2{\scriptsize\,[16.3, 26.1]} & +29.8{\scriptsize\,[+11.0, +35.3]} & +21.4{\scriptsize\,[+15.8, +26.3]} & +1.2{\scriptsize\,[$-$13.6, +11.8]}\\
+24 & 42.7{\scriptsize\,[42.7, 42.8]} & -- & -- & $-$8.4{\scriptsize\,[$-$15.8, 0.0]}\\
+36 & 56.1{\scriptsize\,[56.0, 56.5]} & -- & -- & +4.0{\scriptsize\,[0.0, +19.8]}\\
+48 & 70.2{\scriptsize\,[69.5, 70.8]} & -- & -- & +0.9{\scriptsize\,[0.0, +4.5]}\\
+120 & 236.4{\scriptsize\,[236.0, 236.8]} & -- & -- & --\\
+\bottomrule
+\end{tabular*}
+\endgroup
+\end{table}

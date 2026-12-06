@@ -1,0 +1,791 @@
+{
+  "metadata": {
+    "seed": 42,
+    "assumption_register": "docs/assumption_register.md"
+  },
+  "mcs": {
+    "reset_soc_each_day": false,
+    "_day_start_doc": "Day 1 sampled from truncnorm(55, 15) clipped to [20, 80]. Was [50, 80] uniform \u2014 broader to admit a realistic low-SOC tail.",
+    "day_start_soc_distribution": {
+      "distribution": "truncnorm",
+      "mean_percent": 55.0,
+      "stddev_percent": 15.0,
+      "low_percent": 20.0,
+      "high_percent": 80.0
+    },
+    "note": "SOC is NOT reset day-to-day. Day 1 uses the population's initial_soc (population.yaml). The day_start_soc_distribution block applies to outage-recovery opt-in paths."
+  },
+  "network": {
+    "cache_dir": "data/network_cache_berlin_bnetza_SENATE_2030_full",
+    "sioux_falls_dir": "data/sources/siouxfalls",
+    "road_speed_source": "data/sources/german_road_standards.csv",
+    "road_capacity_source": "data/sources/HCM_2016_capacity_by_road_type.csv",
+    "_length_scale_doc": "1.0 (production correct value).",
+    "length_scale": 1.0,
+    "district_layout_scale": 0.92,
+    "boundary_fraction": 0.18,
+    "max_shared_nodes_per_border": 4,
+    "border_weight": 1.0,
+    "anchor_weight": 0.32,
+    "min_unique_station_nodes_per_district": 12,
+    "road_type_mapping": {
+      "R": {
+        "speed_context": "residential",
+        "capacity_context": "urban_collector_residential"
+      },
+      "C": {
+        "speed_context": "commercial_mixed_use",
+        "capacity_context": "urban_mixed_use_arterial_commercial"
+      },
+      "I": {
+        "speed_context": "industrial_inner_urban",
+        "capacity_context": "urban_principal_arterial_industrial"
+      }
+    },
+    "bpr": {
+      "alpha": 0.15,
+      "beta": 4.0
+    },
+    "station_siting": {
+      "min_chargers_per_station": 1,
+      "max_chargers_per_station": 30,
+      "target_avg_chargers_per_station": 4.0
+    },
+    "station_placement": {
+      "node_score_weight": 0.55,
+      "spread_score_weight": 0.45,
+      "note": "F-17: accessibility vs coverage blend; weights must sum to 1.0. Source: A-57 assumption-register-draft."
+    },
+    "districts": {
+      "1": {
+        "type": "R",
+        "pos": [
+          0.0,
+          1.1
+        ],
+        "peak_load_mw": 20.0
+      },
+      "2": {
+        "type": "I",
+        "pos": [
+          1.4,
+          2.1
+        ],
+        "peak_load_mw": 20.0
+      },
+      "3": {
+        "type": "I",
+        "pos": [
+          0.2,
+          -0.1
+        ],
+        "peak_load_mw": 85.0
+      },
+      "4": {
+        "type": "R",
+        "pos": [
+          2.1,
+          0.2
+        ],
+        "peak_load_mw": 40.0
+      },
+      "5": {
+        "type": "C",
+        "pos": [
+          1.1,
+          -1.3
+        ],
+        "peak_load_mw": 20.0
+      },
+      "6": {
+        "type": "R",
+        "pos": [
+          2.3,
+          -1.9
+        ],
+        "peak_load_mw": 20.0
+      }
+    },
+    "district_streets": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "fixed_chargers_by_district": {
+      "1": 225,
+      "2": 275,
+      "3": 255,
+      "4": 385,
+      "5": 250,
+      "6": 210
+    },
+    "verification": {
+      "expected_node_count": 123,
+      "expected_edge_count": 436,
+      "expected_station_count": 228,
+      "district_center_nodes": {
+        "1": 10,
+        "2": 38,
+        "3": 50,
+        "4": 76,
+        "5": 89,
+        "6": 115
+      },
+      "representative_route": {
+        "origin": 10,
+        "destination": 76
+      }
+    },
+    "source": "berlin"
+  },
+  "power": {
+    "system_mva": 100.0,
+    "bus_voltage_kv": 110.0,
+    "slack_vm_pu": 1.05,
+    "power_factor": 0.9578262852211513,
+    "frequency_hz": 50.0,
+    "undervoltage_threshold_pu": 0.9,
+    "base_load_profile_source": "data/power_profiles/berlin_grid_base_load_profile_today_peak2600.csv",
+    "allow_slack_reassignment": false,
+    "buses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "lines": [
+      {
+        "b_pu": 0.0212,
+        "from": 1,
+        "imax_pu": 0.85,
+        "len_km": 75.0,
+        "name": "L1",
+        "r_pu": 0.0342,
+        "to": 3,
+        "x_pu": 0.18
+      },
+      {
+        "b_pu": 0.0212,
+        "from": 1,
+        "imax_pu": 0.85,
+        "len_km": 75.0,
+        "name": "L6",
+        "r_pu": 0.0342,
+        "to": 3,
+        "x_pu": 0.18
+      },
+      {
+        "b_pu": 0.0704,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 250.0,
+        "name": "L2",
+        "r_pu": 0.114,
+        "to": 4,
+        "x_pu": 0.6
+      },
+      {
+        "b_pu": 0.0704,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 250.0,
+        "name": "L7",
+        "r_pu": 0.114,
+        "to": 4,
+        "x_pu": 0.6
+      },
+      {
+        "b_pu": 0.0564,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 200.0,
+        "name": "L3",
+        "r_pu": 0.0912,
+        "to": 1,
+        "x_pu": 0.48
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 4,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L4",
+        "r_pu": 0.0228,
+        "to": 3,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 3,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L5",
+        "r_pu": 0.0228,
+        "to": 5,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 4,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L8",
+        "r_pu": 0.0228,
+        "to": 5,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 5,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L9",
+        "r_pu": 0.0228,
+        "to": 6,
+        "x_pu": 0.12
+      }
+    ],
+    "generators": [
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G1",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 1,
+        "is_slack": true,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G2",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 7.0,
+        "min_q_mvar": 0.0,
+        "name": "G3",
+        "p_mw": 10.0
+      },
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G4",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 5.0,
+        "min_q_mvar": 0.0,
+        "name": "G5",
+        "p_mw": 5.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 5.0,
+        "min_q_mvar": 0.0,
+        "name": "G6",
+        "p_mw": 5.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G7",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G8",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G9",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G10",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G11",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G12",
+        "p_mw": 40.0
+      }
+    ],
+    "berlin_grid_json": "data/berlin/berlin_grid.json",
+    "grid_metric_interpretation": "current calibrated base load plus simulated EV load; NVD_delta and TLR_delta isolate EV/outage increment",
+    "grid_metric_scope": "berlin_proxy_current_base_plus_simulated_ev_delta_calibrated_2p6gw_qp0p30",
+    "nap_benchmark_policy": "audit only; future NAP loads are not injected as runtime base load without a future-grid model",
+    "nap_benchmark_source": "Stromnetz Berlin Netzausbauplan 2024 Table 5 EV net-effective charging load and Table 8 total net-effective load",
+    "source": "berlin_proxy"
+  },
+  "_extended_defaults_doc": "Below are the top-level recommended-best defaults from (2026-04-29). Scenario YAMLs override individual keys but inherit these unless explicitly overridden.",
+  "simulation": {
+    "num_days": 9,
+    "warmup_days": 2,
+    "_warmup_doc": "First 2 sim days are warmup; downstream reports filter to 'headline' rows where day > warmup_days. Plot day 1 = sim day 3.",
+    "time_step_minutes": 30,
+    "processes": 1,
+    "execution_mode": "chronological",
+    "grid_coupling": "interval_average"
+  },
+  "grid_reactive": {
+    "_doc": "Recommended best values (8h relay reset = German DSO realistic).",
+    "relay_trip_enabled": false,
+    "relay_current_trip_fraction": 1.2,
+    "relay_trip_persistence_min": 0.5,
+    "relay_reset_after_h": 8.0,
+    "load_shedding_enabled": false,
+    "slack_utilization_trigger_fraction": 0.95,
+    "shed_window_h": 0.25,
+    "shed_district_priority_order": [
+      5,
+      6,
+      4,
+      2,
+      3
+    ],
+    "relay_trip_transformers_enabled": true,
+    "shed_tlr_trigger_fraction": 1.0,
+    "shed_trigger_mode": "stress",
+    "shed_voltage_trigger_pu": 0.9
+  },
+  "dynamic_pricing": {
+    "_doc": "Affects L3 (public DC) cost layer only.",
+    "enabled": true,
+    "peak_hours": [
+      17.0,
+      20.0
+    ],
+    "peak_multiplier": 1.35,
+    "offpeak_hours": [
+      0.0,
+      6.0
+    ],
+    "offpeak_multiplier": 0.75
+  },
+  "night_activity": {
+    "_doc": "Per-occupation late-night trip probabilities (23:00 to 05:00).",
+    "enabled": true,
+    "night_hours": [
+      23.0,
+      29.0
+    ],
+    "per_occupation_probability": {
+      "full-time": 0.005,
+      "part-time": 0.01,
+      "unemployed": 0.02,
+      "non-worker": 0.02,
+      "non_worker": 0.02,
+      "retired": 0.015,
+      "homemaker": 0.02,
+      "default": 0.0
+    }
+  },
+  "outage_behaviour": {
+    "_doc": "Defaults active when outage.enabled=true. Elevated-window mechanism switches several knobs phase-conditionally \u2014 see 'elevated_window_*' keys.",
+    "work_trip_cancellation_probability": 0.4,
+    "discretionary_cancellation_probability": 0.0,
+    "_discretionary_doc": "0.0 (don't cancel leisure trips during outage).",
+    "substitution_redirect_probability": 0.6,
+    "_substitution_doc": "0.60 (most cancelled work trips redirect to a non-outage destination, not stay home). Requires the substitute-redirect path to be implemented in trip_chain.py (currently a no-op).",
+    "awareness_lead_h": 0.0,
+    "_lead_doc": "0.0 (model unannounced outages \u2014 no pre-warning).",
+    "awareness_delay_after_outage_start_h": 1.0,
+    "_delay_doc": "NEW. Models DSO-communication lag \u2014 agents learn about the outage 1 h after it starts.",
+    "panic_home_trigger_drop_pp": 15.0,
+    "hoarding_fis_amplifier": 1.5,
+    "rebound_trigger_increase_pp": 15.0,
+    "_rebound_doc": "Was rebound_trigger_damping_pp=8 (REDUCED trigger). Sign-flipped to INCREASE trigger by 15 pp during elevated window.",
+    "rebound_window_h": 36.0,
+    "_rebound_window_doc": "Default for a 24h outage with multiplier 1.5; the elevated-window helper computes the exact bound from outage_duration.",
+    "elevated_window_delay_h": 3.0,
+    "elevated_window_multiplier_below_24h": 1.5,
+    "elevated_window_multiplier_24_48h": 1.7,
+    "elevated_window_multiplier_above_48h": 2.0,
+    "_elev_doc": "Sec 11 unified elevated-window mechanism. Window = [outage_start + 3h, outage_start + outage_duration + multiplier*outage_duration]. For a 24h outage with 1.5x multiplier: window ends 36h after outage end (60h total from onset).",
+    "disable_l3b_wait": true
+  },
+  "station_selection": {
+    "_doc": "Phase-conditional cross-district rule: stay local outside the elevated window unless leaving soon or L0 active. Inside the window: search expands to all non-outage districts.",
+    "saturation_aware": true,
+    "secondary_search_on_busy": true,
+    "secondary_search_max_retries": 2,
+    "elevated_window_max_retries": 4,
+    "_retries_doc": "Inside elevated window OR L0 active OR predicted-stranding: cap raised from 2 to 4."
+  },
+  "access_year": "2030",
+  "allow_small_sample": false,
+  "berlin_expected_population_size": 168595,
+  "berlin_run_level": "full",
+  "charging_parameters": {
+    "_doc": ". Recommended best configuration. Scenario YAMLs override via 'charging_parameters_override'.",
+    "_safety_margin_doc": "User-direction 2026-04-29: 0.15 was too high (effective reserves 25/25/30 % when added to per-class floors of 10/10/15 from D-6). Corrected to 0.10 \u2192 effective reserves 20/20/25 %.",
+    "safety_margin_fraction_of_battery": 0.1,
+    "safety_alpha": 0.9,
+    "_safety_alpha_doc": "L0 fires when current SOC <= 10 %, OR when predicted SOC at next destination <= 10 %.",
+    "home_min_parking_h": 6.0,
+    "work_min_parking_h": 3.0,
+    "home_charging_trigger_soc_percent": 50.0,
+    "overnight_home_trigger_soc_percent": 50.0,
+    "_home_trigger_doc": "50.",
+    "work_charging_trigger_soc_percent": 40.0,
+    "_work_trigger_doc": "40.",
+    "voluntary_public_charging_trigger_soc_percent": 50.0,
+    "outage_public_charging_trigger_soc_percent": 80.0,
+    "voluntary_public_min_soc_deficit_percent": 10.0,
+    "max_voluntary_public_charges_per_day": 1,
+    "_public_trigger_doc": "Testing-branch correction 2026-04-29: L3 public charging is a voluntary top-up only below a meaningful SOC trigger. L0 safety charging remains separate.",
+    "home_target_soc_percent": 90.0,
+    "work_target_soc_percent": 80.0,
+    "fast_charger_target_soc_percent": 80.0,
+    "fast_charge_above_80_probability": 0.2,
+    "_fast_target_doc": "Public-DC sessions stop at 80 % normally. Lifted to 100 % during elevated outage window (panic_charge_to_full).",
+    "home_charge_power_kw": 11.0,
+    "work_charge_power_kw": 22.0,
+    "public_dc_share_by_power_kw": {
+      "150": 0.3,
+      "350": 0.05,
+      "50": 0.65
+    },
+    "_charger_mix_doc": "65/30/05.",
+    "charge_efficiency": 0.9,
+    "min_charge_energy_kwh": 1.0,
+    "public_min_charge_energy_kwh": 2.0,
+    "_min_charge_energy_doc": "Testing-branch correction 2026-04-29: do not write successful charging events for zero/tiny energy transfers.",
+    "home_charge_tariff_eur_per_kwh": 0.32,
+    "work_charge_tariff_eur_per_kwh": 0.3,
+    "_tariff_doc": "German residential / workplace rates 2025-2026.",
+    "public_cost_normalization": {
+      "max_eur_per_kwh": 0.85,
+      "min_eur_per_kwh": 0.25
+    },
+    "tariff_source": "data/sources/german_tariffs_2026.csv",
+    "queue_wait_max_h": 0.25,
+    "queue_wait_max_h_outage": 1.5,
+    "_queue_wait_doc": "0.25 h normal; 1.5 h inside elevated outage window.",
+    "deferral_strict_queue_timeout_only": true,
+    "_deferral_doc": "Outside outage: strict, parking-window misses excluded. Inside elevated window: lenient (counts every queue failure).",
+    "idle_depletion_percent_per_hour": 0.05,
+    "panic_charge_to_full": false,
+    "realistic_cv_tail": true,
+    "_panic_doc": "Lift fast-charge cap to 100 % during elevated outage window. CV-tail above 80 % is enforced (longer charge times, higher cost).",
+    "l3b_probability_threshold": 0.3,
+    "l3b_next_trip_threshold_h": 2.0,
+    "queue_wait_policy": "soc_specific_stochastic",
+    "stranded_soc_floor_percent": 5.0,
+    "exact_road_access": {
+      "sqlite": "data/exact_road/berlin_2030_full.sqlite",
+      "stations": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_stations.csv",
+      "links": "data/exact_road/road_links.csv",
+      "inventory_policy": "require_match",
+      "_cache_doc": "2026-09-11: 2030 top-200 exact-road candidate cache for the SENATE_2030_full inventory (built with EVCN_AUDIT_20260911/build_exact_road_cache.py); require_match makes the engine refuse a mismatching cache instead of silently routing on the fly"
+    },
+    "causal_access_mode": "physical"
+  },
+  "charging_parameters_override": {
+    "_charger_mix_doc": "65/30/05.",
+    "_deferral_doc": "Outside outage: strict, parking-window misses excluded. Inside elevated window: lenient (counts every queue failure).",
+    "_doc": ". Recommended best configuration. Scenario YAMLs override via 'charging_parameters_override'.",
+    "_fast_target_doc": "Public-DC sessions stop at 80 % normally. Lifted to 100 % during elevated outage window (panic_charge_to_full).",
+    "_home_trigger_doc": "50.",
+    "_min_charge_energy_doc": "Testing-branch correction 2026-04-29: do not write successful charging events for zero/tiny energy transfers.",
+    "_panic_doc": "Lift fast-charge cap to 100 % during elevated outage window. CV-tail above 80 % is enforced (longer charge times, higher cost).",
+    "_public_trigger_doc": "Testing-branch correction 2026-04-29: L3 public charging is a voluntary top-up only below a meaningful SOC trigger. L0 safety charging remains separate.",
+    "_queue_wait_doc": "0.25 h normal; 1.5 h inside elevated outage window.",
+    "_safety_alpha_doc": "L0 fires when current SOC <= 10 %, OR when predicted SOC at next destination <= 10 %.",
+    "_safety_margin_doc": "User-direction 2026-04-29: 0.15 was too high (effective reserves 25/25/30 % when added to per-class floors of 10/10/15 from D-6). Corrected to 0.10 \u2192 effective reserves 20/20/25 %.",
+    "_tariff_doc": "German residential / workplace rates 2025-2026.",
+    "_work_trigger_doc": "40.",
+    "charge_efficiency": 0.9,
+    "deferral_strict_queue_timeout_only": true,
+    "fast_charge_above_80_probability": 0.2,
+    "fast_charger_target_soc_percent": 80.0,
+    "home_charge_power_kw": 11.0,
+    "home_charge_tariff_eur_per_kwh": 0.32,
+    "home_charging_trigger_soc_percent": 50.0,
+    "home_min_parking_h": 6.0,
+    "home_target_soc_percent": 90.0,
+    "idle_depletion_percent_per_hour": 0.05,
+    "l3b_next_trip_threshold_h": 2.0,
+    "l3b_probability_threshold": 0.3,
+    "max_voluntary_public_charges_per_day": 1,
+    "min_charge_energy_kwh": 1.0,
+    "outage_public_charging_trigger_soc_percent": 80.0,
+    "overnight_home_trigger_soc_percent": 50.0,
+    "panic_charge_to_full": false,
+    "public_cost_normalization": {
+      "max_eur_per_kwh": 0.85,
+      "min_eur_per_kwh": 0.25
+    },
+    "public_dc_share_by_power_kw": {
+      "150": 0.3,
+      "350": 0.05,
+      "50": 0.65
+    },
+    "public_min_charge_energy_kwh": 2.0,
+    "queue_wait_max_h": 0.25,
+    "queue_wait_max_h_outage": 1.5,
+    "queue_wait_policy": "soc_specific_stochastic",
+    "realistic_cv_tail": true,
+    "safety_alpha": 0.9,
+    "safety_margin_fraction_of_battery": 0.1,
+    "stranded_soc_floor_percent": 5.0,
+    "tariff_source": "data/sources/german_tariffs_2026.csv",
+    "voluntary_public_charging_trigger_soc_percent": 50.0,
+    "voluntary_public_min_soc_deficit_percent": 10.0,
+    "work_charge_power_kw": 22.0,
+    "work_charge_tariff_eur_per_kwh": 0.3,
+    "work_charging_trigger_soc_percent": 40.0,
+    "work_min_parking_h": 3.0,
+    "work_target_soc_percent": 80.0,
+    "exact_road_access": {
+      "sqlite": "data/exact_road/berlin_2030_full.sqlite",
+      "stations": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_stations.csv",
+      "links": "data/exact_road/road_links.csv",
+      "inventory_policy": "require_match",
+      "_cache_doc": "2026-09-11: 2030 top-200 exact-road candidate cache for the SENATE_2030_full inventory (built with EVCN_AUDIT_20260911/build_exact_road_cache.py); require_match makes the engine refuse a mismatching cache instead of silently routing on the fly"
+    },
+    "causal_access_mode": "physical"
+  },
+  "charging_policy": {
+    "hierarchy_enabled": true,
+    "partial_charge_alpha": 1.0,
+    "phase": "phase2"
+  },
+  "evcar": {
+    "enabled": false
+  },
+  "location_key": "dev29phys_2030_normal",
+  "mode": "berlin_normal__berlin_2030_full_9d",
+  "observability": {
+    "emit_agent_timestep_states": true,
+    "agent_timestep_state_compression": "gzip"
+  },
+  "outage": {
+    "enabled": false,
+    "outage_districts": [],
+    "injection_day": 3,
+    "outage_start_hour": 0.0,
+    "outage_duration_h": 0.0
+  },
+  "population_cache": "data/population_cache/berlin_2030_mixed_168595_corrected_vswap_v1.csv",
+  "population_sample_size": 168595,
+  "population_universe": "berlin",
+  "run_mode": "production",
+  "scale_sample_to_population": false,
+  "scenario_id": "dev38vs_2030_normal_full",
+  "scenario_notes": {
+    "cohort": "2030_full",
+    "evcar_prep_note": "Normalized for the Berlin EVCAR preparation; paths are relative to the evcn-simulator-evcar project root inside the run folder.",
+    "exact_charger_access_variant": "Uses exact charger-site road-network candidate selection and public-charger detour energy/time.",
+    "grid_metric_interpretation": "Current 2.6 GW base plus simulated EV load; use NVD_delta/TLR_delta for incremental grid impact.",
+    "grid_metric_scope": "berlin_proxy_current_base_plus_simulated_ev_delta_calibrated_2p6gw_qp0p30",
+    "matrix": "A",
+    "outage_preset": "baseline",
+    "road_routed_variant": "Uses copied population cache with MATSim-road shortest-time leg distance/time. Compare against baseline before treating as final production result.",
+    "source_note": "No outage baseline; days 1-2 warmup, days 3-9 production reference.",
+    "source_urls": []
+  },
+  "seed": 42,
+  "trip_chain": {
+    "distance_source": "precomputed_matsim_road_shortest_time_variant",
+    "source": "population_daily_plan",
+    "use_matsim_leg_distance": true,
+    "executed_causal_route_basis": "actual directed road route with explicit source/destination snap connectors; source plan departure/activity coordinates retained"
+  },
+  "case_study": "berlin",
+  "scale_power_loads": false,
+  "run_provenance": {
+    "source_config_sha256": "4d52ba19617398dad40101be91fa36ea8198051219a731e9e361517e23aa44b7",
+    "execution_version": "1.1.0.dev8",
+    "expected_source_sha256": "b7c82c1268268143cb10357ebab7f7cb93b0b1b357b0de1677924c4ec68855eb",
+    "changes": [
+      "new common chronological engine",
+      "30-minute completed-interval average AC coupling",
+      "complete corrected 2030 population; historical year-specific access draws retained",
+      "future intended individual-site inventory, coherent road snapping and lazy directed routes rebuilt by existing common adapter; no join to mismatched archived candidate IDs",
+      "complete modelled movement export",
+      "new observed public request metrics and request-time analytic diagnostics",
+      "Exact streaming observation export; physical kernel and scientific calculations unchanged from the preserved dev1 source."
+    ],
+    "source_settings_preserved": "original normal calendar,seed42,controlsOFF,electrical grid/profile and all original effective charging values",
+    "repair_manifest": "provenance/population_repair_2030/manifest.json",
+    "quarantined_original_rows": 0,
+    "portable_export": {
+      "original_source_config": "provenance/original_baseline_configs/berlin_2030_full_config_snapshot.json",
+      "original_source_config_sha256": "4d52ba19617398dad40101be91fa36ea8198051219a731e9e361517e23aa44b7",
+      "paths": "active inputs are relative to packaged engine; original provenance files retain their historical paths"
+    },
+    "dev3_derivation": {
+      "old_scenario": "causal_dev2_berlin_2030_mixed_168595_9d_normal",
+      "old_config_sha256": "65ab8b2a33ef5957b443ad6063024040f225adb55a28d275e7ee6ef7e58858f8",
+      "old_source_sha256": "4a9d550dc9c3bd48fcc7a5dde3aa07695e10d61dda629301df6e4819a5ee2221",
+      "physical_case_changes": false
+    },
+    "dev4_derivation": {
+      "old_scenario": "causal_dev3_berlin_2030_mixed_168595_9d_normal",
+      "old_config_sha256": "d4393fcc92ae5b925d671172001d1b30c74c5c81eaa7667ccb6bba5195c32a1c",
+      "old_source_sha256": "1655ca5785e8b875837ab33387c1c75c20a1be219f0d3a665b7062df8d213548",
+      "physical_case_changes": false,
+      "change": "engine/src/evcn/case_studies/exact_road.py: exact vectorised all-sites fallback with per-origin site arrays (see _ws/exact_road_dev3_to_dev4.diff)"
+    },
+    "dev5_derivation": {
+      "old_scenario": "causal_dev4_berlin_2030_mixed_168595_9d_normal",
+      "old_config_sha256": "6303fd95e9890b099d547f818101a1db1c720629a032d6c43d48e31b0f2277e4",
+      "old_source_sha256": "2b2965e8f18faeea59a61c8cf40b856ec3e13b868461461b455136943c503360",
+      "physical_case_changes": false,
+      "change": "exact_road.py: nearest_road_node memo + single-site route from per-origin arrays; road_context.py: per-inventory station dict cache"
+    },
+    "dev6_derivation": {
+      "old_scenario": "causal_dev5_berlin_2030_mixed_168595_9d_normal",
+      "old_config_sha256": "e045243749150d8cd62ebf6cf777f6ea86bbeb9c448a1389569c04a69ad5eb04",
+      "old_source_sha256": "6f457a76211f1fdfda7197b6165d0ae9fe53d3ea2f760773613f248392f012a7",
+      "physical_case_changes": false,
+      "change": "exact_road.py: compact per-origin predecessor cache for route geometry; road_context.py: node->station map for excluded-node sets"
+    },
+    "dev7_derivation": {
+      "old_scenario": "causal_dev6_berlin_2030_mixed_168595_9d_normal",
+      "old_config_sha256": "7f076413676dbfa7366f537006a070f4983067d4f584e033cf7f5372481a4819",
+      "old_source_sha256": "157294dc31ed4e568f2be54499dc866c816c04cdac2504f3c3139b6cb6f86cd7",
+      "physical_case_changes": false,
+      "change": "BEHAVIOUR FIX: causal_driver.py recovers battery-depleted roadside vehicles to home at the day boundary (recorded tow, no energy credited) instead of leaving them immobilised forever; new output vehicle_recoveries.csv"
+    },
+    "dev8_derivation": {
+      "old_scenario": "causal_dev7_berlin_2030_mixed_168595_9d_normal",
+      "old_config_sha256": "604f54557f367a751fbb9b749e421ec72acecb4a35bfb47e273087d38c6f0980",
+      "old_source_sha256": "5623c5fadba63dd1f43e5c869b8378b2b2302582f06bf09d64a1115546f074f8",
+      "physical_case_changes": false,
+      "change": "exact_road.py: dict edge times for route geometry; route-tree LRU 2048; candidate LRU 4096; memo of cached origin->site routes (all exact)"
+    },
+    "dev10_note": "package Berlin config unchanged except scenario id; causal_access_mode physical (default, = original Berlin detour accounting)"
+  },
+  "_engine_source_manifest": {
+    "src/evcn/__init__.py": "b915153720cd2f9a48d13a7b638097597e7ab7398f6bad63863bbde8c8a971b4",
+    "src/evcn/agents/__init__.py": "460b8d259146a023909bf647a9675627ae2e00b09c8441db288b3e44be39740d",
+    "src/evcn/agents/ev_agent.py": "dd3bc59ee9d6fb5de3834b99f851d73c542557ac7ea5325098d6429b6b2eea22",
+    "src/evcn/agents/population.py": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f",
+    "src/evcn/agents/trip_chain.py": "766aa988e63f6f9002860848095f5e6ec4547de4c376f9c3f316640a3a2e3a31",
+    "src/evcn/analysis/__init__.py": "ea07a8dbbeb3a75db5d0dfbc3a1a36340d8e6987b76521c217f871597559c712",
+    "src/evcn/analysis/aggregator.py": "245401aa7598bdb604c9b613b78c8b5178090dae8f63f640fcd494a3483dfb63",
+    "src/evcn/case_studies/__init__.py": "46ea76d7275f7f4fc0973e3a6f522498190872c11304b128c53ffe7585137f02",
+    "src/evcn/case_studies/exact_road.py": "b5385dd159201cf4437536a6b4f6130721ce32be7b6878f908bd6b1dce00a38a",
+    "src/evcn/case_studies/power_case.py": "ef82cd316e4510b2e7fd5b77a617775a4f14b930cd0157a4502654ce7673630b",
+    "src/evcn/case_studies/road_context.py": "5b2daa9d2450e456e342571a94de4604300cea782ba599770e3fe2351af6c811",
+    "src/evcn/charging/__init__.py": "b6f020bb02a1a0191c1b0135c4d0dfa3a142d44125d6e93942ac574a467465f4",
+    "src/evcn/charging/fis_27rule.py": "e93048835e9bac4c87714ea3a512188639145e30c71d9f7214eba00219018486",
+    "src/evcn/charging/fis_6rule.py": "e5ddb7bb5b7af837ab5a350983dbbd5996d18d89d8af37afe01e058fa35e6921",
+    "src/evcn/charging/hierarchical.py": "d0751d0357db584c534061e04899d4a2ea95bb88e32e374d5c60683f626c327d",
+    "src/evcn/charging/station_selection.py": "8ec52ec1e55e2c1f875f385b69e209aa9f2381b5d47cd83eeead15ac186b699f",
+    "src/evcn/cli.py": "e73693248cf5df8c731cd9b8793d144cb7a95880debb53d0f9164489ffdbf946",
+    "src/evcn/config.py": "4d20d7e0fbfda53d56bea565762e8674ae6ac902c7aef70c67b52e944d73b49f",
+    "src/evcn/network/__init__.py": "b8d14adf139224e4c06d3a7bb88d6104dd5ae13339956fcdf89927d4ed8786d5",
+    "src/evcn/network/berlin_builder.py": "11a8e8ce3009e1d70268d2e006cced1d0e77a6871d8a49903d470d7f896b208f",
+    "src/evcn/network/bpr.py": "33ce5ecb0b82e3d147d5a4b37f52eef77c59717333e4b1bed6c2cf3bcc912bb1",
+    "src/evcn/network/build_network.py": "10068db9799145d86a255c5163b498bf90f0c929b99eebe3d63d5768f006eecd",
+    "src/evcn/network/network_source.py": "4c3748896dd9942b21a61cba16a15b0138f467357474a6aa5e92c744a8b49d81",
+    "src/evcn/network/operations.py": "50df8955fcdabdaf9a19b1c781afde1fda27ed5986b4b2c8fdec7c70528320f2",
+    "src/evcn/network/power_flow.py": "8fa2a3a4c9647cf09f3b3b009fcb5091f0cf0feff5a03e6277c6e9b54ca92e4d",
+    "src/evcn/network/protection_aware.py": "08338ecff5b23d00bf0fa1c9b551ca4ea754aa96938392b7a81db2d9ac97845c",
+    "src/evcn/network/relay_state.py": "06f4a79966c399d6664836997a00596b144df242cfcbdea3ace8eb809ecbd37f",
+    "src/evcn/observability/__init__.py": "a9fcbee8a443dc6c6b85e5336b0f0cc5fef0ae29fe775f365fdfce0a3ab398e1",
+    "src/evcn/observability/jsonl_observer.py": "9b3237ec839b193786bbae609c40776f5f2ca59d9475f23c88f1fbd2cef62967",
+    "src/evcn/observability/registry.py": "dcf2551e160cb43d38edec2c6483e57f2eaa5c16f73187d6713297f17fef3bbd",
+    "src/evcn/observability/schema.py": "f9c05026b94088f57c3fd06831e002bf33c902da9f6760ae2f39815175c8a083",
+    "src/evcn/observability/state_export.py": "eed5d002823f25ede86f3e40327c2a6656d3b082fadf711a503eccfd0929677d",
+    "src/evcn/qos/__init__.py": "b5e5797cc053319ed359e6b840ecfec6c23f0c9216075daf5fb6b55c1de5eca4",
+    "src/evcn/qos/basic_metrics.py": "5b9ab41b6d789eb3444c7b631b736b004c709ff913a81d7a194723fd7986912a",
+    "src/evcn/qos/causal_metrics.py": "3817e79d358ffaa6f169dc565b16adc8ad4b82569e1c1cff04043fa4de280244",
+    "src/evcn/qos/energy_balance.py": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c",
+    "src/evcn/qos/enhanced_metrics.py": "380fd4ed7e9113cb2ad64c12449585356bbab19c4a316ccd23b23d2dc61b2deb",
+    "src/evcn/qos/tipping_point.py": "b42d9201e0bc92c5799772641afda7a940ad4e0999b97df8269fb121bf572c83",
+    "src/evcn/queuing/__init__.py": "584b0468fbe5c30cd6816a692874e0c8e73d6b04d9be8e1041471122f356c368",
+    "src/evcn/queuing/erlang.py": "e8e3e5f58bf5dc6610d41f364d155473f4e6cb05b1e5e90e39a6cc36df0ab6f4",
+    "src/evcn/queuing/station_queue.py": "dbfa442f40651222c7766eaa3ed26e216ef56238aed07335c032f2596a86e1b1",
+    "src/evcn/simulation/__init__.py": "0b9541d065b3a03110f1181f464bb6b67cf7b0f7737715b49fb870249dab04b8",
+    "src/evcn/simulation/agent_day.py": "04c0eb8e8c29c7b700708390d1e7633000d790e8dfbf648d3803781967f93356",
+    "src/evcn/simulation/causal_driver.py": "8ec40d2f87f8bf37c1a772ea4e49c599c82ae244aed39c83e73db2ceb66eb1d1",
+    "src/evcn/simulation/causal_events.py": "8258f319f1f4799ab67cbf7abd58f6195846ac162825d8fee894b274a16f290a",
+    "src/evcn/simulation/causal_grid.py": "335c36463d0f9823f9431d7af81a90a1e0605d90ca4b1c54c65f3c7c79d72c67",
+    "src/evcn/simulation/causal_observation.py": "1dbf62fb92af4fd485d13949768a103bc635f29819c94d8c06457d4931997ad5",
+    "src/evcn/simulation/causal_positions.py": "a0e361f5094b0300024ce015a15b369627e8bda0d31026ab9f448608d00e10ea",
+    "src/evcn/simulation/causal_runtime.py": "91222bfdad0043ba904acb8c9e244efe2e311e7b5b75a8d82c667816a49e0ebb",
+    "src/evcn/simulation/interval_causal_grid.py": "e755facccc9a8a42d5de0fb4c5a422ced4a23453b3cb03a9e093964dee8feb4b",
+    "src/evcn/simulation/master.py": "da22878cf54482dea0d3166574ac8c2ce40a327661ab21a21af0acfdc1801e42",
+    "src/evcn/simulation/movement_routes.py": "08139de17faee03806a47880a0048b3f23c6c5c83c4166fd9c5f0fe05f51bb06",
+    "src/evcn/simulation/optional_control.py": "f45918ae90e71ae8052d5cf3d463675b015ba1a3645ce44be7b3ffa32946896d",
+    "src/evcn/simulation/outage.py": "eb5b6fc8aa395637ddc9b03641cb1ade8fd3d6cf8fa4f57b447686d31ce0ea71",
+    "src/evcn/simulation/parallel_within.py": "efc51d6c7554f6e640fd1d38141bad0903a93e27e791fd849efe092cc78c7ea6",
+    "src/evcn/viz/__init__.py": "cf69e2b0a6d3fbc10dd1879581a6a551b674c83fa1505d15a6891e5bcbcba1f4",
+    "src/evcn/viz/bootstrap_assets.py": "a3edae6b506debb12b508aed35a60b922341a97a6b0eb818e0f95f17fe04d55b",
+    "src/evcn/viz/enhanced/__init__.py": "d1ffd6b0bcfb3dcc6c79d626dbc6d0581073b82f7443bb7f965e8a6e4110f02a",
+    "src/evcn/viz/enhanced/case_maps.py": "7876a49ce7f24b449ecb5751ce131d10c48500c5bf70e8869947785fc41071ea",
+    "src/evcn/viz/enhanced/charging_positions.py": "7e71673e74cb1ae64d8a615dcf13bedc319e2eb287ef39e2b07d9bd2ffb5d270",
+    "src/evcn/viz/enhanced/district_metrics.py": "98ef1179a2d6c86a9782dcb0ded342157593fecc3cda63afe03ec12f1658b43c",
+    "src/evcn/viz/enhanced/recordings.py": "cf9f42bdd17b8b6d524ec33ae8786d17d6e457817923b3078e3b5498a181c1fb",
+    "src/evcn/viz/enhanced/server.py": "d7e6a621a818c0733200ef05c84526c792f328c10d32a6f5c4af70c81739c7bb",
+    "src/evcn/viz/enhanced/vehicle_positions.py": "05bae786854f6a7e7762181dc8043d8db79da6b32cbc3f4a4253e2aa344fe0a5",
+    "src/evcn/viz/network_adapters.py": "65c6432ce318cfa652f0150b4c342b7551994f93f225fab969b92c56c6920ab1",
+    "src/evcn/viz/population_validator.py": "4a00627fc17eb8d9279c7565c9b7559e55be1cc4b77f10158316fb6193d44a8b",
+    "src/evcn/viz/runner.py": "1fb43dac4e22912d9111c780b6eec53f01c08c4f2491e19a22b0174e7a040f8f",
+    "src/evcn/viz/sweep_manager.py": "f2d62fa93863a29ca2dbf2b277d6173dfda5f73c04519ff431e816dc609d5cf1"
+  }
+}

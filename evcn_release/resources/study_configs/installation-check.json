@@ -1,0 +1,63 @@
+{
+  "scenario_id": "small-example",
+  "location_key": "small-example",
+  "mode": "demo",
+  "seed": 42,
+  "results_dir": "data/results",
+  "run_mode": "smoke",
+  "allow_small_sample": true,
+  "scale_sample_to_population": false,
+  "scale_power_loads": false,
+  "population_cache": "data/population_cache/population_35k_seed42_vehicles_v2_curve_finaldesign.csv",
+  "population_sample_size": 20,
+  "simulation": {
+    "num_days": 1,
+    "processes": 1,
+    "time_step_minutes": 30,
+    "warmup_days": 0,
+    "execution_mode": "chronological",
+    "grid_coupling": "interval_average"
+  },
+  "observability": {
+    "emit_agent_timestep_states": true
+  },
+  "outage": {
+    "enabled": false,
+    "injection_day": 2,
+    "outage_districts": [],
+    "outage_duration_h": 0.0,
+    "outage_start_hour": 0.0
+  },
+  "charging_parameters_override": {
+    "safety_alpha": 0.9,
+    "idle_depletion_percent_per_hour": 0.05,
+    "fast_charger_target_soc_percent": 80.0,
+    "queue_wait_max_h": 0.25,
+    "deferral_strict_queue_timeout_only": true,
+    "causal_access_mode": "free_legacy"
+  },
+  "charging_policy": {
+    "hierarchy_enabled": true,
+    "partial_charge_alpha": 1.0,
+    "phase": "phase2"
+  },
+  "dynamic_pricing": {
+    "enabled": false
+  },
+  "grid_reactive": {
+    "relay_trip_enabled": false,
+    "load_shedding_enabled": false
+  },
+  "outage_behaviour": {
+    "enabled": false
+  },
+  "power": {
+    "allow_slack_reassignment": false
+  },
+  "station_selection": {
+    "saturation_aware": true,
+    "secondary_search_on_busy": true,
+    "secondary_search_max_retries": 1,
+    "elevated_window_max_retries": 2
+  }
+}

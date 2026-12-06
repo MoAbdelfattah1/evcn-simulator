@@ -1,0 +1,202 @@
+{
+  "BE__normal__s42": {
+    "raw": "/path/to/completed_runs/BE__normal__s42",
+    "records": "/path/to/selected_records/BE__normal__s42",
+    "episodes": "/path/to/episodes/BE__normal__s42.csv.gz"
+  },
+  "BE__koep_none__s42": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s42",
+    "records": "/path/to/selected_records/BE__koep_none__s42",
+    "episodes": "/path/to/episodes/BE__koep_none__s42.csv.gz"
+  },
+  "BE__koep_het__s42": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s42",
+    "records": "/path/to/selected_records/BE__koep_het__s42",
+    "episodes": "/path/to/episodes/BE__koep_het__s42.csv.gz"
+  },
+  "BE__koep_uniform__s42": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s42",
+    "records": "/path/to/selected_records/BE__koep_uniform__s42",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s42.csv.gz"
+  },
+  "BE__normal__s100042": {
+    "raw": "/path/to/completed_runs/BE__normal__s100042",
+    "records": "/path/to/selected_records/BE__normal__s100042",
+    "episodes": "/path/to/episodes/BE__normal__s100042.csv.gz"
+  },
+  "BE__koep_none__s100042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s100042",
+    "records": "/path/to/selected_records/BE__koep_none__s100042",
+    "episodes": "/path/to/episodes/BE__koep_none__s100042.csv.gz"
+  },
+  "BE__koep_het__s100042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s100042",
+    "records": "/path/to/selected_records/BE__koep_het__s100042",
+    "episodes": "/path/to/episodes/BE__koep_het__s100042.csv.gz"
+  },
+  "BE__koep_uniform__s100042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s100042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s100042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s100042.csv.gz"
+  },
+  "BE__normal__s200042": {
+    "raw": "/path/to/completed_runs/BE__normal__s200042",
+    "records": "/path/to/selected_records/BE__normal__s200042",
+    "episodes": "/path/to/episodes/BE__normal__s200042.csv.gz"
+  },
+  "BE__koep_none__s200042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s200042",
+    "records": "/path/to/selected_records/BE__koep_none__s200042",
+    "episodes": "/path/to/episodes/BE__koep_none__s200042.csv.gz"
+  },
+  "BE__koep_het__s200042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s200042",
+    "records": "/path/to/selected_records/BE__koep_het__s200042",
+    "episodes": "/path/to/episodes/BE__koep_het__s200042.csv.gz"
+  },
+  "BE__koep_uniform__s200042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s200042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s200042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s200042.csv.gz"
+  },
+  "BE__normal__s300042": {
+    "raw": "/path/to/completed_runs/BE__normal__s300042",
+    "records": "/path/to/selected_records/BE__normal__s300042",
+    "episodes": "/path/to/episodes/BE__normal__s300042.csv.gz"
+  },
+  "BE__koep_none__s300042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s300042",
+    "records": "/path/to/selected_records/BE__koep_none__s300042",
+    "episodes": "/path/to/episodes/BE__koep_none__s300042.csv.gz"
+  },
+  "BE__koep_het__s300042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s300042",
+    "records": "/path/to/selected_records/BE__koep_het__s300042",
+    "episodes": "/path/to/episodes/BE__koep_het__s300042.csv.gz"
+  },
+  "BE__koep_uniform__s300042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s300042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s300042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s300042.csv.gz"
+  },
+  "BE__normal__s400042": {
+    "raw": "/path/to/completed_runs/BE__normal__s400042",
+    "records": "/path/to/selected_records/BE__normal__s400042",
+    "episodes": "/path/to/episodes/BE__normal__s400042.csv.gz"
+  },
+  "BE__koep_none__s400042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s400042",
+    "records": "/path/to/selected_records/BE__koep_none__s400042",
+    "episodes": "/path/to/episodes/BE__koep_none__s400042.csv.gz"
+  },
+  "BE__koep_het__s400042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s400042",
+    "records": "/path/to/selected_records/BE__koep_het__s400042",
+    "episodes": "/path/to/episodes/BE__koep_het__s400042.csv.gz"
+  },
+  "BE__koep_uniform__s400042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s400042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s400042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s400042.csv.gz"
+  },
+  "BE__normal__s500042": {
+    "raw": "/path/to/completed_runs/BE__normal__s500042",
+    "records": "/path/to/selected_records/BE__normal__s500042",
+    "episodes": "/path/to/episodes/BE__normal__s500042.csv.gz"
+  },
+  "BE__koep_none__s500042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s500042",
+    "records": "/path/to/selected_records/BE__koep_none__s500042",
+    "episodes": "/path/to/episodes/BE__koep_none__s500042.csv.gz"
+  },
+  "BE__koep_het__s500042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s500042",
+    "records": "/path/to/selected_records/BE__koep_het__s500042",
+    "episodes": "/path/to/episodes/BE__koep_het__s500042.csv.gz"
+  },
+  "BE__koep_uniform__s500042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s500042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s500042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s500042.csv.gz"
+  },
+  "BE__normal__s600042": {
+    "raw": "/path/to/completed_runs/BE__normal__s600042",
+    "records": "/path/to/selected_records/BE__normal__s600042",
+    "episodes": "/path/to/episodes/BE__normal__s600042.csv.gz"
+  },
+  "BE__koep_none__s600042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s600042",
+    "records": "/path/to/selected_records/BE__koep_none__s600042",
+    "episodes": "/path/to/episodes/BE__koep_none__s600042.csv.gz"
+  },
+  "BE__koep_het__s600042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s600042",
+    "records": "/path/to/selected_records/BE__koep_het__s600042",
+    "episodes": "/path/to/episodes/BE__koep_het__s600042.csv.gz"
+  },
+  "BE__koep_uniform__s600042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s600042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s600042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s600042.csv.gz"
+  },
+  "BE__normal__s700042": {
+    "raw": "/path/to/completed_runs/BE__normal__s700042",
+    "records": "/path/to/selected_records/BE__normal__s700042",
+    "episodes": "/path/to/episodes/BE__normal__s700042.csv.gz"
+  },
+  "BE__koep_none__s700042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s700042",
+    "records": "/path/to/selected_records/BE__koep_none__s700042",
+    "episodes": "/path/to/episodes/BE__koep_none__s700042.csv.gz"
+  },
+  "BE__koep_het__s700042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s700042",
+    "records": "/path/to/selected_records/BE__koep_het__s700042",
+    "episodes": "/path/to/episodes/BE__koep_het__s700042.csv.gz"
+  },
+  "BE__koep_uniform__s700042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s700042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s700042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s700042.csv.gz"
+  },
+  "BE__normal__s800042": {
+    "raw": "/path/to/completed_runs/BE__normal__s800042",
+    "records": "/path/to/selected_records/BE__normal__s800042",
+    "episodes": "/path/to/episodes/BE__normal__s800042.csv.gz"
+  },
+  "BE__koep_none__s800042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s800042",
+    "records": "/path/to/selected_records/BE__koep_none__s800042",
+    "episodes": "/path/to/episodes/BE__koep_none__s800042.csv.gz"
+  },
+  "BE__koep_het__s800042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s800042",
+    "records": "/path/to/selected_records/BE__koep_het__s800042",
+    "episodes": "/path/to/episodes/BE__koep_het__s800042.csv.gz"
+  },
+  "BE__koep_uniform__s800042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s800042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s800042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s800042.csv.gz"
+  },
+  "BE__normal__s900042": {
+    "raw": "/path/to/completed_runs/BE__normal__s900042",
+    "records": "/path/to/selected_records/BE__normal__s900042",
+    "episodes": "/path/to/episodes/BE__normal__s900042.csv.gz"
+  },
+  "BE__koep_none__s900042": {
+    "raw": "/path/to/completed_runs/BE__koep_none__s900042",
+    "records": "/path/to/selected_records/BE__koep_none__s900042",
+    "episodes": "/path/to/episodes/BE__koep_none__s900042.csv.gz"
+  },
+  "BE__koep_het__s900042": {
+    "raw": "/path/to/completed_runs/BE__koep_het__s900042",
+    "records": "/path/to/selected_records/BE__koep_het__s900042",
+    "episodes": "/path/to/episodes/BE__koep_het__s900042.csv.gz"
+  },
+  "BE__koep_uniform__s900042": {
+    "raw": "/path/to/completed_runs/BE__koep_uniform__s900042",
+    "records": "/path/to/selected_records/BE__koep_uniform__s900042",
+    "episodes": "/path/to/episodes/BE__koep_uniform__s900042.csv.gz"
+  }
+}

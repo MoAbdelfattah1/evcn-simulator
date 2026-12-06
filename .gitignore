@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+/data/
+/runs/
+/results/
+evcn_dashboard/data/maps_six_local.js

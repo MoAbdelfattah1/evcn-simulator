@@ -1,0 +1,2981 @@
+{
+  "mean_only_reference_cells_preserved": 28,
+  "change_cells": 84,
+  "remaining_all_seed_zero_dashes": 23,
+  "former_dash_cells_now_numeric": [
+    {
+      "metric": "ufi",
+      "duration": 3,
+      "setting": "both",
+      "mean": 8.308642096309626,
+      "minimum": 0.0,
+      "maximum": 41.54321048154813,
+      "display": "+8{\\scriptsize\\,[0, +42]}",
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        41.54321048154813,
+        0.0
+      ]
+    },
+    {
+      "metric": "rconn",
+      "duration": 24,
+      "setting": "both",
+      "mean": 0.004259449999999993,
+      "minimum": -0.05409175000000002,
+      "maximum": 0.073102,
+      "display": "0.00{\\scriptsize\\,[$-$0.05, +0.07]}",
+      "per_seed": [
+        0.073102,
+        0.034762499999999974,
+        -0.03247549999999999,
+        0.0,
+        -0.05409175000000002
+      ]
+    },
+    {
+      "metric": "rconn",
+      "duration": 36,
+      "setting": "both",
+      "mean": 0.007656199999999995,
+      "minimum": 0.0,
+      "maximum": 0.038280999999999975,
+      "display": "+0.01{\\scriptsize\\,[0.00, +0.04]}",
+      "per_seed": [
+        0.038280999999999975,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "metric": "wt",
+      "duration": 3,
+      "setting": "relay_only",
+      "mean": 2.106667599999999,
+      "minimum": -19.999979999999994,
+      "maximum": 21.999989999999997,
+      "display": "+2{\\scriptsize\\,[$-$20, +22]}",
+      "per_seed": [
+        3.200028000000003,
+        -16.000020000000006,
+        21.999989999999997,
+        -19.999979999999994,
+        21.333319999999993
+      ]
+    },
+    {
+      "metric": "wt",
+      "duration": 120,
+      "setting": "relay_only",
+      "mean": 0.18664210787711005,
+      "minimum": -25.999972500000013,
+      "maximum": 19.621759291428575,
+      "display": "0{\\scriptsize\\,[$-$26, +20]}",
+      "per_seed": [
+        19.621759291428575,
+        -7.666682142857155,
+        -25.999972500000013,
+        5.224177346384426,
+        9.753928544429717
+      ]
+    },
+    {
+      "metric": "ufr",
+      "duration": 15,
+      "setting": "both",
+      "mean": 1.2416666666666671,
+      "minimum": -13.625,
+      "maximum": 11.833333333333334,
+      "display": "+1.2{\\scriptsize\\,[$-$13.6, +11.8]}",
+      "per_seed": [
+        8.0,
+        4.0,
+        11.833333333333334,
+        -13.625,
+        -4.0
+      ]
+    },
+    {
+      "metric": "ufr",
+      "duration": 48,
+      "setting": "both",
+      "mean": 0.9,
+      "minimum": 0.0,
+      "maximum": 4.5,
+      "display": "+0.9{\\scriptsize\\,[0.0, +4.5]}",
+      "per_seed": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        4.5
+      ]
+    }
+  ],
+  "all_records": [
+    {
+      "metric": "ufi",
+      "duration": 3,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 3,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 3,
+      "setting": "both",
+      "display": "+8{\\scriptsize\\,[0, +42]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          41.54321048154813,
+          0.0
+        ],
+        "negligible_seeds": 4,
+        "n": 5,
+        "mean": 8.308642096309626,
+        "sample_sd": 18.578688528064678,
+        "minimum": 0.0,
+        "maximum": 41.54321048154813,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 12,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 12,
+      "setting": "shed_only",
+      "display": "$-$84{\\scriptsize\\,[$-$130, $-$53]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -52.79928229077467,
+          -66.90440333236911,
+          -101.71692696130447,
+          -130.1422802072732,
+          -68.31277356345709
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -83.9751332710357,
+        "sample_sd": 31.443718435373206,
+        "minimum": -130.1422802072732,
+        "maximum": -52.79928229077467,
+        "current": "$-$84{\\scriptsize\\,$\\pm$\\,31}",
+        "option_a": "$-$84{\\scriptsize\\,(31)}",
+        "option_b": "$-$84{\\scriptsize\\,[$-$130, $-$53]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 12,
+      "setting": "both",
+      "display": "+72{\\scriptsize\\,[$-$12, +110]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          60.25408947868355,
+          109.77826781178406,
+          93.13598276758204,
+          -11.54718024451579,
+          109.56893627053681
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 72.23801921681414,
+        "sample_sd": 50.99795764037168,
+        "minimum": -11.54718024451579,
+        "maximum": 109.77826781178406,
+        "current": "+72{\\scriptsize\\,$\\pm$\\,51}",
+        "option_a": "+72{\\scriptsize\\,(51)}",
+        "option_b": "+72{\\scriptsize\\,[$-$12, +110]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 15,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 15,
+      "setting": "shed_only",
+      "display": "$-$21{\\scriptsize\\,[$-$45, 0]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          -44.77960499855368,
+          -38.48962696130442,
+          -11.915980207273265,
+          -12.171999999999969
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": -21.47144243342627,
+        "sample_sd": 19.181360580569503,
+        "minimum": -44.77960499855368,
+        "maximum": 0.0,
+        "current": "$-$21{\\scriptsize\\,$\\pm$\\,19}",
+        "option_a": "$-$21{\\scriptsize\\,(19)}",
+        "option_b": "$-$21{\\scriptsize\\,[$-$45, 0]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 15,
+      "setting": "both",
+      "display": "+218{\\scriptsize\\,[+74, +366]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          366.4749733083187,
+          74.3478844784507,
+          198.68561610091533,
+          261.55905950885784,
+          190.7355857600644
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 218.3606238313214,
+        "sample_sd": 106.88063800278346,
+        "minimum": 74.3478844784507,
+        "maximum": 366.4749733083187,
+        "current": "+218{\\scriptsize\\,$\\pm$\\,107}",
+        "option_a": "+218{\\scriptsize\\,(107)}",
+        "option_b": "+218{\\scriptsize\\,[+74, +366]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 24,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 24,
+      "setting": "shed_only",
+      "display": "+61{\\scriptsize\\,[$-$41, +133]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          48.5096388028191,
+          133.24924999999996,
+          108.5899429637556,
+          57.810730275212414,
+          -40.75419648077843
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 61.48107311220173,
+        "sample_sd": 67.08892737594994,
+        "minimum": -40.75419648077843,
+        "maximum": 133.24924999999996,
+        "current": "+61{\\scriptsize\\,$\\pm$\\,67}",
+        "option_a": "+61{\\scriptsize\\,(67)}",
+        "option_b": "+61{\\scriptsize\\,[$-$41, +133]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 24,
+      "setting": "both",
+      "display": "+235{\\scriptsize\\,[+82, +328]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          242.3984034529325,
+          250.21165917919677,
+          271.5687354408386,
+          82.03225450564268,
+          327.5209822597399
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 234.7464069676701,
+        "sample_sd": 91.62743193659554,
+        "minimum": 82.03225450564268,
+        "maximum": 327.5209822597399,
+        "current": "+235{\\scriptsize\\,$\\pm$\\,92}",
+        "option_a": "+235{\\scriptsize\\,(92)}",
+        "option_b": "+235{\\scriptsize\\,[+82, +328]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 36,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 36,
+      "setting": "shed_only",
+      "display": "+264{\\scriptsize\\,[+190, +339]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          252.08465229274537,
+          262.86024424205516,
+          338.9295232009815,
+          276.43414366840835,
+          190.20415000000003
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 264.1025426808381,
+        "sample_sd": 53.28717207799904,
+        "minimum": 190.20415000000003,
+        "maximum": 338.9295232009815,
+        "current": "+264{\\scriptsize\\,$\\pm$\\,53}",
+        "option_a": "+264{\\scriptsize\\,(53)}",
+        "option_b": "+264{\\scriptsize\\,[+190, +339]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 36,
+      "setting": "both",
+      "display": "+140{\\scriptsize\\,[$-$112, +396]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          395.8719889453617,
+          110.62039654871802,
+          147.07785716993672,
+          -111.86903787841682,
+          157.82193999999998
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 139.90462895711988,
+        "sample_sd": 180.37413908104438,
+        "minimum": -111.86903787841682,
+        "maximum": 395.8719889453617,
+        "current": "+140{\\scriptsize\\,$\\pm$\\,180}",
+        "option_a": "+140{\\scriptsize\\,(180)}",
+        "option_b": "+140{\\scriptsize\\,[$-$112, +396]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 48,
+      "setting": "relay_only",
+      "display": "$-$93{\\scriptsize\\,[$-$183, $-$37]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -64.31902250637978,
+          -36.63427696822055,
+          -119.77234640196343,
+          -59.68183279446066,
+          -182.6718825478872
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -92.61587224378232,
+        "sample_sd": 58.87881781613915,
+        "minimum": -182.6718825478872,
+        "maximum": -36.63427696822055,
+        "current": "$-$93{\\scriptsize\\,$\\pm$\\,59}",
+        "option_a": "$-$93{\\scriptsize\\,(59)}",
+        "option_b": "$-$93{\\scriptsize\\,[$-$183, $-$37]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 48,
+      "setting": "shed_only",
+      "display": "+399{\\scriptsize\\,[+235, +512]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          402.64999529337706,
+          411.6931,
+          434.78999999999996,
+          512.033699403588,
+          235.30758474588035
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 399.2948758885691,
+        "sample_sd": 101.27530622872884,
+        "minimum": 235.30758474588035,
+        "maximum": 512.033699403588,
+        "current": "+399{\\scriptsize\\,$\\pm$\\,101}",
+        "option_a": "+399{\\scriptsize\\,(101)}",
+        "option_b": "+399{\\scriptsize\\,[+235, +512]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 48,
+      "setting": "both",
+      "display": "+120{\\scriptsize\\,[$-$77, +344]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          64.62518144323509,
+          125.11218628691758,
+          143.5977827696095,
+          -76.5251561074739,
+          343.6690234904225
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 120.09580357654215,
+        "sample_sd": 151.90398570401982,
+        "minimum": -76.5251561074739,
+        "maximum": 343.6690234904225,
+        "current": "+120{\\scriptsize\\,$\\pm$\\,152}",
+        "option_a": "+120{\\scriptsize\\,(152)}",
+        "option_b": "+120{\\scriptsize\\,[$-$77, +344]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 120,
+      "setting": "relay_only",
+      "display": "+52{\\scriptsize\\,[$-$19, +100]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "relay_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          69.4777666666668,
+          69.13530845195555,
+          -19.343215467321063,
+          38.27148966492481,
+          100.48975205658446
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 51.60622027456211,
+        "sample_sd": 45.353881462293785,
+        "minimum": -19.343215467321063,
+        "maximum": 100.48975205658446,
+        "current": "+52{\\scriptsize\\,$\\pm$\\,45}",
+        "option_a": "+52{\\scriptsize\\,(45)}",
+        "option_b": "+52{\\scriptsize\\,[$-$19, +100]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 120,
+      "setting": "shed_only",
+      "display": "+599{\\scriptsize\\,[+567, +670]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "shed_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          609.7086979584375,
+          669.6336999999997,
+          566.836710646941,
+          571.2961249999998,
+          578.5450250000001
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 599.2040517210756,
+        "sample_sd": 42.79011415153472,
+        "minimum": 566.836710646941,
+        "maximum": 669.6336999999997,
+        "current": "+599{\\scriptsize\\,$\\pm$\\,43}",
+        "option_a": "+599{\\scriptsize\\,(43)}",
+        "option_b": "+599{\\scriptsize\\,[+567, +670]}"
+      }
+    },
+    {
+      "metric": "ufi",
+      "duration": 120,
+      "setting": "both",
+      "display": "+328{\\scriptsize\\,[+269, +403]}",
+      "raw": {
+        "metric": "ufi",
+        "setting": "both",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          354.04861530562493,
+          402.8916170540145,
+          289.0665666666667,
+          268.96059999999983,
+          327.39325936162544
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 328.4721316775863,
+        "sample_sd": 53.12250285986174,
+        "minimum": 268.96059999999983,
+        "maximum": 402.8916170540145,
+        "current": "+328{\\scriptsize\\,$\\pm$\\,53}",
+        "option_a": "+328{\\scriptsize\\,(53)}",
+        "option_b": "+328{\\scriptsize\\,[+269, +403]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 3,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 3,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 3,
+      "setting": "both",
+      "display": "$-$0.08{\\scriptsize\\,[$-$0.11, $-$0.07]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.06922099999999998,
+          -0.07152525000000007,
+          -0.08482599999999998,
+          -0.11358225000000001,
+          -0.07269383333333333
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.08236966666666667,
+        "sample_sd": 0.018468686271839663,
+        "minimum": -0.11358225000000001,
+        "maximum": -0.06922099999999998,
+        "current": "$-$0.08{\\scriptsize\\,$\\pm$\\,0.02}",
+        "option_a": "$-$0.08{\\scriptsize\\,(0.02)}",
+        "option_b": "$-$0.08{\\scriptsize\\,[$-$0.11, $-$0.07]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 12,
+      "setting": "relay_only",
+      "display": "$-$0.14{\\scriptsize\\,[$-$0.22, 0.00]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.15766200000000002,
+          -0.22354800000000002,
+          -0.13601199999999997,
+          -0.17117650000000004,
+          0.0
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": -0.13767970000000002,
+        "sample_sd": 0.08344635085460599,
+        "minimum": -0.22354800000000002,
+        "maximum": 0.0,
+        "current": "$-$0.14{\\scriptsize\\,$\\pm$\\,0.08}",
+        "option_a": "$-$0.14{\\scriptsize\\,(0.08)}",
+        "option_b": "$-$0.14{\\scriptsize\\,[$-$0.22, 0.00]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 12,
+      "setting": "shed_only",
+      "display": "$-$0.12{\\scriptsize\\,[$-$0.16, $-$0.11]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.11421249999999997,
+          -0.125434,
+          -0.11207799999999998,
+          -0.16127050000000004,
+          -0.1064863333333333
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.12389626666666667,
+        "sample_sd": 0.02199858224743639,
+        "minimum": -0.16127050000000004,
+        "maximum": -0.1064863333333333,
+        "current": "$-$0.12{\\scriptsize\\,$\\pm$\\,0.02}",
+        "option_a": "$-$0.12{\\scriptsize\\,(0.02)}",
+        "option_b": "$-$0.12{\\scriptsize\\,[$-$0.16, $-$0.11]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 12,
+      "setting": "both",
+      "display": "$-$0.07{\\scriptsize\\,[$-$0.09, $-$0.04]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.037543599999999955,
+          -0.08923300000000003,
+          -0.06898074999999997,
+          -0.08889616666666667,
+          -0.04861783333333328
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.06665426999999997,
+        "sample_sd": 0.02335946104051612,
+        "minimum": -0.08923300000000003,
+        "maximum": -0.037543599999999955,
+        "current": "$-$0.07{\\scriptsize\\,$\\pm$\\,0.02}",
+        "option_a": "$-$0.07{\\scriptsize\\,(0.02)}",
+        "option_b": "$-$0.07{\\scriptsize\\,[$-$0.09, $-$0.04]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 15,
+      "setting": "relay_only",
+      "display": "$-$0.19{\\scriptsize\\,[$-$0.20, $-$0.18]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.19061399999999995,
+          -0.19988850000000005,
+          -0.20407000000000003,
+          -0.18443350000000003,
+          -0.184601
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.1927214,
+        "sample_sd": 0.008933495420326823,
+        "minimum": -0.20407000000000003,
+        "maximum": -0.18443350000000003,
+        "current": "$-$0.19{\\scriptsize\\,$\\pm$\\,0.01}",
+        "option_a": "$-$0.19{\\scriptsize\\,(0.01)}",
+        "option_b": "$-$0.19{\\scriptsize\\,[$-$0.20, $-$0.18]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 15,
+      "setting": "shed_only",
+      "display": "$-$0.22{\\scriptsize\\,[$-$0.27, $-$0.20]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.19740374999999996,
+          -0.22199450000000004,
+          -0.27053699999999997,
+          -0.20008900000000002,
+          -0.21104099999999992
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.22021305,
+        "sample_sd": 0.029770125813472808,
+        "minimum": -0.27053699999999997,
+        "maximum": -0.19740374999999996,
+        "current": "$-$0.22{\\scriptsize\\,$\\pm$\\,0.03}",
+        "option_a": "$-$0.22{\\scriptsize\\,(0.03)}",
+        "option_b": "$-$0.22{\\scriptsize\\,[$-$0.27, $-$0.20]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 15,
+      "setting": "both",
+      "display": "$-$0.14{\\scriptsize\\,[$-$0.18, $-$0.11]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.1211435,
+          -0.18367875,
+          -0.1415578,
+          -0.1239923333333333,
+          -0.11339633333333332
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.13675374333333332,
+        "sample_sd": 0.028183049405384325,
+        "minimum": -0.18367875,
+        "maximum": -0.11339633333333332,
+        "current": "$-$0.14{\\scriptsize\\,$\\pm$\\,0.03}",
+        "option_a": "$-$0.14{\\scriptsize\\,(0.03)}",
+        "option_b": "$-$0.14{\\scriptsize\\,[$-$0.18, $-$0.11]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 24,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 24,
+      "setting": "shed_only",
+      "display": "$-$0.02{\\scriptsize\\,[$-$0.07, +0.05]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.06607300000000005,
+          -0.03743700000000011,
+          -0.027416500000000038,
+          0.0,
+          0.054448666666666645
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": -0.01529556666666671,
+        "sample_sd": 0.045589802241717284,
+        "minimum": -0.06607300000000005,
+        "maximum": 0.054448666666666645,
+        "current": "$-$0.02{\\scriptsize\\,$\\pm$\\,0.05}",
+        "option_a": "$-$0.02{\\scriptsize\\,(0.05)}",
+        "option_b": "$-$0.02{\\scriptsize\\,[$-$0.07, +0.05]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 24,
+      "setting": "both",
+      "display": "0.00{\\scriptsize\\,[$-$0.05, +0.07]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.073102,
+          0.034762499999999974,
+          -0.03247549999999999,
+          0.0,
+          -0.05409175000000002
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": 0.004259449999999993,
+        "sample_sd": 0.05109352883939902,
+        "minimum": -0.05409175000000002,
+        "maximum": 0.073102,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 36,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 36,
+      "setting": "shed_only",
+      "display": "$-$0.04{\\scriptsize\\,[$-$0.10, +0.02]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.02478149999999993,
+          -0.029593000000000036,
+          -0.051080000000000014,
+          -0.09844000000000003,
+          0.017531333333333326
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.03727263333333334,
+        "sample_sd": 0.04228052170234212,
+        "minimum": -0.09844000000000003,
+        "maximum": 0.017531333333333326,
+        "current": "$-$0.04{\\scriptsize\\,$\\pm$\\,0.04}",
+        "option_a": "$-$0.04{\\scriptsize\\,(0.04)}",
+        "option_b": "$-$0.04{\\scriptsize\\,[$-$0.10, +0.02]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 36,
+      "setting": "both",
+      "display": "+0.01{\\scriptsize\\,[0.00, +0.04]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.038280999999999975,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 4,
+        "n": 5,
+        "mean": 0.007656199999999995,
+        "sample_sd": 0.017119783649333878,
+        "minimum": 0.0,
+        "maximum": 0.038280999999999975,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 48,
+      "setting": "relay_only",
+      "display": "$-$0.10{\\scriptsize\\,[$-$0.13, $-$0.06]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.065119,
+          -0.11642449999999999,
+          -0.13124349999999996,
+          -0.06486999999999998,
+          -0.13141350000000002
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.10181409999999999,
+        "sample_sd": 0.034157995922258086,
+        "minimum": -0.13141350000000002,
+        "maximum": -0.06486999999999998,
+        "current": "$-$0.10{\\scriptsize\\,$\\pm$\\,0.03}",
+        "option_a": "$-$0.10{\\scriptsize\\,(0.03)}",
+        "option_b": "$-$0.10{\\scriptsize\\,[$-$0.13, $-$0.06]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 48,
+      "setting": "shed_only",
+      "display": "$-$0.02{\\scriptsize\\,[$-$0.04, 0.00]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.01764999999999993,
+          -0.01772299999999997,
+          -0.038450999999999985,
+          -0.024008333333333354,
+          0.0
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": -0.01956646666666665,
+        "sample_sd": 0.013840823768435493,
+        "minimum": -0.038450999999999985,
+        "maximum": 0.0,
+        "current": "$-$0.02{\\scriptsize\\,$\\pm$\\,0.01}",
+        "option_a": "$-$0.02{\\scriptsize\\,(0.01)}",
+        "option_b": "$-$0.02{\\scriptsize\\,[$-$0.04, 0.00]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 48,
+      "setting": "both",
+      "display": "$-$0.04{\\scriptsize\\,[$-$0.05, $-$0.03]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.03581216666666665,
+          -0.035963999999999975,
+          -0.04776583333333331,
+          -0.025956200000000006,
+          -0.032204000000000024
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.03554043999999999,
+        "sample_sd": 0.007948316942298037,
+        "minimum": -0.04776583333333331,
+        "maximum": -0.025956200000000006,
+        "current": "$-$0.04{\\scriptsize\\,$\\pm$\\,0.01}",
+        "option_a": "$-$0.04{\\scriptsize\\,(0.01)}",
+        "option_b": "$-$0.04{\\scriptsize\\,[$-$0.05, $-$0.03]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 120,
+      "setting": "relay_only",
+      "display": "$-$0.10{\\scriptsize\\,[$-$0.11, $-$0.08]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "relay_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.07592333333333338,
+          -0.10513850000000002,
+          -0.07595433333333335,
+          -0.11102249999999997,
+          -0.10752650000000002
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.09511303333333335,
+        "sample_sd": 0.01762821345150058,
+        "minimum": -0.11102249999999997,
+        "maximum": -0.07592333333333338,
+        "current": "$-$0.10{\\scriptsize\\,$\\pm$\\,0.02}",
+        "option_a": "$-$0.10{\\scriptsize\\,(0.02)}",
+        "option_b": "$-$0.10{\\scriptsize\\,[$-$0.11, $-$0.08]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 120,
+      "setting": "shed_only",
+      "display": "$-$0.03{\\scriptsize\\,[$-$0.04, 0.00]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "shed_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          -0.023718750000000025,
+          -0.03974425000000002,
+          -0.04346050000000001,
+          -0.036126999999999986
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": -0.02861010000000001,
+        "sample_sd": 0.017631439170023817,
+        "minimum": -0.04346050000000001,
+        "maximum": 0.0,
+        "current": "$-$0.03{\\scriptsize\\,$\\pm$\\,0.02}",
+        "option_a": "$-$0.03{\\scriptsize\\,(0.02)}",
+        "option_b": "$-$0.03{\\scriptsize\\,[$-$0.04, 0.00]}"
+      }
+    },
+    {
+      "metric": "rconn",
+      "duration": 120,
+      "setting": "both",
+      "display": "$-$0.06{\\scriptsize\\,[$-$0.08, $-$0.05]}",
+      "raw": {
+        "metric": "rconn",
+        "setting": "both",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -0.05233020000000001,
+          -0.051296800000000045,
+          -0.07800633333333333,
+          -0.05069000000000001,
+          -0.061335000000000015
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": -0.05873166666666668,
+        "sample_sd": 0.011610496761216635,
+        "minimum": -0.07800633333333333,
+        "maximum": -0.05069000000000001,
+        "current": "$-$0.06{\\scriptsize\\,$\\pm$\\,0.01}",
+        "option_a": "$-$0.06{\\scriptsize\\,(0.01)}",
+        "option_b": "$-$0.06{\\scriptsize\\,[$-$0.08, $-$0.05]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 3,
+      "setting": "relay_only",
+      "display": "+2{\\scriptsize\\,[$-$20, +22]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          3.200028000000003,
+          -16.000020000000006,
+          21.999989999999997,
+          -19.999979999999994,
+          21.333319999999993
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 2.106667599999999,
+        "sample_sd": 19.89447083701672,
+        "minimum": -19.999979999999994,
+        "maximum": 21.999989999999997,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 3,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 3,
+      "setting": "both",
+      "display": "+6{\\scriptsize\\,[+3, +9]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          9.108565028571425,
+          3.1600008,
+          9.250015000000005,
+          3.644443333333333,
+          5.333343333333336
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 6.099273499047619,
+        "sample_sd": 2.9255414745011747,
+        "minimum": 3.1600008,
+        "maximum": 9.250015000000005,
+        "current": "+6{\\scriptsize\\,$\\pm$\\,3}",
+        "option_a": "+6{\\scriptsize\\,(3)}",
+        "option_b": "+6{\\scriptsize\\,[+3, +9]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 12,
+      "setting": "relay_only",
+      "display": "+70{\\scriptsize\\,[0, +102]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          102.09513867750404,
+          92.28961871576112,
+          97.39373724517907,
+          56.980099815507664,
+          0.0
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": 69.75171889079039,
+        "sample_sd": 42.85601315086463,
+        "minimum": 0.0,
+        "maximum": 102.09513867750404,
+        "current": "+70{\\scriptsize\\,$\\pm$\\,43}",
+        "option_a": "+70{\\scriptsize\\,(43)}",
+        "option_b": "+70{\\scriptsize\\,[0, +102]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 12,
+      "setting": "shed_only",
+      "display": "+26{\\scriptsize\\,[+7, +43]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          39.63972553227095,
+          42.81427585283123,
+          25.691403774891775,
+          15.36748529023447,
+          7.256599972716941
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 26.15389808458907,
+        "sample_sd": 15.27337722325086,
+        "minimum": 7.256599972716941,
+        "maximum": 42.81427585283123,
+        "current": "+26{\\scriptsize\\,$\\pm$\\,15}",
+        "option_a": "+26{\\scriptsize\\,(15)}",
+        "option_b": "+26{\\scriptsize\\,[+7, +43]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 12,
+      "setting": "both",
+      "display": "+20{\\scriptsize\\,[+8, +36]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          35.672728338353956,
+          7.583368578263848,
+          16.36625993793583,
+          28.214368461936402,
+          11.316203384615381
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 19.830585740221082,
+        "sample_sd": 11.787195204950978,
+        "minimum": 7.583368578263848,
+        "maximum": 35.672728338353956,
+        "current": "+20{\\scriptsize\\,$\\pm$\\,12}",
+        "option_a": "+20{\\scriptsize\\,(12)}",
+        "option_b": "+20{\\scriptsize\\,[+8, +36]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 15,
+      "setting": "relay_only",
+      "display": "+34{\\scriptsize\\,[+16, +55]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          29.49962396946563,
+          15.560260201540075,
+          54.68007151260505,
+          20.002133825503364,
+          47.809848022509435
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 33.51038750632471,
+        "sample_sd": 17.127436351448548,
+        "minimum": 15.560260201540075,
+        "maximum": 54.68007151260505,
+        "current": "+34{\\scriptsize\\,$\\pm$\\,17}",
+        "option_a": "+34{\\scriptsize\\,(17)}",
+        "option_b": "+34{\\scriptsize\\,[+16, +55]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 15,
+      "setting": "shed_only",
+      "display": "+29{\\scriptsize\\,[+14, +54]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          41.37219565938703,
+          53.50327674822839,
+          16.892873967625906,
+          20.615239343358624,
+          13.990798896547101
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 29.274876923029403,
+        "sample_sd": 17.286315686238623,
+        "minimum": 13.990798896547101,
+        "maximum": 53.50327674822839,
+        "current": "+29{\\scriptsize\\,$\\pm$\\,17}",
+        "option_a": "+29{\\scriptsize\\,(17)}",
+        "option_b": "+29{\\scriptsize\\,[+14, +54]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 15,
+      "setting": "both",
+      "display": "+22{\\scriptsize\\,[+8, +41]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          10.81182505418397,
+          8.305608892362395,
+          41.3458800081293,
+          30.258651482155052,
+          20.565590368338565
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 22.257511161033854,
+        "sample_sd": 13.755962116668595,
+        "minimum": 8.305608892362395,
+        "maximum": 41.3458800081293,
+        "current": "+22{\\scriptsize\\,$\\pm$\\,14}",
+        "option_a": "+22{\\scriptsize\\,(14)}",
+        "option_b": "+22{\\scriptsize\\,[+8, +41]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 24,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 24,
+      "setting": "shed_only",
+      "display": "+29{\\scriptsize\\,[+10, +58]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          23.088410401217658,
+          58.329963162790705,
+          29.937479062500003,
+          24.14422892093441,
+          9.519747992363008
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 29.003965907961163,
+        "sample_sd": 18.021730980395045,
+        "minimum": 9.519747992363008,
+        "maximum": 58.329963162790705,
+        "current": "+29{\\scriptsize\\,$\\pm$\\,18}",
+        "option_a": "+29{\\scriptsize\\,(18)}",
+        "option_b": "+29{\\scriptsize\\,[+10, +58]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 24,
+      "setting": "both",
+      "display": "+18{\\scriptsize\\,[+13, +22]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          15.97938470994194,
+          13.322375919657082,
+          21.847438417275207,
+          21.96046526399908,
+          14.568053136631681
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 17.535543489501,
+        "sample_sd": 4.097278996228713,
+        "minimum": 13.322375919657082,
+        "maximum": 21.96046526399908,
+        "current": "+18{\\scriptsize\\,$\\pm$\\,4}",
+        "option_a": "+18{\\scriptsize\\,(4)}",
+        "option_b": "+18{\\scriptsize\\,[+13, +22]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 36,
+      "setting": "relay_only",
+      "display": "+11{\\scriptsize\\,[0, +28]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          27.536451588785056,
+          0.0,
+          0.0,
+          23.41168282357473,
+          4.4451068832891565
+        ],
+        "negligible_seeds": 2,
+        "n": 5,
+        "mean": 11.078648259129789,
+        "sample_sd": 13.345783956829159,
+        "minimum": 0.0,
+        "maximum": 27.536451588785056,
+        "current": "+11{\\scriptsize\\,$\\pm$\\,13}",
+        "option_a": "+11{\\scriptsize\\,(13)}",
+        "option_b": "+11{\\scriptsize\\,[0, +28]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 36,
+      "setting": "shed_only",
+      "display": "+37{\\scriptsize\\,[+11, +61]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          44.05712345454547,
+          60.70847953666485,
+          49.81790225,
+          19.088676476157442,
+          11.446954212252738
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 37.023827185924105,
+        "sample_sd": 20.916288104108155,
+        "minimum": 11.446954212252738,
+        "maximum": 60.70847953666485,
+        "current": "+37{\\scriptsize\\,$\\pm$\\,21}",
+        "option_a": "+37{\\scriptsize\\,(21)}",
+        "option_b": "+37{\\scriptsize\\,[+11, +61]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 36,
+      "setting": "both",
+      "display": "+19{\\scriptsize\\,[+13, +31]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          12.942161979681359,
+          13.431881627300987,
+          20.917213889234795,
+          31.497205457840607,
+          15.75118796951721
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 18.907930184714992,
+        "sample_sd": 7.714751979168528,
+        "minimum": 12.942161979681359,
+        "maximum": 31.497205457840607,
+        "current": "+19{\\scriptsize\\,$\\pm$\\,8}",
+        "option_a": "+19{\\scriptsize\\,(8)}",
+        "option_b": "+19{\\scriptsize\\,[+13, +31]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 48,
+      "setting": "relay_only",
+      "display": "+8{\\scriptsize\\,[0, +28]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          27.536451588785056,
+          0.0,
+          0.0,
+          6.763614545454544,
+          4.4451068832891565
+        ],
+        "negligible_seeds": 2,
+        "n": 5,
+        "mean": 7.749034603505751,
+        "sample_sd": 11.440322729202226,
+        "minimum": 0.0,
+        "maximum": 27.536451588785056,
+        "current": "+8{\\scriptsize\\,$\\pm$\\,11}",
+        "option_a": "+8{\\scriptsize\\,(11)}",
+        "option_b": "+8{\\scriptsize\\,[0, +28]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 48,
+      "setting": "shed_only",
+      "display": "+35{\\scriptsize\\,[+20, +44]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          44.05712345454547,
+          42.69613938935574,
+          35.15994748432056,
+          31.779152497537538,
+          20.10615886884614
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 34.75970433892108,
+        "sample_sd": 9.6591832240039,
+        "minimum": 20.10615886884614,
+        "maximum": 44.05712345454547,
+        "current": "+35{\\scriptsize\\,$\\pm$\\,10}",
+        "option_a": "+35{\\scriptsize\\,(10)}",
+        "option_b": "+35{\\scriptsize\\,[+20, +44]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 48,
+      "setting": "both",
+      "display": "+19{\\scriptsize\\,[+13, +30]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          12.942161979681359,
+          12.88740319070962,
+          21.092033799043495,
+          29.638538862610517,
+          18.022318423434974
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 18.916491251095994,
+        "sample_sd": 6.937891403200557,
+        "minimum": 12.88740319070962,
+        "maximum": 29.638538862610517,
+        "current": "+19{\\scriptsize\\,$\\pm$\\,7}",
+        "option_a": "+19{\\scriptsize\\,(7)}",
+        "option_b": "+19{\\scriptsize\\,[+13, +30]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 120,
+      "setting": "relay_only",
+      "display": "0{\\scriptsize\\,[$-$26, +20]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "relay_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          19.621759291428575,
+          -7.666682142857155,
+          -25.999972500000013,
+          5.224177346384426,
+          9.753928544429717
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 0.18664210787711005,
+        "sample_sd": 17.62134357381183,
+        "minimum": -25.999972500000013,
+        "maximum": 19.621759291428575,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 120,
+      "setting": "shed_only",
+      "display": "+28{\\scriptsize\\,[+15, +44]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "shed_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          44.05712345454547,
+          36.608209142857135,
+          19.08175255220367,
+          25.6156389237859,
+          14.558222147197196
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 27.984189244117875,
+        "sample_sd": 12.225311197548981,
+        "minimum": 14.558222147197196,
+        "maximum": 44.05712345454547,
+        "current": "+28{\\scriptsize\\,$\\pm$\\,12}",
+        "option_a": "+28{\\scriptsize\\,(12)}",
+        "option_b": "+28{\\scriptsize\\,[+15, +44]}"
+      }
+    },
+    {
+      "metric": "wt",
+      "duration": 120,
+      "setting": "both",
+      "display": "+18{\\scriptsize\\,[+13, +33]}",
+      "raw": {
+        "metric": "wt",
+        "setting": "both",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          12.854849442485094,
+          13.437593686507936,
+          15.597346611085532,
+          32.889453815943384,
+          14.966491232739312
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 17.949146957752255,
+        "sample_sd": 8.425347903125122,
+        "minimum": 12.854849442485094,
+        "maximum": 32.889453815943384,
+        "current": "+18{\\scriptsize\\,$\\pm$\\,8}",
+        "option_a": "+18{\\scriptsize\\,(8)}",
+        "option_b": "+18{\\scriptsize\\,[+13, +33]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 3,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 3,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 3,
+      "setting": "both",
+      "display": "+44.3{\\scriptsize\\,[+41.5, +50.3]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 3,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          43.25,
+          41.5,
+          42.666666666666664,
+          50.25,
+          44.0
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 44.33333333333333,
+        "sample_sd": 3.4313707983188815,
+        "minimum": 41.5,
+        "maximum": 50.25,
+        "current": "+44.3{\\scriptsize\\,$\\pm$\\,3.4}",
+        "option_a": "+44.3{\\scriptsize\\,(3.4)}",
+        "option_b": "+44.3{\\scriptsize\\,[+41.5, +50.3]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 12,
+      "setting": "relay_only",
+      "display": "+42.4{\\scriptsize\\,[0.0, +56.0]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          46.25,
+          55.5,
+          54.0,
+          56.0,
+          0.0
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": 42.35,
+        "sample_sd": 23.99843744913406,
+        "minimum": 0.0,
+        "maximum": 56.0,
+        "current": "+42.4{\\scriptsize\\,$\\pm$\\,24.0}",
+        "option_a": "+42.4{\\scriptsize\\,(24.0)}",
+        "option_b": "+42.4{\\scriptsize\\,[0.0, +56.0]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 12,
+      "setting": "shed_only",
+      "display": "+28.3{\\scriptsize\\,[+22.3, +30.2]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          29.25,
+          29.5,
+          30.166666666666668,
+          30.125,
+          22.25
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 28.258333333333336,
+        "sample_sd": 3.381988649038051,
+        "minimum": 22.25,
+        "maximum": 30.166666666666668,
+        "current": "+28.3{\\scriptsize\\,$\\pm$\\,3.4}",
+        "option_a": "+28.3{\\scriptsize\\,(3.4)}",
+        "option_b": "+28.3{\\scriptsize\\,[+22.3, +30.2]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 12,
+      "setting": "both",
+      "display": "+53.0{\\scriptsize\\,[+41.9, +71.3]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 12,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          51.8,
+          49.9,
+          41.9,
+          71.3,
+          50.1
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 53.0,
+        "sample_sd": 10.926573113286707,
+        "minimum": 41.9,
+        "maximum": 71.3,
+        "current": "+53.0{\\scriptsize\\,$\\pm$\\,10.9}",
+        "option_a": "+53.0{\\scriptsize\\,(10.9)}",
+        "option_b": "+53.0{\\scriptsize\\,[+41.9, +71.3]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 15,
+      "setting": "relay_only",
+      "display": "+29.8{\\scriptsize\\,[+11.0, +35.3]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          11.0,
+          33.666666666666664,
+          35.25,
+          34.166666666666664,
+          35.166666666666664
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 29.849999999999994,
+        "sample_sd": 10.55876413222684,
+        "minimum": 11.0,
+        "maximum": 35.25,
+        "current": "+29.8{\\scriptsize\\,$\\pm$\\,10.6}",
+        "option_a": "+29.8{\\scriptsize\\,(10.6)}",
+        "option_b": "+29.8{\\scriptsize\\,[+11.0, +35.3]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 15,
+      "setting": "shed_only",
+      "display": "+21.4{\\scriptsize\\,[+15.8, +26.3]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          17.833333333333332,
+          26.0,
+          21.0,
+          15.75,
+          26.25
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 21.366666666666667,
+        "sample_sd": 4.729708118783747,
+        "minimum": 15.75,
+        "maximum": 26.25,
+        "current": "+21.4{\\scriptsize\\,$\\pm$\\,4.7}",
+        "option_a": "+21.4{\\scriptsize\\,(4.7)}",
+        "option_b": "+21.4{\\scriptsize\\,[+15.8, +26.3]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 15,
+      "setting": "both",
+      "display": "+1.2{\\scriptsize\\,[$-$13.6, +11.8]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 15,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          8.0,
+          4.0,
+          11.833333333333334,
+          -13.625,
+          -4.0
+        ],
+        "negligible_seeds": 0,
+        "n": 5,
+        "mean": 1.2416666666666671,
+        "sample_sd": 10.173000076455104,
+        "minimum": -13.625,
+        "maximum": 11.833333333333334,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 24,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 24,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 24,
+      "setting": "both",
+      "display": "$-$8.4{\\scriptsize\\,[$-$15.8, 0.0]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 24,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          -14.5,
+          -8.75,
+          -2.875,
+          0.0,
+          -15.75
+        ],
+        "negligible_seeds": 1,
+        "n": 5,
+        "mean": -8.375,
+        "sample_sd": 6.936092199502541,
+        "minimum": -15.75,
+        "maximum": 0.0,
+        "current": "$-$8.4{\\scriptsize\\,$\\pm$\\,6.9}",
+        "option_a": "$-$8.4{\\scriptsize\\,(6.9)}",
+        "option_b": "$-$8.4{\\scriptsize\\,[$-$15.8, 0.0]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 36,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 36,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 36,
+      "setting": "both",
+      "display": "+4.0{\\scriptsize\\,[0.0, +19.8]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 36,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          19.75,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 4,
+        "n": 5,
+        "mean": 3.95,
+        "sample_sd": 8.832468511124171,
+        "minimum": 0.0,
+        "maximum": 19.75,
+        "current": "+4.0{\\scriptsize\\,$\\pm$\\,8.8}",
+        "option_a": "+4.0{\\scriptsize\\,(8.8)}",
+        "option_b": "+4.0{\\scriptsize\\,[0.0, +19.8]}"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 48,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 48,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 48,
+      "setting": "both",
+      "display": "+0.9{\\scriptsize\\,[0.0, +4.5]}",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 48,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          4.5
+        ],
+        "negligible_seeds": 4,
+        "n": 5,
+        "mean": 0.9,
+        "sample_sd": 2.012461179749811,
+        "minimum": 0.0,
+        "maximum": 4.5,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 120,
+      "setting": "relay_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "relay_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 120,
+      "setting": "shed_only",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "shed_only",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    },
+    {
+      "metric": "ufr",
+      "duration": 120,
+      "setting": "both",
+      "display": "--",
+      "raw": {
+        "metric": "ufr",
+        "setting": "both",
+        "duration": 120,
+        "seeds": [
+          42,
+          100042,
+          200042,
+          300042,
+          400042
+        ],
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "negligible_seeds": 5,
+        "n": 5,
+        "mean": 0.0,
+        "sample_sd": 0.0,
+        "minimum": 0.0,
+        "maximum": 0.0,
+        "current": "--",
+        "option_a": "--",
+        "option_b": "--"
+      }
+    }
+  ],
+  "caption_unchanged": true,
+  "simulations": 0,
+  "manuscript_changes": 0,
+  "threshold_changes": 0
+}

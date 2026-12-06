@@ -1,0 +1,1546 @@
+{
+  "metadata": {
+    "engine_profile": "W20_variants1",
+    "reference_source_tree_sha256": "b3d1f527cb73fa0f1643d81820c89440b83af82f27530c347b51bb60b5628f3c",
+    "recording_policy": "station-attempts",
+    "seed": 600042
+  },
+  "mcs": {
+    "reset_soc_each_day": false,
+    "day_start_soc_distribution": {
+      "distribution": "truncnorm",
+      "mean_percent": 55.0,
+      "stddev_percent": 15.0,
+      "low_percent": 20.0,
+      "high_percent": 80.0
+    }
+  },
+  "network": {
+    "cache_dir": "data/network_cache_ls2p0",
+    "sioux_falls_dir": "data/sources/siouxfalls",
+    "road_speed_source": "data/sources/german_road_standards.csv",
+    "road_capacity_source": "data/sources/HCM_2016_capacity_by_road_type.csv",
+    "length_scale": 2.0,
+    "district_layout_scale": 0.92,
+    "boundary_fraction": 0.18,
+    "max_shared_nodes_per_border": 4,
+    "border_weight": 1.0,
+    "anchor_weight": 0.32,
+    "min_unique_station_nodes_per_district": 12,
+    "road_type_mapping": {
+      "R": {
+        "speed_context": "residential",
+        "capacity_context": "urban_collector_residential"
+      },
+      "C": {
+        "speed_context": "commercial_mixed_use",
+        "capacity_context": "urban_mixed_use_arterial_commercial"
+      },
+      "I": {
+        "speed_context": "industrial_inner_urban",
+        "capacity_context": "urban_principal_arterial_industrial"
+      }
+    },
+    "bpr": {
+      "alpha": 0.15,
+      "beta": 4.0
+    },
+    "station_siting": {
+      "min_chargers_per_station": 4,
+      "max_chargers_per_station": 10,
+      "target_avg_chargers_per_station": 7.0
+    },
+    "station_placement": {
+      "node_score_weight": 0.55,
+      "spread_score_weight": 0.45
+    },
+    "districts": {
+      "1": {
+        "type": "R",
+        "pos": [
+          0.0,
+          1.1
+        ],
+        "peak_load_mw": 20.0
+      },
+      "2": {
+        "type": "I",
+        "pos": [
+          1.4,
+          2.1
+        ],
+        "peak_load_mw": 20.0
+      },
+      "3": {
+        "type": "I",
+        "pos": [
+          0.2,
+          -0.1
+        ],
+        "peak_load_mw": 85.0
+      },
+      "4": {
+        "type": "R",
+        "pos": [
+          2.1,
+          0.2
+        ],
+        "peak_load_mw": 40.0
+      },
+      "5": {
+        "type": "C",
+        "pos": [
+          1.1,
+          -1.3
+        ],
+        "peak_load_mw": 20.0
+      },
+      "6": {
+        "type": "R",
+        "pos": [
+          2.3,
+          -1.9
+        ],
+        "peak_load_mw": 20.0
+      }
+    },
+    "district_streets": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "fixed_chargers_by_district": {
+      "1": 225,
+      "2": 275,
+      "3": 255,
+      "4": 385,
+      "5": 250,
+      "6": 210
+    },
+    "verification": {
+      "expected_node_count": 123,
+      "expected_edge_count": 436,
+      "expected_station_count": 228,
+      "district_center_nodes": {
+        "1": 10,
+        "2": 38,
+        "3": 50,
+        "4": 76,
+        "5": 89,
+        "6": 115
+      },
+      "representative_route": {
+        "origin": 10,
+        "destination": 76
+      }
+    }
+  },
+  "power": {
+    "system_mva": 100.0,
+    "bus_voltage_kv": 230.0,
+    "slack_vm_pu": 1.05,
+    "power_factor": 0.9,
+    "frequency_hz": 50.0,
+    "undervoltage_threshold_pu": 0.9,
+    "base_load_profile_source": "data/sources/rbts_hourly_base_load_profile.csv",
+    "allow_slack_reassignment": false,
+    "buses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "lines": [
+      {
+        "b_pu": 0.0212,
+        "from": 1,
+        "imax_pu": 0.85,
+        "len_km": 75.0,
+        "name": "L1",
+        "r_pu": 0.0342,
+        "to": 3,
+        "x_pu": 0.18
+      },
+      {
+        "b_pu": 0.0212,
+        "from": 1,
+        "imax_pu": 0.85,
+        "len_km": 75.0,
+        "name": "L6",
+        "r_pu": 0.0342,
+        "to": 3,
+        "x_pu": 0.18
+      },
+      {
+        "b_pu": 0.0704,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 250.0,
+        "name": "L2",
+        "r_pu": 0.114,
+        "to": 4,
+        "x_pu": 0.6
+      },
+      {
+        "b_pu": 0.0704,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 250.0,
+        "name": "L7",
+        "r_pu": 0.114,
+        "to": 4,
+        "x_pu": 0.6
+      },
+      {
+        "b_pu": 0.0564,
+        "from": 2,
+        "imax_pu": 0.71,
+        "len_km": 200.0,
+        "name": "L3",
+        "r_pu": 0.0912,
+        "to": 1,
+        "x_pu": 0.48
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 4,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L4",
+        "r_pu": 0.0228,
+        "to": 3,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 3,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L5",
+        "r_pu": 0.0228,
+        "to": 5,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 4,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L8",
+        "r_pu": 0.0228,
+        "to": 5,
+        "x_pu": 0.12
+      },
+      {
+        "b_pu": 0.0142,
+        "from": 5,
+        "imax_pu": 0.71,
+        "len_km": 50.0,
+        "name": "L9",
+        "r_pu": 0.0228,
+        "to": 6,
+        "x_pu": 0.12
+      }
+    ],
+    "generators": [
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G1",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 1,
+        "is_slack": true,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G2",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 7.0,
+        "min_q_mvar": 0.0,
+        "name": "G3",
+        "p_mw": 10.0
+      },
+      {
+        "bus": 1,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G4",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 5.0,
+        "min_q_mvar": 0.0,
+        "name": "G5",
+        "p_mw": 5.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 5.0,
+        "min_q_mvar": 0.0,
+        "name": "G6",
+        "p_mw": 5.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G7",
+        "p_mw": 40.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G8",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G9",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G10",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 12.0,
+        "min_q_mvar": -7.0,
+        "name": "G11",
+        "p_mw": 20.0
+      },
+      {
+        "bus": 2,
+        "is_slack": false,
+        "max_q_mvar": 17.0,
+        "min_q_mvar": -15.0,
+        "name": "G12",
+        "p_mw": 40.0
+      }
+    ],
+    "base_power_factor": 0.9,
+    "dispatch_basis": "connected_load",
+    "district_disconnection_mode": "disconnect_load",
+    "evse_power_factor": 0.9
+  },
+  "simulation": {
+    "num_days": 14,
+    "warmup_days": 2,
+    "time_step_minutes": 30,
+    "processes": 1,
+    "execution_mode": "chronological",
+    "grid_coupling": "interval_average"
+  },
+  "grid_reactive": {
+    "relay_trip_enabled": false,
+    "relay_current_trip_fraction": 1.2,
+    "relay_trip_persistence_min": 0.5,
+    "relay_reset_after_h": 8.0,
+    "load_shedding_enabled": false,
+    "slack_utilization_trigger_fraction": 0.95,
+    "shed_window_h": 0.25,
+    "shed_district_priority_order": [
+      5,
+      6,
+      4,
+      2,
+      3
+    ]
+  },
+  "dynamic_pricing": {
+    "enabled": true,
+    "peak_hours": [
+      17.0,
+      20.0
+    ],
+    "peak_multiplier": 1.35,
+    "offpeak_hours": [
+      0.0,
+      6.0
+    ],
+    "offpeak_multiplier": 0.75
+  },
+  "night_activity": {
+    "enabled": true,
+    "night_hours": [
+      23.0,
+      29.0
+    ],
+    "per_occupation_probability": {
+      "full-time": 0.005,
+      "part-time": 0.01,
+      "unemployed": 0.02,
+      "non-worker": 0.02,
+      "non_worker": 0.02,
+      "retired": 0.015,
+      "homemaker": 0.02,
+      "default": 0.0
+    }
+  },
+  "outage_behaviour": {
+    "work_trip_cancellation_probability": 0.4,
+    "discretionary_cancellation_probability": 0.0,
+    "substitution_redirect_probability": 0.6,
+    "awareness_lead_h": 0.0,
+    "awareness_delay_after_outage_start_h": 1.0,
+    "panic_home_trigger_drop_pp": 15.0,
+    "hoarding_fis_amplifier": 1.5,
+    "rebound_trigger_increase_pp": 15.0,
+    "elevated_window_delay_h": 3.0,
+    "elevated_window_multiplier_below_24h": 1.5,
+    "elevated_window_multiplier_24_48h": 1.7,
+    "elevated_window_multiplier_above_48h": 2.0,
+    "disable_l3b_wait": true,
+    "emergency_night_charging": {
+      "enabled": true,
+      "hours": [
+        23.0,
+        29.0
+      ],
+      "probability_no_home_charging": 0.7,
+      "probability_with_home_charging": 0.25,
+      "trigger_soc_percent": 50.0
+    },
+    "rebound_window_h": 36.0,
+    "response_model": "heterogeneous",
+    "response_type_shares": {
+      "competitive": 0.0,
+      "passive": 1.0,
+      "precautionary": 0.0
+    }
+  },
+  "station_selection": {
+    "saturation_aware": true,
+    "secondary_search_on_busy": true,
+    "secondary_search_max_retries": 2,
+    "elevated_window_max_retries": 4,
+    "restrict_search_to_known_districts": true
+  },
+  "_gf10_settings_checked": {
+    "mapping": [
+      "charging_parameters",
+      "charging_parameters_override",
+      "charging_parameters.public_cost_normalization",
+      "charging_parameters.public_dc_share_by_power_kw",
+      "charging_parameters.queue_wait_soc_bands_stochastic",
+      "simulation",
+      "outage",
+      "outage_behaviour",
+      "outage_behaviour.emergency_night_charging",
+      "outage_behaviour.response_type_shares",
+      "night_activity",
+      "dynamic_pricing",
+      "evcar",
+      "protection_aware",
+      "grid_reactive",
+      "station_selection",
+      "observability",
+      "trip_chain",
+      "recovery_thresholds",
+      "day_type_calendar",
+      "network",
+      "network.districts",
+      "network_override",
+      "power",
+      "mcs",
+      "charging_policy",
+      "audit",
+      "towing_service"
+    ],
+    "boolean": [
+      "charging_parameters.panic_charge_to_full",
+      "charging_parameters.panic_redirect_on_intent_failure",
+      "charging_parameters.realistic_cv_tail",
+      "charging_parameters.deferral_strict_queue_timeout_only",
+      "charging_parameters.queue_wait_smooth_decay",
+      "charging_parameters.queue_wait_post_elev_low_soc_persist",
+      "charging_parameters_override.panic_charge_to_full",
+      "charging_parameters_override.panic_redirect_on_intent_failure",
+      "charging_parameters_override.realistic_cv_tail",
+      "charging_parameters_override.deferral_strict_queue_timeout_only",
+      "charging_parameters_override.queue_wait_smooth_decay",
+      "charging_parameters_override.queue_wait_post_elev_low_soc_persist",
+      "station_selection.secondary_search_on_busy",
+      "station_selection.restrict_search_to_known_districts",
+      "station_selection.saturation_aware",
+      "_gf8_effective_rules.blocks.queuing.use_path_cache",
+      "observability.track_consumed_keys",
+      "observability.emit_agent_timestep_states",
+      "observability.stream_routes",
+      "grid_reactive.relay_trip_enabled",
+      "grid_reactive.load_shedding_enabled",
+      "protection_aware.enabled",
+      "protection_aware.export_trace",
+      "protection_aware.allow_generator_islands",
+      "protection_aware.post_contingency_power_flow",
+      "protection_aware.require_ac_power_flow",
+      "outage.enabled",
+      "mcs.reset_soc_each_day",
+      "evcar.enabled",
+      "evcar.activation.enabled",
+      "evcar.redistribution_control.enabled",
+      "evcar.service_control.enabled",
+      "night_activity.enabled",
+      "dynamic_pricing.enabled",
+      "charging_policy.hierarchy_enabled",
+      "day_type_calendar.sunday_aware",
+      "power.allow_slack_reassignment",
+      "power.generators[0].is_slack",
+      "power.generators[1].is_slack",
+      "power.generators[2].is_slack",
+      "power.generators[3].is_slack",
+      "power.generators[4].is_slack",
+      "power.generators[5].is_slack",
+      "power.generators[6].is_slack",
+      "power.generators[7].is_slack",
+      "power.generators[8].is_slack",
+      "power.generators[9].is_slack",
+      "power.generators[10].is_slack",
+      "power.generators[11].is_slack",
+      "outage_behaviour.disable_l3b_wait",
+      "outage_behaviour.emergency_night_charging.enabled",
+      "towing_service.enabled",
+      "allow_small_sample",
+      "scale_sample_to_population",
+      "scale_power_loads"
+    ],
+    "numeric": [
+      "charging_parameters.same_node_station_transfer_min_h",
+      "charging_parameters.same_node_station_transfer_max_h",
+      "charging_parameters.free_access_time_min_h",
+      "charging_parameters.free_access_time_max_h",
+      "charging_parameters.charge_efficiency"
+    ]
+  },
+  "_gf7_charging_provenance": {
+    "order": "config/charging.yaml < charging_parameters < charging_parameters_override; nested mappings merged leaf by leaf (gridfix8, S50)",
+    "source_by_key": {
+      "safety_margin_fraction_of_battery": "charging_parameters",
+      "safety_alpha": "charging_parameters_override",
+      "variant_l0_dev44": "charging_parameters_override",
+      "variant_private_deterministic": "charging_parameters_override",
+      "variant_no_future_home_deferral": "config/charging.yaml",
+      "variant_dev44_range_safety": "charging_parameters_override",
+      "variant_dev44_patience_persist": "config/charging.yaml",
+      "variant_free_saturation_aware": "config/charging.yaml",
+      "home_min_parking_h": "charging_parameters",
+      "work_min_parking_h": "charging_parameters",
+      "overnight_home_trigger_soc_percent": "charging_parameters_override",
+      "work_charging_trigger_soc_percent": "charging_parameters_override",
+      "voluntary_public_charging_trigger_soc_percent": "charging_parameters",
+      "outage_public_charging_trigger_soc_percent": "charging_parameters",
+      "voluntary_public_min_soc_deficit_percent": "charging_parameters",
+      "max_voluntary_public_charges_per_day": "charging_parameters",
+      "home_target_soc_percent": "charging_parameters",
+      "work_target_soc_percent": "charging_parameters",
+      "fast_charger_target_soc_percent": "charging_parameters_override",
+      "fast_charge_above_80_probability": "charging_parameters_override",
+      "home_charge_power_kw": "charging_parameters",
+      "work_charge_power_kw": "charging_parameters",
+      "public_dc_share_by_power_kw": "charging_parameters_override",
+      "charge_efficiency": "charging_parameters",
+      "min_charge_energy_kwh": "charging_parameters",
+      "public_min_charge_energy_kwh": "charging_parameters",
+      "home_charge_tariff_eur_per_kwh": "charging_parameters_override",
+      "work_charge_tariff_eur_per_kwh": "charging_parameters_override",
+      "public_cost_normalization": "charging_parameters",
+      "tariff_source": "charging_parameters",
+      "queue_wait_max_h": "charging_parameters_override",
+      "queue_wait_max_h_outage": "charging_parameters_override",
+      "deferral_strict_queue_timeout_only": "charging_parameters_override",
+      "idle_depletion_percent_per_hour": "charging_parameters_override",
+      "panic_charge_to_full": "charging_parameters_override",
+      "l3b_probability_threshold": "charging_parameters",
+      "l3b_next_trip_threshold_h": "charging_parameters",
+      "causal_access_mode": "charging_parameters_override",
+      "deferral_event_policy": "charging_parameters_override",
+      "free_access_time_max_h": "charging_parameters_override",
+      "free_access_time_min_h": "charging_parameters_override",
+      "home_charging_trigger_soc_percent": "charging_parameters",
+      "panic_redirect_on_intent_failure": "charging_parameters_override",
+      "public_selection_information_mode": "charging_parameters_override",
+      "queue_wait_decay_h": "charging_parameters_override",
+      "queue_wait_policy": "charging_parameters_override",
+      "queue_wait_post_elev_low_soc_persist": "charging_parameters_override",
+      "queue_wait_smooth_decay": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic": "charging_parameters_override",
+      "realistic_cv_tail": "charging_parameters_override",
+      "same_node_station_transfer_max_h": "charging_parameters_override",
+      "same_node_station_transfer_min_h": "charging_parameters_override",
+      "work_public_hierarchy_mode": "charging_parameters_override",
+      "workplace_turnover_grace_h_range": "charging_parameters_override"
+    },
+    "source_by_leaf": {
+      "causal_access_mode": "charging_parameters_override",
+      "charge_efficiency": "charging_parameters",
+      "deferral_event_policy": "charging_parameters_override",
+      "deferral_strict_queue_timeout_only": "charging_parameters_override",
+      "fast_charge_above_80_probability": "charging_parameters_override",
+      "fast_charger_target_soc_percent": "charging_parameters_override",
+      "free_access_time_max_h": "charging_parameters_override",
+      "free_access_time_min_h": "charging_parameters_override",
+      "home_charge_power_kw": "charging_parameters",
+      "home_charge_tariff_eur_per_kwh": "charging_parameters_override",
+      "home_charging_trigger_soc_percent": "charging_parameters",
+      "home_min_parking_h": "charging_parameters",
+      "home_target_soc_percent": "charging_parameters",
+      "idle_depletion_percent_per_hour": "charging_parameters_override",
+      "l3b_next_trip_threshold_h": "charging_parameters",
+      "l3b_probability_threshold": "charging_parameters",
+      "max_voluntary_public_charges_per_day": "charging_parameters",
+      "min_charge_energy_kwh": "charging_parameters",
+      "outage_public_charging_trigger_soc_percent": "charging_parameters",
+      "overnight_home_trigger_soc_percent": "charging_parameters_override",
+      "panic_charge_to_full": "charging_parameters_override",
+      "panic_redirect_on_intent_failure": "charging_parameters_override",
+      "public_cost_normalization.max_eur_per_kwh": "charging_parameters",
+      "public_cost_normalization.min_eur_per_kwh": "charging_parameters",
+      "public_dc_share_by_power_kw.150": "charging_parameters_override",
+      "public_dc_share_by_power_kw.350": "charging_parameters_override",
+      "public_dc_share_by_power_kw.50": "charging_parameters_override",
+      "public_min_charge_energy_kwh": "charging_parameters",
+      "public_selection_information_mode": "charging_parameters_override",
+      "queue_wait_decay_h": "charging_parameters_override",
+      "queue_wait_max_h": "charging_parameters_override",
+      "queue_wait_max_h_outage": "charging_parameters_override",
+      "queue_wait_policy": "charging_parameters_override",
+      "queue_wait_post_elev_low_soc_persist": "charging_parameters_override",
+      "queue_wait_smooth_decay": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.critical_max_soc_percent": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.critical_wait_h_range": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.high_wait_h_range": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.low_max_soc_percent": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.low_wait_h_range": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.medium_max_soc_percent": "charging_parameters_override",
+      "queue_wait_soc_bands_stochastic.medium_wait_h_range": "charging_parameters_override",
+      "realistic_cv_tail": "charging_parameters_override",
+      "safety_alpha": "charging_parameters_override",
+      "safety_margin_fraction_of_battery": "charging_parameters",
+      "same_node_station_transfer_max_h": "charging_parameters_override",
+      "same_node_station_transfer_min_h": "charging_parameters_override",
+      "tariff_source": "charging_parameters",
+      "variant_dev44_patience_persist": "config/charging.yaml",
+      "variant_dev44_range_safety": "charging_parameters_override",
+      "variant_free_saturation_aware": "config/charging.yaml",
+      "variant_l0_dev44": "charging_parameters_override",
+      "variant_no_future_home_deferral": "config/charging.yaml",
+      "variant_private_deterministic": "charging_parameters_override",
+      "voluntary_public_charging_trigger_soc_percent": "charging_parameters",
+      "voluntary_public_min_soc_deficit_percent": "charging_parameters",
+      "work_charge_power_kw": "charging_parameters",
+      "work_charge_tariff_eur_per_kwh": "charging_parameters_override",
+      "work_charging_trigger_soc_percent": "charging_parameters_override",
+      "work_min_parking_h": "charging_parameters",
+      "work_public_hierarchy_mode": "charging_parameters_override",
+      "work_target_soc_percent": "charging_parameters",
+      "workplace_turnover_grace_h_range": "charging_parameters_override"
+    },
+    "plain_block_keys_ignored": []
+  },
+  "_gf7_legacy": {
+    "free_means_free_legacy": false,
+    "charging_merge_ignores_plain_block": false,
+    "retries_round_trip_from_activity": false,
+    "retry_state_refreshed_once": false,
+    "time_gate_masks_supply_reason": false,
+    "presubmit_diag_clamped": false,
+    "home_intent_unbounded_alpha": false,
+    "energy_balance_session_start": false,
+    "lookahead_independent_minima": false,
+    "power_flow_catch_all": false,
+    "network_cache_trusted_by_presence": false,
+    "station_inventory_from_base_yaml": false,
+    "population_unvalidated_truthiness": false,
+    "fleet_multiplier_applied_twice": false,
+    "ac_power_ignores_vehicle_limit": false,
+    "event_metrics_by_generation_day": false,
+    "home_charge_counted_at_request": false,
+    "reliability_omits_deadline_and_private_outage": false,
+    "overnight_request_fields_from_midnight": false,
+    "pretrip_trigger_accumulates": false,
+    "day_boundary_recovery_instant": false,
+    "substitution_marker_erased": false,
+    "recovery_charge_instant": false,
+    "idle_loss_lumped_at_day_end": false,
+    "decision_fallbacks_silent": false,
+    "drive_counted_in_destination_district": false,
+    "recovery_detector_nan_healthy": false,
+    "rule_files_unmaterialized": false,
+    "warmup_snapshot_failure_ignored": false,
+    "charging_merge_shallow": false
+  },
+  "_gf8_effective_rules": {
+    "key": "7f95f181849896ecd616379ecd703af06c45b63531e041da438b056a686e04fa",
+    "blocks": {
+      "trip_chain": {
+        "start_time_source": "data/sources/MiD2023/start_time_by_occupation.csv",
+        "first_trip_start_source": "data/sources/MiD2023/first_trip_start_time_by_occupation.csv",
+        "overall_hourly_source": "data/sources/MiD2023/hourly_trip_distribution.csv",
+        "weekend_modifier_source": "data/sources/MiD2023/weekend_weekday_modifiers.csv",
+        "trip_count_probabilities": {
+          "full-time": {
+            "2": 0.55,
+            "3": 0.45
+          },
+          "part-time": {
+            "2": 0.45,
+            "3": 0.55
+          },
+          "unemployed": {
+            "2": 0.7,
+            "3": 0.3
+          }
+        },
+        "chain_probabilities": {
+          "full-time": {
+            "2": {
+              "HW-WH": 1.0
+            },
+            "3": {
+              "HH-HW-WH": 0.2,
+              "HO-OW-WH": 0.2,
+              "HW-WH-HH": 0.2,
+              "HW-WO-OH": 0.2,
+              "HW-WW-WH": 0.2
+            }
+          },
+          "part-time": {
+            "2": {
+              "HW-WH": 0.85,
+              "HO-OH": 0.15
+            },
+            "3": {
+              "HW-WH-HH": 0.25,
+              "HO-OW-WH": 0.15,
+              "HW-WO-OH": 0.25,
+              "HW-WH-HO": 0.15,
+              "HH-HO-OH": 0.2
+            }
+          },
+          "unemployed": {
+            "2": {
+              "HH-HH": 0.2,
+              "HO-OH": 0.8
+            },
+            "3": {
+              "HH-HH-HH": 0.1,
+              "HH-HO-OH": 0.3,
+              "HO-OH-HH": 0.3,
+              "HO-OO-OH": 0.3
+            }
+          }
+        },
+        "parking_duration_hours": {
+          "full-time": {
+            "H": {
+              "mean": 1.0,
+              "std": 0.33
+            },
+            "W": {
+              "mean": 10.0,
+              "std": 1.67
+            },
+            "O": {
+              "mean": 1.5,
+              "std": 0.5
+            }
+          },
+          "part-time": {
+            "H": {
+              "mean": 2.0,
+              "std": 0.2
+            },
+            "W": {
+              "mean": 5.0,
+              "std": 0.67
+            },
+            "O": {
+              "mean": 2.0,
+              "std": 0.97
+            }
+          },
+          "unemployed": {
+            "H": {
+              "mean": 3.0,
+              "std": 1.0
+            },
+            "O": {
+              "mean": 3.0,
+              "std": 1.0
+            }
+          }
+        },
+        "weekend_parking_multipliers": {
+          "employed_home": 1.3,
+          "employed_other": 1.5,
+          "unemployed_other": 1.25
+        },
+        "unemployed_start_time_proxy": "overall_all_trips",
+        "sunday_parking_multipliers": {
+          "home": 1.2,
+          "other": 0.8
+        },
+        "full_time_work_stay_mean_h": 9.0,
+        "weekend_work_probability": {
+          "saturday": 0.19,
+          "sunday": 0.12
+        }
+      },
+      "fis_rules": {
+        "fis_27rule": {
+          "membership_functions": {
+            "soc": {
+              "low": {
+                "a": 0.15,
+                "b": 2.0,
+                "c": 0.1
+              },
+              "medium": {
+                "a": 0.25,
+                "b": 2.0,
+                "c": 0.4
+              },
+              "high": {
+                "a": 0.15,
+                "b": 2.0,
+                "c": 0.8
+              }
+            },
+            "parking_duration_h": {
+              "short": {
+                "a": 0.3,
+                "b": 2.0,
+                "c": 0.5
+              },
+              "medium": {
+                "a": 1.5,
+                "b": 2.0,
+                "c": 2.5
+              },
+              "long": {
+                "a": 3.0,
+                "b": 2.0,
+                "c": 8.0
+              }
+            },
+            "normalized_cost": {
+              "cheap": {
+                "a": 0.15,
+                "b": 2.0,
+                "c": 0.2
+              },
+              "medium": {
+                "a": 0.15,
+                "b": 2.0,
+                "c": 0.55
+              },
+              "expensive": {
+                "a": 0.2,
+                "b": 2.0,
+                "c": 0.9
+              }
+            },
+            "output_probability": {
+              "bell_a": 0.2,
+              "bell_b": 2.0
+            }
+          },
+          "output_centers": {
+            "VL": 0.0,
+            "L": 0.2,
+            "M": 0.5,
+            "H": 0.8,
+            "VH": 1.0
+          },
+          "cost_normalization": {
+            "min_cost_eur_per_kwh": 0.25,
+            "max_cost_eur_per_kwh": 0.85
+          },
+          "rules": [
+            {
+              "soc": "low",
+              "parking_duration_h": "short",
+              "normalized_cost": "cheap",
+              "output": "VH"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "short",
+              "normalized_cost": "medium",
+              "output": "H"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "short",
+              "normalized_cost": "expensive",
+              "output": "H"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "medium",
+              "normalized_cost": "cheap",
+              "output": "VH"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "medium",
+              "normalized_cost": "medium",
+              "output": "VH"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "medium",
+              "normalized_cost": "expensive",
+              "output": "H"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "long",
+              "normalized_cost": "cheap",
+              "output": "VH"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "long",
+              "normalized_cost": "medium",
+              "output": "VH"
+            },
+            {
+              "soc": "low",
+              "parking_duration_h": "long",
+              "normalized_cost": "expensive",
+              "output": "H"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "short",
+              "normalized_cost": "cheap",
+              "output": "M"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "short",
+              "normalized_cost": "medium",
+              "output": "L"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "short",
+              "normalized_cost": "expensive",
+              "output": "VL"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "medium",
+              "normalized_cost": "cheap",
+              "output": "H"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "medium",
+              "normalized_cost": "medium",
+              "output": "M"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "medium",
+              "normalized_cost": "expensive",
+              "output": "L"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "long",
+              "normalized_cost": "cheap",
+              "output": "VH"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "long",
+              "normalized_cost": "medium",
+              "output": "H"
+            },
+            {
+              "soc": "medium",
+              "parking_duration_h": "long",
+              "normalized_cost": "expensive",
+              "output": "M"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "short",
+              "normalized_cost": "cheap",
+              "output": "L"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "short",
+              "normalized_cost": "medium",
+              "output": "VL"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "short",
+              "normalized_cost": "expensive",
+              "output": "VL"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "medium",
+              "normalized_cost": "cheap",
+              "output": "L"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "medium",
+              "normalized_cost": "medium",
+              "output": "VL"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "medium",
+              "normalized_cost": "expensive",
+              "output": "VL"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "long",
+              "normalized_cost": "cheap",
+              "output": "L"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "long",
+              "normalized_cost": "medium",
+              "output": "L"
+            },
+            {
+              "soc": "high",
+              "parking_duration_h": "long",
+              "normalized_cost": "expensive",
+              "output": "VL"
+            }
+          ]
+        },
+        "fis_6rule": {
+          "membership_functions": {
+            "soc": {
+              "low": {
+                "a": 0.15,
+                "b": 2.0,
+                "c": 0.1
+              },
+              "medium": {
+                "a": 0.25,
+                "b": 2.0,
+                "c": 0.4
+              },
+              "high": {
+                "a": 0.15,
+                "b": 2.0,
+                "c": 0.8
+              }
+            },
+            "output_probability": {
+              "bell_a": 0.2,
+              "bell_b": 2.0
+            }
+          },
+          "output_centers": {
+            "L": 0.0,
+            "ML": 0.25,
+            "M": 0.5,
+            "MH": 0.75,
+            "H": 1.0
+          }
+        }
+      },
+      "queuing": {
+        "outage_k_shortest_paths": 5,
+        "use_path_cache": true,
+        "path_cache_k": 30,
+        "reachability_margin_fraction_of_battery": 0.1,
+        "blocking_probability_reject_threshold": 0.9
+      }
+    },
+    "engine_files_sha256": {
+      "config/trip_chain.yaml": "be61445eb9cfe2d42be589fdd34763776abeeef5a327985aeaf279e9a18abeaf",
+      "config/fis_rules.yaml": "398ecfe61e1d33cb369f27e78455d506fa47826eb06efbab5fe8d59f236742c2",
+      "config/queuing.yaml": "71a4f1ff6d1ac079579f4f71e1b068e725746cdc4081ee7f29fb1aea12de6fa5"
+    },
+    "tables_sha256": {
+      "data/sources/MiD2023/start_time_by_occupation.csv": "cba33ae775e91d04b52753ee69eed85be3839032922e0f880aa0bcf53b60be28",
+      "data/sources/MiD2023/first_trip_start_time_by_occupation.csv": "7ae8903cff00725d58a3e444b8f820f41e98fd3c976394fff025ae9fa390c758",
+      "data/sources/MiD2023/hourly_trip_distribution.csv": "0fe6134b76d105f8738c8620ddea7e69c3b12458d136549de5b38be6ba9f921f",
+      "data/sources/MiD2023/weekend_weekday_modifiers.csv": "915e85be240316824b30e8dc95692d9fd7018b4ab7f0a0630c22f19e1c229081"
+    },
+    "scenario_blocks_merged": [
+      "trip_chain._dev38_doc",
+      "trip_chain.full_time_work_stay_mean_h",
+      "trip_chain.weekend_work_probability"
+    ],
+    "legacy_unmaterialized": false
+  },
+  "_gf9_boolean_settings_checked": [
+    "charging_parameters.panic_charge_to_full",
+    "charging_parameters.panic_redirect_on_intent_failure",
+    "charging_parameters.realistic_cv_tail",
+    "charging_parameters.deferral_strict_queue_timeout_only",
+    "charging_parameters.queue_wait_smooth_decay",
+    "charging_parameters.queue_wait_post_elev_low_soc_persist",
+    "charging_parameters_override.panic_charge_to_full",
+    "charging_parameters_override.panic_redirect_on_intent_failure",
+    "charging_parameters_override.realistic_cv_tail",
+    "charging_parameters_override.deferral_strict_queue_timeout_only",
+    "charging_parameters_override.queue_wait_smooth_decay",
+    "charging_parameters_override.queue_wait_post_elev_low_soc_persist",
+    "station_selection.secondary_search_on_busy",
+    "station_selection.restrict_search_to_known_districts",
+    "station_selection.saturation_aware",
+    "outage_behaviour.disable_l3b_wait",
+    "observability.track_consumed_keys",
+    "observability.emit_agent_timestep_states",
+    "observability.stream_routes",
+    "grid_reactive.relay_trip_enabled",
+    "grid_reactive.load_shedding_enabled",
+    "outage.enabled",
+    "mcs.reset_soc_each_day",
+    "evcar.enabled",
+    "night_activity.enabled",
+    "dynamic_pricing.enabled",
+    "charging_policy.hierarchy_enabled",
+    "day_type_calendar.sunday_aware",
+    "protection_aware.enabled",
+    "protection_aware.export_trace",
+    "protection_aware.allow_generator_islands",
+    "power.allow_slack_reassignment",
+    "allow_small_sample",
+    "scale_sample_to_population",
+    "scale_power_loads",
+    "power.generators[0].is_slack",
+    "power.generators[1].is_slack",
+    "power.generators[2].is_slack",
+    "power.generators[3].is_slack",
+    "power.generators[4].is_slack",
+    "power.generators[5].is_slack",
+    "power.generators[6].is_slack",
+    "power.generators[7].is_slack",
+    "power.generators[8].is_slack",
+    "power.generators[9].is_slack",
+    "power.generators[10].is_slack",
+    "power.generators[11].is_slack",
+    "outage_behaviour.emergency_night_charging.enabled",
+    "effective queuing.use_path_cache"
+  ],
+  "allow_small_sample": true,
+  "audit": {
+    "deferral_event_policy": "strict_queue_timeout_only",
+    "queue_wait_policy_id": "soc_specific_stochastic_post_release",
+    "simulation_num_days_override": 14
+  },
+  "campaign": {
+    "campaign": "simulator_paper_gridfix34_publication_reruns_20261029_v1",
+    "cohort": "synthetic_35000",
+    "dashboard_compatible": true,
+    "days": 14,
+    "engine": "gridfix34_berlin_fast_exact_method_20261028",
+    "family": "R__d4_none",
+    "priority": "A",
+    "seed": 42,
+    "warmup_days": 2
+  },
+  "charging_parameters": {
+    "safety_margin_fraction_of_battery": 0.1,
+    "safety_alpha": 0.9,
+    "variant_l0_dev44": true,
+    "variant_private_deterministic": true,
+    "variant_no_future_home_deferral": false,
+    "variant_dev44_range_safety": true,
+    "variant_dev44_patience_persist": false,
+    "variant_free_saturation_aware": false,
+    "home_min_parking_h": 6.0,
+    "work_min_parking_h": 3.0,
+    "overnight_home_trigger_soc_percent": 50.0,
+    "work_charging_trigger_soc_percent": 40.0,
+    "voluntary_public_charging_trigger_soc_percent": 50.0,
+    "outage_public_charging_trigger_soc_percent": 80.0,
+    "voluntary_public_min_soc_deficit_percent": 10.0,
+    "max_voluntary_public_charges_per_day": 1,
+    "home_target_soc_percent": 90.0,
+    "work_target_soc_percent": 80.0,
+    "fast_charger_target_soc_percent": 80.0,
+    "fast_charge_above_80_probability": 0.2,
+    "home_charge_power_kw": 11.0,
+    "work_charge_power_kw": 22.0,
+    "public_dc_share_by_power_kw": {
+      "50": 0.65,
+      "150": 0.3,
+      "350": 0.05
+    },
+    "charge_efficiency": 0.9,
+    "min_charge_energy_kwh": 1.0,
+    "public_min_charge_energy_kwh": 2.0,
+    "home_charge_tariff_eur_per_kwh": 0.32,
+    "work_charge_tariff_eur_per_kwh": 0.3,
+    "public_cost_normalization": {
+      "min_eur_per_kwh": 0.25,
+      "max_eur_per_kwh": 0.85
+    },
+    "tariff_source": "data/sources/german_tariffs_2026.csv",
+    "queue_wait_max_h": 0.25,
+    "queue_wait_max_h_outage": 1.5,
+    "deferral_strict_queue_timeout_only": true,
+    "idle_depletion_percent_per_hour": 0.05,
+    "panic_charge_to_full": false,
+    "l3b_probability_threshold": 0.3,
+    "l3b_next_trip_threshold_h": 2.0,
+    "causal_access_mode": "free_legacy",
+    "deferral_event_policy": "strict_queue_timeout_only",
+    "free_access_time_max_h": 0.16666666666666666,
+    "free_access_time_min_h": 0.08333333333333333,
+    "home_charging_trigger_soc_percent": 50.0,
+    "panic_redirect_on_intent_failure": true,
+    "public_selection_information_mode": "exact_schedule_forecast",
+    "queue_wait_decay_h": 24.0,
+    "queue_wait_policy": "soc_specific_stochastic",
+    "queue_wait_post_elev_low_soc_persist": true,
+    "queue_wait_smooth_decay": true,
+    "queue_wait_soc_bands_stochastic": {
+      "critical_max_soc_percent": 20.0,
+      "critical_wait_h_range": [
+        2.0,
+        3.0
+      ],
+      "high_wait_h_range": [
+        0.0,
+        0.5
+      ],
+      "low_max_soc_percent": 40.0,
+      "low_wait_h_range": [
+        1.5,
+        2.0
+      ],
+      "medium_max_soc_percent": 70.0,
+      "medium_wait_h_range": [
+        0.5,
+        1.0
+      ]
+    },
+    "realistic_cv_tail": true,
+    "same_node_station_transfer_max_h": 0.16666666666666666,
+    "same_node_station_transfer_min_h": 0.08333333333333333,
+    "work_public_hierarchy_mode": "raise_work_trigger_normal",
+    "workplace_turnover_grace_h_range": [
+      0.08333333333333333,
+      0.16666666666666666
+    ]
+  },
+  "charging_parameters_override": {
+    "causal_access_mode": "free_legacy",
+    "deferral_event_policy": "strict_queue_timeout_only",
+    "deferral_strict_queue_timeout_only": true,
+    "fast_charge_above_80_probability": 0.2,
+    "fast_charger_target_soc_percent": 80.0,
+    "free_access_time_max_h": 0.16666666666666666,
+    "free_access_time_min_h": 0.08333333333333333,
+    "home_charge_tariff_eur_per_kwh": 0.32,
+    "idle_depletion_percent_per_hour": 0.05,
+    "overnight_home_trigger_soc_percent": 50.0,
+    "panic_charge_to_full": false,
+    "panic_redirect_on_intent_failure": true,
+    "public_dc_share_by_power_kw": {
+      "150": 0.3,
+      "350": 0.05,
+      "50": 0.65
+    },
+    "queue_wait_decay_h": 24.0,
+    "queue_wait_max_h": 0.25,
+    "queue_wait_max_h_outage": 1.5,
+    "queue_wait_policy": "soc_specific_stochastic",
+    "queue_wait_post_elev_low_soc_persist": true,
+    "queue_wait_smooth_decay": true,
+    "queue_wait_soc_bands_stochastic": {
+      "critical_max_soc_percent": 20.0,
+      "critical_wait_h_range": [
+        2.0,
+        3.0
+      ],
+      "high_wait_h_range": [
+        0.0,
+        0.5
+      ],
+      "low_max_soc_percent": 40.0,
+      "low_wait_h_range": [
+        1.5,
+        2.0
+      ],
+      "medium_max_soc_percent": 70.0,
+      "medium_wait_h_range": [
+        0.5,
+        1.0
+      ]
+    },
+    "realistic_cv_tail": true,
+    "safety_alpha": 0.9,
+    "same_node_station_transfer_max_h": 0.16666666666666666,
+    "same_node_station_transfer_min_h": 0.08333333333333333,
+    "work_charge_tariff_eur_per_kwh": 0.3,
+    "work_charging_trigger_soc_percent": 40.0,
+    "work_public_hierarchy_mode": "raise_work_trigger_normal",
+    "workplace_turnover_grace_h_range": [
+      0.08333333333333333,
+      0.16666666666666666
+    ],
+    "public_selection_information_mode": "exact_schedule_forecast",
+    "variant_l0_dev44": true,
+    "variant_private_deterministic": true,
+    "variant_dev44_range_safety": true
+  },
+  "charging_policy": {
+    "hierarchy_enabled": true,
+    "partial_charge_alpha": 1.0,
+    "phase": "phase2"
+  },
+  "day_type_calendar": {
+    "production_start_weekday": 0,
+    "sunday_aware": true
+  },
+  "evcar": {
+    "activation": {
+      "activation_delay_h": 0.0,
+      "enabled": true,
+      "recovery_horizon_h": 24.0
+    },
+    "controller_id": "baseline_disabled",
+    "enabled": false,
+    "redistribution_control": {
+      "enabled": false,
+      "grid_stress_threshold": 0.5,
+      "queue_pressure_threshold": 0.75,
+      "trigger": "opportunity"
+    },
+    "service_control": {
+      "active_window": "outage",
+      "awareness_lag_h": 1.0,
+      "enabled": false
+    }
+  },
+  "location_key": "DEV44NET1600_GF34__R__d4_none__s42",
+  "mode": "tipping__N1_normal_v3_14d_final_ng_nightch_14d",
+  "network_override": {},
+  "notes": "Gridfix33 causal-clock corrected synthetic paper D4 heterogeneous 31-hour outage, seed 42. It begins on simulated day 3 at 12:00 after two warm-up days.",
+  "observability": {
+    "agent_timestep_state_compression": "gzip",
+    "audit_outputs": "results",
+    "emit_agent_timestep_states": false,
+    "low_memory_records": true,
+    "stream_routes": false,
+    "track_consumed_keys": false
+  },
+  "outage": {
+    "enabled": true,
+    "injection_day": 3,
+    "outage_districts": [
+      4
+    ],
+    "outage_duration_h": 31.0,
+    "outage_start_hour": 12.0
+  },
+  "population_cache": "data/population_cache/population_35k_seed42_vehicles_v2_curve_finaldesign.csv",
+  "population_sample_size": 35000,
+  "protection_aware": {
+    "allow_generator_islands": true,
+    "enabled": true,
+    "export_trace": true,
+    "island_min_generation_load_ratio": 1.0,
+    "method_note": "Protection-aware serviceability sensitivity: relay trips are branch outages; serviceability is compared with/without relay-tripped lines while scheduled outage topology is fixed, then checked by island-aware post-contingency AC power flow.",
+    "post_contingency_power_flow": true,
+    "require_ac_power_flow": true,
+    "voltage_service_threshold_pu": 0.9
+  },
+  "recovery_thresholds": {
+    "nvd_delta_max": 0.03,
+    "r_conn_evt_min": 0.95,
+    "tlr_max": 1.0,
+    "uf_max": 1.0,
+    "wt_max_h": 0.25
+  },
+  "run_mode": "smoke",
+  "run_provenance": {
+    "campaign_id": "simulator_paper_gridfix34_publication_reruns_20261029_v1",
+    "campaign_run_id": "W20__d4_none__s42",
+    "only_changes": [
+      "simulation.execution_mode=chronological",
+      "simulation.grid_coupling=interval_average",
+      "scenario_id/location_key/results_dir",
+      "charging_parameters.causal_access_mode=free (published-engine access abstraction)",
+      "engine dev11 (midnight chain exit fixed)"
+    ],
+    "source_config": "Retained six district LS2.0 configuration; exact source identity is recorded separately."
+  },
+  "scale_power_loads": true,
+  "scale_sample_to_population": false,
+  "scenario_id": "six-district-outage-routine-s600042",
+  "seed": 600042,
+  "towing_service": {
+    "enabled": false
+  },
+  "trip_chain": {
+    "full_time_work_stay_mean_h": 9.0,
+    "weekend_work_probability": {
+      "saturday": 0.19,
+      "sunday": 0.12
+    }
+  },
+  "variant_provenance": {
+    "campaign": "SIMULATOR_PAPER_VARIANTS_20261113",
+    "rung": "W20",
+    "engine": "variants",
+    "base_config_sha256": "b2f0f7a2fc85a901acd1f7fc003f0c6bdf4a35514da52d72c006b7764908c4a0",
+    "modifiers": [
+      "net_dev44",
+      "q_dev44",
+      "out_dev44",
+      "l0_dev44",
+      "privdet",
+      "range_dev44"
+    ],
+    "population_cache": "data/population_cache/population_35k_seed42_vehicles_v2_curve_finaldesign.csv"
+  },
+  "_engine_source_manifest": {
+    "src/evcn/__init__.py": "c688c12a21b61bdd08d89e96e41e18bd3001d1dee20c0c9b4dda3af63af6e469",
+    "src/evcn/agents/__init__.py": "460b8d259146a023909bf647a9675627ae2e00b09c8441db288b3e44be39740d",
+    "src/evcn/agents/ev_agent.py": "b765f1bb9bf3b3191bf9e4b4e00cdef306e7f5bb364291d23005d7985cddb6a6",
+    "src/evcn/agents/population.py": "4e1a76f68a3939fb6292384fd654c22023d6a06424be98f26caa200c0d84fb8f",
+    "src/evcn/agents/population_schema.py": "227a5d704d7d3e4f4c97b683269a3975422eb6bd90e38e84bf59849dc9dae27b",
+    "src/evcn/agents/trip_chain.py": "acdff65c1c2093f6f218ad634d7ea5b0dfad19c3d753294e6c60d036dd6a065b",
+    "src/evcn/analysis/__init__.py": "ea07a8dbbeb3a75db5d0dfbc3a1a36340d8e6987b76521c217f871597559c712",
+    "src/evcn/analysis/aggregator.py": "245401aa7598bdb604c9b613b78c8b5178090dae8f63f640fcd494a3483dfb63",
+    "src/evcn/case_studies/__init__.py": "46ea76d7275f7f4fc0973e3a6f522498190872c11304b128c53ffe7585137f02",
+    "src/evcn/case_studies/exact_road.py": "ab9bd9a93557cab3c848aec8d9e63a7902fbea7a820f5207437732d7f7eae152",
+    "src/evcn/case_studies/power_case.py": "61a64df4b79e9ed79286f1a4bc9a3cabc5f444cc843773942161d67289c327b5",
+    "src/evcn/case_studies/road_context.py": "eb3ab033df12c305f1e45a0118d214074b670a69081fa12d82e843505481a904",
+    "src/evcn/charging/__init__.py": "b6f020bb02a1a0191c1b0135c4d0dfa3a142d44125d6e93942ac574a467465f4",
+    "src/evcn/charging/dc_curves.py": "74a3b6136ac29c1ec7f9c1bff03381a79096b3513fdd74e2999a3c9f05b67106",
+    "src/evcn/charging/eligibility.py": "223688d50b86d7f3db2daf22ac9954c7e61e703a3647e785fc3f3f4fc79bd6bd",
+    "src/evcn/charging/fis_27rule.py": "67476b27be6093feef82acdc3da0cb59d53e7a1c40bb82c964033f2b787bcc12",
+    "src/evcn/charging/fis_6rule.py": "b16012dbe8e93a27907d46620f6ddc2327d510456c95f5bba2e299a1e0c3befb",
+    "src/evcn/charging/hierarchical.py": "2677174f29d93b612acdcd52b369b97b9daf8445815e30d7b22d9a453b96fec3",
+    "src/evcn/charging/station_selection.py": "4ffe8745bd981aa82162770e0e8835e687006c4d08271aa0d13fe8fbab1ef914",
+    "src/evcn/cli.py": "1966afecbef42504fa89429593ff1ad0e8bf317c849df3746c0d1600f1a5481e",
+    "src/evcn/config.py": "4d20d7e0fbfda53d56bea565762e8674ae6ac902c7aef70c67b52e944d73b49f",
+    "src/evcn/config_effective.py": "d39c49b64226ce27f3c7ca3c930baa45909e57c1a1876e424bdf1d38269fd499",
+    "src/evcn/network/__init__.py": "b8d14adf139224e4c06d3a7bb88d6104dd5ae13339956fcdf89927d4ed8786d5",
+    "src/evcn/network/berlin_builder.py": "0c90a3f284fe554b7c3204bf94ca0bfebe2486eca864e615a243b21d7a25eee6",
+    "src/evcn/network/bpr.py": "33ce5ecb0b82e3d147d5a4b37f52eef77c59717333e4b1bed6c2cf3bcc912bb1",
+    "src/evcn/network/build_network.py": "dd64e5ae66cbf660dcb8d2a5b35ffd5e4fa1660ab53c373e4e501ba0f77b928e",
+    "src/evcn/network/network_source.py": "245cbe96eb1f0a3c5c4d8bc144b11eb7610fb5752ee55c2e2b104d247e067699",
+    "src/evcn/network/operations.py": "3b4e5e81af58a038d7747ef9256bb615aa60f7975838be6008b9a98baae5964e",
+    "src/evcn/network/power_flow.py": "8fa2a3a4c9647cf09f3b3b009fcb5091f0cf0feff5a03e6277c6e9b54ca92e4d",
+    "src/evcn/network/protection_aware.py": "394042d816695fbc9244804d6169c1f7711a5a3d82a48c1426e2c64be3071b75",
+    "src/evcn/network/relay_state.py": "321a7cedfafad1d95e48b3742ab05a9c39e79f459ec9150c42709b4b7da97351",
+    "src/evcn/observability/__init__.py": "a9fcbee8a443dc6c6b85e5336b0f0cc5fef0ae29fe775f365fdfce0a3ab398e1",
+    "src/evcn/observability/jsonl_observer.py": "9b3237ec839b193786bbae609c40776f5f2ca59d9475f23c88f1fbd2cef62967",
+    "src/evcn/observability/registry.py": "dcf2551e160cb43d38edec2c6483e57f2eaa5c16f73187d6713297f17fef3bbd",
+    "src/evcn/observability/schema.py": "b40c4f63400d78880a72ea2883cdc1693e8a9dc42f9d2a678e917c46fd8ecde7",
+    "src/evcn/observability/state_export.py": "2b1f0d2605c5929cd89279b5481559bd35168a3e54cd613d5a002e5f2558c4a6",
+    "src/evcn/qos/__init__.py": "b5e5797cc053319ed359e6b840ecfec6c23f0c9216075daf5fb6b55c1de5eca4",
+    "src/evcn/qos/basic_metrics.py": "5b9ab41b6d789eb3444c7b631b736b004c709ff913a81d7a194723fd7986912a",
+    "src/evcn/qos/causal_metrics.py": "7fc1cefe8f1e1d2c9c61f7bdcb1a1f52745a11abd2a85a7891746c4f4a85c3be",
+    "src/evcn/qos/charging_episodes.py": "89c9961582fb893b772a94eea88968316545c3df0ce0fc643cce99ef5b18efb4",
+    "src/evcn/qos/energy_balance.py": "0ac979bf07a3a0c88884d21e66c9625315f8300479b83394ef55e5919b634d6c",
+    "src/evcn/qos/enhanced_metrics.py": "380fd4ed7e9113cb2ad64c12449585356bbab19c4a316ccd23b23d2dc61b2deb",
+    "src/evcn/qos/episode_export.py": "ccd2e5864108161a26a500ba93f2806d1c6dac11cb21cd50f8e2dccf657fc3cb",
+    "src/evcn/qos/tipping_point.py": "b42d9201e0bc92c5799772641afda7a940ad4e0999b97df8269fb121bf572c83",
+    "src/evcn/queuing/__init__.py": "584b0468fbe5c30cd6816a692874e0c8e73d6b04d9be8e1041471122f356c368",
+    "src/evcn/queuing/erlang.py": "b0321e66dfaff00456b37fb2d8590f38b61ae5b144cff5988d3d632f59ebba81",
+    "src/evcn/queuing/station_queue.py": "1f857c29438eab138c97eb0498b1be21b33cb5d8e9ad6dbab86a73270209feb4",
+    "src/evcn/simulation/__init__.py": "0b9541d065b3a03110f1181f464bb6b67cf7b0f7737715b49fb870249dab04b8",
+    "src/evcn/simulation/agent_day.py": "d945a67ad6f30faec6beb670f7c78fa4c09776780beb9aa0a30f8f82b80bf0bc",
+    "src/evcn/simulation/causal_driver.py": "f909629492cf4e0198536a87185e4952ae0063b2292acc5cc33d5dbc354aff16",
+    "src/evcn/simulation/causal_events.py": "4dd6e6dc860c791b4b757d64758aa77f5302806d3a3713b9f321b54eac6bc78b",
+    "src/evcn/simulation/causal_grid.py": "055b3349c0a82a9598f8d4991c98b136e15c5c6653b65e299055d50ee9b95236",
+    "src/evcn/simulation/causal_observation.py": "664db7a2c8c7c9e041aa56555c236508bb54196cf2d859a2a40f5eefe11f00ec",
+    "src/evcn/simulation/causal_positions.py": "6cc232ed48354d1b967bdb04a4b0f3ff9f62a2adc7596915c2818ff1d067406e",
+    "src/evcn/simulation/causal_runtime.py": "ce75f7a6021afc961c0320d0b96121c0a5a89e58c978a90ec255bf31d851a3e7",
+    "src/evcn/simulation/gridfix10.py": "260a88f2bb7be73844af3534bfd24e2dbaad4608ae669236f4a4afc86c8a3345",
+    "src/evcn/simulation/gridfix11.py": "a07feded1c1e9a4fe86e20a34fd953088a1679ef179b0572128b01b3e38ac8df",
+    "src/evcn/simulation/gridfix12.py": "ab16cac2dcbd0cd0f0d75a58ab24270f7fa6f05ae9b99741008c39b6174b4aa1",
+    "src/evcn/simulation/gridfix16.py": "170e36dc2c1ca72490fe179af5c76020b30789f6f333c331b9be37dd090b4f99",
+    "src/evcn/simulation/gridfix17.py": "862373b8af46561f6590e2b8f0eb224a94533c8dbf27611e2ab9a3bb3701ae2b",
+    "src/evcn/simulation/gridfix18.py": "c1daee7d55799c60c4034ff68fd15f000243711c9f19bb526e500b9308cfe99f",
+    "src/evcn/simulation/gridfix7.py": "275cf9b4afde0e9b8ff71fa41afcf129bb809d4ee39fce25d754184178f6e40f",
+    "src/evcn/simulation/gridfix8.py": "5b432c7b2f5dca7702ea5e4a0a1ef87faaf10ea8cff4a11878a5502d88bc06a9",
+    "src/evcn/simulation/gridfix9.py": "b4b64d53f47bcea520b2e250aad5a2c27447464629e6335768305d64326d52c8",
+    "src/evcn/simulation/interval_causal_grid.py": "720be070e1a0e5368926c7457215c76e8cdcb749e7f4234ec3c853214bc322fc",
+    "src/evcn/simulation/legacy_grid.py": "381a99ede2430f46b79e3e850ec85c730d181fd629fd42d1064f66001ecae8d7",
+    "src/evcn/simulation/master.py": "a58bfa3b5685d2be73b34be4a913bc71d31ef3bd84ee2313b55144fc5c2002fe",
+    "src/evcn/simulation/movement_routes.py": "78e6a13d3cf56c2e25f650a73398310f6135dae692164165973aed4879367230",
+    "src/evcn/simulation/optional_control.py": "f45918ae90e71ae8052d5cf3d463675b015ba1a3645ce44be7b3ffa32946896d",
+    "src/evcn/simulation/outage.py": "6b723651b477a5951bb6aa02c9545be278cf445c0643f5bd253965207dce238b",
+    "src/evcn/simulation/outage_response.py": "e5addbf3fcf32b8ff141b6f3d2bdd81eb8e5d8fc449f742bad9565b61e45f9b9",
+    "src/evcn/simulation/parallel_within.py": "efc51d6c7554f6e640fd1d38141bad0903a93e27e791fd849efe092cc78c7ea6",
+    "src/evcn/simulation/spill.py": "d6f6cf88b70b5aae8e654d2802ed23ba55754e2d56818c31414c4583331f2730",
+    "src/evcn/viz/__init__.py": "cf69e2b0a6d3fbc10dd1879581a6a551b674c83fa1505d15a6891e5bcbcba1f4",
+    "src/evcn/viz/bootstrap_assets.py": "a3edae6b506debb12b508aed35a60b922341a97a6b0eb818e0f95f17fe04d55b",
+    "src/evcn/viz/enhanced/__init__.py": "d1ffd6b0bcfb3dcc6c79d626dbc6d0581073b82f7443bb7f965e8a6e4110f02a",
+    "src/evcn/viz/enhanced/case_maps.py": "3b8fcffdfcd0f899f908a2645760535bcc00f61f20b27648698974ab8c8a7a3e",
+    "src/evcn/viz/enhanced/charging_positions.py": "7e71673e74cb1ae64d8a615dcf13bedc319e2eb287ef39e2b07d9bd2ffb5d270",
+    "src/evcn/viz/enhanced/district_metrics.py": "d6494c858634216c4567de668fc7749032b6fda997dae0e6baba1f396d7d2450",
+    "src/evcn/viz/enhanced/recordings.py": "cf9f42bdd17b8b6d524ec33ae8786d17d6e457817923b3078e3b5498a181c1fb",
+    "src/evcn/viz/enhanced/server.py": "f894b3435994a624452f35e659d655120024ea5f60299d35e08368dc619adb89",
+    "src/evcn/viz/enhanced/vehicle_positions.py": "05bae786854f6a7e7762181dc8043d8db79da6b32cbc3f4a4253e2aa344fe0a5",
+    "src/evcn/viz/network_adapters.py": "fc5b36212c393f72a5441f44cf5c8aa0d942fa485aa5b9c1205ba962f16828ee",
+    "src/evcn/viz/population_validator.py": "23c0bbff9f7530e547a8112168fbfdafe0d49415e845a831800c4dfe7be143d4",
+    "src/evcn/viz/runner.py": "3f916f196336799549659506a40aea04a5c9f10e03bf3232cf90fe94f4096dbd",
+    "src/evcn/viz/sweep_manager.py": "f2d62fa93863a29ca2dbf2b277d6173dfda5f73c04519ff431e816dc609d5cf1"
+  }
+}

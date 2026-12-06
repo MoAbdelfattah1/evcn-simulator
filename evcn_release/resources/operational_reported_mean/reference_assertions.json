@@ -1,0 +1,173 @@
+{
+  "purpose": "Post-calculation assertions only; never used as numerical inputs",
+  "seeds": [
+    42,
+    100042,
+    200042,
+    300042,
+    400042
+  ],
+  "source": "92_partial_charging_order_review_20261012_v1/audit/verification.json; Table 3 24-hour / 60-percent cells",
+  "cells": [
+    {
+      "metric": "ufi",
+      "controls": "on",
+      "seed_values": [
+        -568.0204166666667,
+        -579.5945199999999,
+        -491.0511333333332,
+        -432.91213936803643,
+        -522.8750489264065
+      ],
+      "mean": -518.8906516588886,
+      "table_cell_tex": "$-$519",
+      "selected_location_counts": [
+        6,
+        5,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "metric": "ufi",
+      "controls": "off",
+      "seed_values": [
+        -311.8691833333334,
+        -338.36312415413653,
+        -358.2148645591613,
+        -344.4228848623937,
+        -351.6940833333333
+      ],
+      "mean": -340.9128280484716,
+      "table_cell_tex": "$-$341",
+      "selected_location_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "metric": "rconn",
+      "controls": "on",
+      "seed_values": [
+        0.0,
+        -0.026177799999999994,
+        0.06823079999999997,
+        0.019368200000000047,
+        0.09406360000000002
+      ],
+      "mean": 0.031096960000000007,
+      "table_cell_tex": "+0.03",
+      "selected_location_counts": [
+        6,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "metric": "rconn",
+      "controls": "off",
+      "seed_values": [
+        0.07347799999999995,
+        0.06787160000000003,
+        0.06620633333333333,
+        0.06345316666666666,
+        0.08219519999999998
+      ],
+      "mean": 0.07064085999999999,
+      "table_cell_tex": "+0.07",
+      "selected_location_counts": [
+        6,
+        5,
+        6,
+        6,
+        5
+      ]
+    },
+    {
+      "metric": "wt",
+      "controls": "on",
+      "seed_values": [
+        -35.81238802941205,
+        -47.38714686397833,
+        -29.948311768792564,
+        -32.74655039574983,
+        -33.664145809576915
+      ],
+      "mean": -35.91170857350194,
+      "table_cell_tex": "$-$36",
+      "selected_location_counts": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "metric": "wt",
+      "controls": "off",
+      "seed_values": [
+        -25.661075484976106,
+        -26.994735503041422,
+        -21.83404214448023,
+        -19.89736870350129,
+        -21.333253215370544
+      ],
+      "mean": -23.14409501027392,
+      "table_cell_tex": "$-$23",
+      "selected_location_counts": [
+        5,
+        6,
+        5,
+        5,
+        4
+      ]
+    },
+    {
+      "metric": "ufr",
+      "controls": "on",
+      "seed_values": [
+        3.25,
+        7.0,
+        3.4,
+        -8.5,
+        5.875
+      ],
+      "mean": 2.205,
+      "table_cell_tex": "+2.2",
+      "selected_location_counts": [
+        2,
+        3,
+        5,
+        1,
+        4
+      ]
+    },
+    {
+      "metric": "ufr",
+      "controls": "off",
+      "seed_values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "table_cell_tex": "--",
+      "selected_location_counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

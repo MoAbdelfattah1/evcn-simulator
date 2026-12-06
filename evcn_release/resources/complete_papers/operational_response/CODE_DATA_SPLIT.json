@@ -1,0 +1,533 @@
+{
+  "created_at": "2026-11-26T04:00:41.222212+01:00",
+  "scope": "Operational Response grid-control original-observation analysis; not fresh full-campaign simulation.",
+  "code_root": "runtime_code",
+  "data_root": "recorded_inputs",
+  "portable_entry_point": "reproduce_operational_grid.py --data-root PATH_TO_RECORDED_INPUTS --output NEW_OUTPUT",
+  "verification_entry_point": "verify_operational_grid.py --output CALCULATED_OUTPUT --assertions assertions",
+  "counts": {
+    "recorded_scientific_input": 13,
+    "original_calculation_or_plot_code": 34,
+    "portable_entry_point_or_adapter": 5,
+    "post_calculation_reference_assertion": 6
+  },
+  "records": [
+    {
+      "relative_path": "67_new_corpus_results_20261006/data/ablation_effects_by_configuration.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 80736,
+      "sha256": "97730c529734f78f00865cea780148ebca867029e095500d5abbcb06c26a72f5",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/67_new_corpus_results_20261006/data/ablation_effects_by_configuration.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "67_new_corpus_results_20261006/data/events_both_seed42_newcorpus.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 2830,
+      "sha256": "79c3ed6fb6f8d0cb12ea58ddb9e9c2aba4757e9160a63a325bbe4783ede463d6",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/67_new_corpus_results_20261006/data/events_both_seed42_newcorpus.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/addon72.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 713,
+      "sha256": "8534a55b9b2e59cc4734d86129411baba3cf9ad9d030af136dfc88ecd061e3f2",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/addon72.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/addon73.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 564,
+      "sha256": "5a68db0966e437fe0ce3c07cb9550ed30e457d3edfb359503eb10973b5d0e0d6",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/addon73.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/addon74.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 519,
+      "sha256": "889f8e98137076dd390882656ef62410c298e0430a12be24909fe20b2716b4be",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/addon74.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/build67.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 5944,
+      "sha256": "49a70604c54e0780d394b556648562974f36ff7fcdf854135ca5b274f8fbee75",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/build67.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/build71.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 7592,
+      "sha256": "2c508faeb75133face176b0ce1760d80afc9080098deb9323afe726330b3a1f3",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/build71.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final76.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 610,
+      "sha256": "407d9dfbc41d6e188d062f4b68e21ab61bd3f5ef28b35d472c70ef3eea917fc0",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final76.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final77.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 465,
+      "sha256": "fcd0e47ea56d2350754a343f0ba80d19a640211484b2ee0cf9b183db8e6ff991",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final77.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final78.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 887,
+      "sha256": "8cf5ee7bd52d231d50b8414d0bcdcacde5c4342e265d74e135283e4362f12766",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final78.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final79.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 510,
+      "sha256": "13cc42c013c6348a97567a351863c8bdcd8f5c1307b69ccc13376e0e20011be3",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final79.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final80.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 625,
+      "sha256": "209e784d7e154581c182b457f6cd5b2122d51fdc864564365d571257d772b645",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final80.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final81.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 427,
+      "sha256": "563bbcaa173cf141a2cc1be3df1e06848c072e132815fd63000a95820852d666",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final81.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final82.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 502,
+      "sha256": "b96f1d652e93e87b0432b54faf9bc89190701ea4f7df473e0bd55a7a850ea279",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final82.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/final83.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 438,
+      "sha256": "3b9cc5499fbe9435327fd348a18969dc55b4c0f0fd1029b984fc5599a4c8a89d",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/final83.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/code/pc36.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 3463,
+      "sha256": "67b4fe70e03f2a6d781a46e5ff1f3e9810ebfa9a5c89ef4dcc509c0694eaba39",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/code/pc36.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/data/oc_gapfill_measures.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 116736,
+      "sha256": "0feb00e2c619856e10d5a0414cf1cc776a4d3d6ca441d34117f7e76da78e9549",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/data/oc_gapfill_measures.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/data/oc_gapfill_status.json",
+      "kind": "recorded_scientific_input",
+      "stage": "Original observation-availability status/flags required by preserved selection logic.",
+      "bytes": 251,
+      "sha256": "04508c5ca091684c32506e68d9d961ce0b3248f38b1e7d2dc6fa8d65a1bcce32",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/data/oc_gapfill_status.json",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/data/oc_gapfill_values.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 20001,
+      "sha256": "54c1c8606082581a4224fc794d632f1b57e627f636884a73ae9ca9b6a1a97482",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/data/oc_gapfill_values.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/data/partial_charging_effects_sustained_with_36_60.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 396301,
+      "sha256": "aee77f4a73612daca858284f47f85169facce1bf73bc4b4788a247466d0e5fb9",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/data/partial_charging_effects_sustained_with_36_60.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/build61_tables.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 651,
+      "sha256": "2809623b5f2b40e41379582788acd3f097814f93671a8b093333b06dca027297",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/build61_tables.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/f2lib/operational_data.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 2300,
+      "sha256": "c5e15e525335df5811060ef3f6a4a851b9c3901808d8646c5b7ca5d300b9a858",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/f2lib/operational_data.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part1_42.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 457,
+      "sha256": "e6f957147bdad7bb591bb04cce45e94cae024de314e2ab1d324d75465be274db",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part1_42.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part2_43.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 1412,
+      "sha256": "b94a59e7498e78aff55ad06786ef1244ce893d1245a16179923fd6186f532243",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part2_43.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part3_41.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 1689,
+      "sha256": "479135ae65b8ae8ef01befd9663d3de6ec652f4d7d651671e6e9a8e84f1928f4",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/part3_41.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_figures.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 465,
+      "sha256": "99317ec1e9731d651d58e1ded6757a91f4ef0072c63883b1df2932bf380c4018",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_figures.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_figures57.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 302,
+      "sha256": "8ce9fabcbc08bd8df3ba025484a172ec0f3d9865a00149d2ba92ea0d926553f3",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_figures57.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_tables.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 666,
+      "sha256": "60c116c7e026fe315d2571e525ad00b927bdb3b5cf87376a071121e19f1cb5aa",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_tables.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_tables57.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 526,
+      "sha256": "d50010fb48397b976036bb846de0fefb93b4a77091906e9622056d8f4b930c6b",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/build_tables57.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/d56.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 1356,
+      "sha256": "b6dfbe6fb972c8bc81e62cd4568594e37c179e860d4d05ba0e07a14f32261626",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/v57/d56.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/w42/build_options_M_reused_copy.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 1199,
+      "sha256": "7b220157956bdf01c3eeca55c58f798828e76e486a9f34dcd2766d05892b2c97",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/w42/build_options_M_reused_copy.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/w42/build_options_W_P4.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 577,
+      "sha256": "a28b91254f9ca6a6a7748ae99a0345482d71515ee702ce396eff6a481732c190",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/w42/build_options_W_P4.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/w42/data/events_both_seed42.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 2830,
+      "sha256": "79c3ed6fb6f8d0cb12ea58ddb9e9c2aba4757e9160a63a325bbe4783ede463d6",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/code/w42/data/events_both_seed42.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/data/f2/tipping_selected84.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-case no-grid-control baseline observations,84cases, retained at source precision; not a final Operational Response mean or target.",
+      "bytes": 7779,
+      "sha256": "3c48419dce0adb0e5ddcce0cd7f0c4742e1c26a2a1a5c8628f82b24ec919e819",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/data/f2/tipping_selected84.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/data/f2/operational_all_runs.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 5995641,
+      "sha256": "418222538d6fcde8fec34efbcc1ff6acbb9fd092b0fc2486adc38a44a592cf99",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/data/f2/operational_all_runs.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/60_sustained_recovery_20260927/data/matched_control_effects_sustained.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 29454,
+      "sha256": "f7fef30069607b9f2d3d26623e55da3b5ee8a4b844f3422662595d957d83c717",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/60_sustained_recovery_20260927/data/matched_control_effects_sustained.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/63_20261001_interpretation_options/data/recovery_sustained_ablation.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 37413,
+      "sha256": "32b91252d49b7fcff029586610d397044d2221732d2cc72ce4a8c53daac9bf34",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/63_20261001_interpretation_options/data/recovery_sustained_ablation.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/64_20261001_within_design_options/code/build64.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 1817,
+      "sha256": "a2498f3ceaf410c44d98bc4e19956fb1ca37caedcc6307981f1ff0ac8a9e4986",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/64_20261001_within_design_options/code/build64.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/65_20261001_evidence_vs_findings/code/build65.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 939,
+      "sha256": "57300de1ac48fab47a21467dfe6df98f16daefd060d60ce07e0ef3df3cf5cfdb",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/65_20261001_evidence_vs_findings/code/build65.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "71_options_v2_20261007/mirror/REVIEW_20260925_COMMENTS/OPTION_A_RESULTS_PROTOTYPES_20260925/ablation_effects_by_configuration.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 80736,
+      "sha256": "97730c529734f78f00865cea780148ebca867029e095500d5abbcb06c26a72f5",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/71_options_v2_20261007/mirror/REVIEW_20260925_COMMENTS/OPTION_A_RESULTS_PROTOTYPES_20260925/ablation_effects_by_configuration.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "72_seed_options_20261008/code/exhibits72.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 912,
+      "sha256": "7963fc6f3ebbcc04c64b8a7e4aba90b385179f71df2acc45353db72a496fcfac",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/72_seed_options_20261008/code/exhibits72.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "72_seed_options_20261008/code/seeds72.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 10834,
+      "sha256": "1ff13acb26e09e1681317a158bbf87ef5f661b3aa65b69f4735b4b2a5301e923",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/72_seed_options_20261008/code/seeds72.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "74_five_seed_results_20261008/code/b2h76.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 738,
+      "sha256": "425de6c168fc50534a8e30d24f98a1fb2f5f9659f8db9975054074862ba983c1",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/74_five_seed_results_20261008/code/b2h76.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "78_partial_charging_options_20261009/code/pc78.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 568,
+      "sha256": "680ab89e63d1b36c4dec28069281396b03f3b20b9b1feee4a45d621a0e77984a",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/78_partial_charging_options_20261009/code/pc78.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "80_own_seed_normal_20261012/data/seed_runs_measures_own_normal.csv",
+      "kind": "recorded_scientific_input",
+      "stage": "Original per-condition observation stage, not final five-seed table means.",
+      "bytes": 2115347,
+      "sha256": "1fa583c93349f303768d205a3319c1eb200d42bada2d2342c52b4a6007621a87",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/80_own_seed_normal_20261012/data/seed_runs_measures_own_normal.csv",
+      "distribution_root": "recorded_inputs"
+    },
+    {
+      "relative_path": "86_results_plain_durations_reference_rules_20261012_v4/code/build_plain_duration_figure2.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 2281,
+      "sha256": "1bdd5a978aa48ef5a08c49dd3dd22d19c8056507546044951d22e199e49b1434",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/86_results_plain_durations_reference_rules_20261012_v4/code/build_plain_duration_figure2.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "97_table2_sd_range_options_20261013_v1/code/build_table2_comparison.py",
+      "kind": "original_calculation_or_plot_code",
+      "stage": "Original preserved analysis/plot source; absolute source root is adapted at runtime only.",
+      "bytes": 556,
+      "sha256": "4e02412732dbf9176a45c0d1e79d9285a1ee9092753522e7ec4c8ac77ae1e153",
+      "original_copy": "<original_project_folder>/RELEASE_REVIEW_20261126_v001/05_Full_Paper_Analysis_Preparation/operational_response/v001_20261126_034708_original_grid_analysis/source_tree/97_table2_sd_range_options_20261013_v1/code/build_table2_comparison.py",
+      "distribution_root": "runtime_code"
+    },
+    {
+      "relative_path": "reproduce_operational_grid.py",
+      "kind": "portable_entry_point_or_adapter",
+      "stage": "New portability/controller/export/verification code; retained original numerical modules are unchanged.",
+      "bytes": 5928,
+      "sha256": "6c0ce064b7da0fff9639e3f400891b09c66b1ebe0a73dfa9c6b71b7dd0ad4edf",
+      "distribution_root": "code_package"
+    },
+    {
+      "relative_path": "run_retained_builder.py",
+      "kind": "portable_entry_point_or_adapter",
+      "stage": "New portability/controller/export/verification code; retained original numerical modules are unchanged.",
+      "bytes": 1600,
+      "sha256": "a8d3cc7fe8378c2f9525e9220917f0795766a4bb38a0192d512ce2a59940ef00",
+      "distribution_root": "code_package"
+    },
+    {
+      "relative_path": "export_original_grid_analysis.py",
+      "kind": "portable_entry_point_or_adapter",
+      "stage": "New portability/controller/export/verification code; retained original numerical modules are unchanged.",
+      "bytes": 5259,
+      "sha256": "71609ea7c4c25fe7890f6534105f8865bbde32124de0dd4fe3bfd6c0afaa17c4",
+      "distribution_root": "code_package"
+    },
+    {
+      "relative_path": "verify_operational_grid.py",
+      "kind": "portable_entry_point_or_adapter",
+      "stage": "New portability/controller/export/verification code; retained original numerical modules are unchanged.",
+      "bytes": 7148,
+      "sha256": "2a6566b7a24cb44922dd49b2b1d482fa19f8dc5951872df02b8b42056ddb749a",
+      "distribution_root": "code_package"
+    },
+    {
+      "relative_path": "table2_layout_without_values.tex",
+      "kind": "portable_entry_point_or_adapter",
+      "stage": "New portability/controller/export/verification code; retained original numerical modules are unchanged.",
+      "bytes": 4155,
+      "sha256": "8eb9ccb460f3cf7ca4bdd0f64aa3367817e1f4b5d0fc7a2e8799000706da062b",
+      "distribution_root": "code_package"
+    },
+    {
+      "relative_path": "assertions/Table2_reference.tex",
+      "kind": "post_calculation_reference_assertion",
+      "stage": "Independent expected paper records/artwork; read only after calculation by the verification command.",
+      "bytes": 5748,
+      "sha256": "975b57eec6e6c59288d46754bfab3d9640e9201a45c7c5c80e9b83e8d3a36c2b",
+      "distribution_root": "code_assertions"
+    },
+    {
+      "relative_path": "assertions/Figure4_expected_values.json",
+      "kind": "post_calculation_reference_assertion",
+      "stage": "Independent expected paper records/artwork; read only after calculation by the verification command.",
+      "bytes": 5560,
+      "sha256": "73bb2156d56c936594e391f65880186703fa42d189f53b1631c8f3e71af68783",
+      "distribution_root": "code_assertions"
+    },
+    {
+      "relative_path": "assertions/Table2_expected_change_records.json",
+      "kind": "post_calculation_reference_assertion",
+      "stage": "Independent expected paper records/artwork; read only after calculation by the verification command.",
+      "bytes": 71303,
+      "sha256": "43aeff7972778abc127857b0a6350396da7e372ab84da269228b66505242d2e7",
+      "distribution_root": "code_assertions"
+    },
+    {
+      "relative_path": "assertions/Table2_expected_baseline_records.json",
+      "kind": "post_calculation_reference_assertion",
+      "stage": "Independent expected paper records/artwork; read only after calculation by the verification command.",
+      "bytes": 14485,
+      "sha256": "c3464046d263ecb7664477aa0922d5e4e6c8f80469d2210d96a0e3b04e06a819",
+      "distribution_root": "code_assertions"
+    },
+    {
+      "relative_path": "assertions/Figure3_expected_series.json",
+      "kind": "post_calculation_reference_assertion",
+      "stage": "Independent expected paper records/artwork; read only after calculation by the verification command.",
+      "bytes": 12777,
+      "sha256": "0e2368f983b24bfb206d9c97f6e267ac7f63e9d7cf1b9d1cdc812c1aa7028237",
+      "distribution_root": "code_assertions"
+    },
+    {
+      "relative_path": "assertions/event_share_statistics.csv",
+      "kind": "post_calculation_reference_assertion",
+      "stage": "Independent expected paper records/artwork; read only after calculation by the verification command.",
+      "bytes": 15768,
+      "sha256": "fef44edb70f56c7ae4eaaffcd1f0aecb11faa8f2eab83d4f6d03dcaed965d1f8",
+      "distribution_root": "code_assertions"
+    }
+  ],
+  "generated_internal_values": "Figure4_calculated_values.json is computed from observation records inside the new output; it is never a recorded-input substitute.",
+  "original_observation_boundaries": "Seed42baseline/control paired outcomes and later-seed own-normal observations are different source stages preserved by the original import/selection chain. Historical leaf/ce_file labels in CSVs are passive provenance; no raw run paths are opened.",
+  "original_layout_assertions": "Two original TeXresources provide captions and historical self-checks. Numeric table2cells are calculated independently; independent final112cells and plotted target arrays enter only post-calculation verification.",
+  "frozen_files_changed": false,
+  "completed_at": "2026-11-26T04:03:52.950349+01:00",
+  "portable_data_root_test": "CLEAN_EXPLICIT_DATA_ROOT_CHECK/ANALYSIS_REPORT.json"
+}

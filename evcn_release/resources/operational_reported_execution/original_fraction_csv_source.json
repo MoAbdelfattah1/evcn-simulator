@@ -1,0 +1,33 @@
+{
+  "source_file": "option_a_effects_67.py",
+  "source_sha256": "fa885aacd88de00a550076ce6a843faccffd7b80e00250c75b7ddefe08c6d5b3",
+  "read_sources_lines": [
+    83,
+    86
+  ],
+  "read_sources_text": "def read_sources():\n    master = pd.read_csv(MASTER_CSV)\n    tipping = pd.read_csv(TIPPING_CSV)\n    return master, tipping",
+  "reliability_factor_lines": [
+    51,
+    58
+  ],
+  "reliability_factor_text": "    \"reliability\": {\n        \"outcome\": \"tipping_ref_rconn_drop_positive\",\n        \"baseline\": \"p1_rconn_drop\",\n        \"label\": \"Connection reliability loss\",\n        \"unit\": \"percentage points\",\n        \"short_unit\": \"pp\",\n        \"factor\": 100.0,\n    },",
+  "meaning": "Original v6 fraction measurements are read from CSV before the100.0unitconversion; expected targets never enter this stage.",
+  "direct_pipeline_reader": {
+    "file": "s5_effects.py",
+    "sha256": "3ab2cb862d22e647454c474a97196ac3beed2ccdf3109a8d100f09844861e2bd",
+    "lines": [
+      152,
+      159
+    ],
+    "text": "    v6 = pd.read_csv(DATA / \"v6_all_runs_newcorpus.csv\", low_memory=False)\n    v6[\"flag_ablation_or_v5b_run\"] = v6.flag_ablation_or_v5b_run.astype(bool)\n    shutil.copyfile(PUB, DATA / \"tipping_published_landscape_84.csv\")\n    tipping = pd.read_csv(PUB)\n    # the 67 corpus: drop the elevated window twins exactly as operational_data does (partial_effects selects window wout anyway)\n    m_det, m_sum = A.main_control_effects(v6, tipping)\n    a_det, a_sum, a_wide = A.ablation_effects(v6, tipping)\n    p_det, p_sum, p_mat = A.partial_effects(v6, tipping)"
+  },
+  "conversion_operation": {
+    "file": "option_a_effects_67.py",
+    "sha256": "fa885aacd88de00a550076ce6a843faccffd7b80e00250c75b7ddefe08c6d5b3",
+    "lines": [
+      308,
+      309
+    ],
+    "text": "                    \"partial_outcome\": factor * joined[spec[\"outcome\"]],\n                    \"same_setting_100_percent_outcome\": factor * joined[baseline_col],"
+  }
+}

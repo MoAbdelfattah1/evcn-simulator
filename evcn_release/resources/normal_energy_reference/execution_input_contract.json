@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "implementation": "chronological_city_energy_reference",
+  "population_vehicles": 168595,
+  "vehicle_model_labels": 12,
+  "expected_inputs": [
+    {
+      "dataset_path": "review_inputs/networks/future_2030/district_nodes.csv",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_nodes.csv",
+      "sha256": "156368aa0a1acc39cae4c7873635a6300094305da09402ec59958c0a3633068d",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 4856
+    },
+    {
+      "dataset_path": "review_inputs/networks/future_2030/district_links.csv",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_links.csv",
+      "sha256": "038c9728587c613534e0505a3c35168fc838963b12884aeb54c18bfa60bfe3f3",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 311957
+    },
+    {
+      "dataset_path": "review_inputs/networks/future_2030/district_stations.csv",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_stations.csv",
+      "sha256": "94dc89d449ae217b8540d20b3cd307257bcaba5930afcc9adf35dc7a2ea6ebab",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 772490
+    },
+    {
+      "dataset_path": "review_inputs/networks/future_2030/all_pairs_shortest_paths.csv",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/all_pairs_shortest_paths.csv",
+      "sha256": "711e7f89a78513406a7a6af998df44cd31d2dcc198e644f66cfa926d48e9e846",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 137031
+    },
+    {
+      "dataset_path": "review_inputs/networks/future_2030/network_summary.json",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/network_summary.json",
+      "sha256": "c8704719f54e1c0ce7eec7938aef3b314c4e4fad646ca6a5fcebe906acd92656",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 1285
+    },
+    {
+      "dataset_path": "review_inputs/networks/future_2030/district_centers.csv",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_centers.csv",
+      "sha256": "0be0d48177e3779d1700e38e697fcf1b62fd41a3df719611fb7c662e12eef2fe",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 2213
+    },
+    {
+      "dataset_path": "review_inputs/networks/future_2030/district_shortest_paths.csv",
+      "engine_path": "data/network_cache_berlin_bnetza_SENATE_2030_full/district_shortest_paths.csv",
+      "sha256": "b82cc992429e667d46a8cb3c5bb478493b4db8a1b5ad35c7eca8368178c60769",
+      "proof": "Producing network_cache aggregate hash matches across all seven tables.",
+      "bytes": 155108
+    },
+    {
+      "dataset_path": "review_inputs/populations/berlin_2030_mixed_168595_corrected_vswap_v1.csv",
+      "engine_path": "data/population_cache/berlin_2030_mixed_168595_corrected_vswap_v1.csv",
+      "sha256": "57fcba327f7c9c0b972960c3edfd9ee3deb52b392ffd5af682ee5aa5a4e5df59",
+      "bytes": 304917888,
+      "proof": "Exact producing source_sha256."
+    },
+    {
+      "dataset_path": "review_inputs/exact_road/road_links.csv",
+      "engine_path": "data/exact_road/road_links.csv",
+      "sha256": "a622790ad81086a9f37bb8b5569945b8eaad49f291954d71a7f098c4190cb329",
+      "bytes": 8210447,
+      "proof": "Exact producing source_sha256."
+    },
+    {
+      "dataset_path": "review_inputs/exact_road/berlin_2030_full.sqlite",
+      "engine_path": "data/exact_road/berlin_2030_full.sqlite",
+      "sha256": "0e804ca99debf98bb2c20b72489cc3962a28dcebacd2489d9c32cd75027b40c0",
+      "bytes": 551600128,
+      "proof": "Exact producing source_sha256."
+    },
+    {
+      "dataset_path": "review_inputs/grid/berlin_grid_base_load_profile_today_peak2600.csv",
+      "engine_path": "data/power_profiles/berlin_grid_base_load_profile_today_peak2600.csv",
+      "sha256": "daab5bdd00e452cb98a3595a739b0889f51b83e5715421bcd99cfb3ea252103c",
+      "bytes": 87194,
+      "proof": "Exact producing source_sha256."
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/german_tariffs_2026.csv",
+      "engine_path": "data/sources/german_tariffs_2026.csv",
+      "sha256": "b78b27c2f3616b43869f701ad0acb9cbc54f611d30d20e90c85d16dd90693e11",
+      "proof": "Exact producing source_sha256.",
+      "bytes": 699
+    },
+    {
+      "dataset_path": "review_inputs/grid/berlin_grid.json",
+      "engine_path": "data/berlin/berlin_grid.json",
+      "sha256": "c46bad3395830d162eb1009c51aed512a30f543099153431d1b1c7e579b45139",
+      "proof": "Same retained Berlin grid in four source families including September source preparations; the producing run metadata did not separately hash this file.",
+      "bytes": 204899
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/HCM_2016_capacity_by_road_type.csv",
+      "engine_path": "data/sources/HCM_2016_capacity_by_road_type.csv",
+      "sha256": "536a4db31f15add6921c74100e0d6679ad979d2c122b6a742b0ba01322dfd585",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 435
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/KBA_2026_BEV_fleet.csv",
+      "engine_path": "data/sources/KBA_2026_BEV_fleet.csv",
+      "sha256": "74bf2e8ef346f319b6a1e3a50a501355b9310fdf04898efe3b58035b3ec32a5a",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 670
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/PROVENANCE.json",
+      "engine_path": "data/sources/MiD2023/PROVENANCE.json",
+      "sha256": "6c3f5a668b0d21ed6efe502a8b45c480aac4c31a0a22c98b34b563d72e8917a5",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 6710
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/README.md",
+      "engine_path": "data/sources/MiD2023/README.md",
+      "sha256": "43f5de9de34035673f51721b23f2b38cbb661bfb3f9762b82eb981aaac1800a8",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 2315
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/daily_distance_km.csv",
+      "engine_path": "data/sources/MiD2023/daily_distance_km.csv",
+      "sha256": "896754f0512f35e5dfa09f4f0b58dca9ec20ee5a9fbb901063b4d37240f2bcbf",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 268
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/ev_travel_patterns.csv",
+      "engine_path": "data/sources/MiD2023/ev_travel_patterns.csv",
+      "sha256": "9a1a899e2752fdd57a672213d023173e3299e3b42aa4d52ea694a79188c6fba9",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 324
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/first_trip_start_time_by_occupation.csv",
+      "engine_path": "data/sources/MiD2023/first_trip_start_time_by_occupation.csv",
+      "sha256": "7ae8903cff00725d58a3e444b8f820f41e98fd3c976394fff025ae9fa390c758",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 1598
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/homeoffice_share.csv",
+      "engine_path": "data/sources/MiD2023/homeoffice_share.csv",
+      "sha256": "4642f04951fe2e38605180c85f8cd0f071fd8d05f86c6e69e09602c4ba34e702",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 404
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/hourly_trip_distribution.csv",
+      "engine_path": "data/sources/MiD2023/hourly_trip_distribution.csv",
+      "sha256": "0fe6134b76d105f8738c8620ddea7e69c3b12458d136549de5b38be6ba9f921f",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 809
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/parking_duration_by_activity.csv",
+      "engine_path": "data/sources/MiD2023/parking_duration_by_activity.csv",
+      "sha256": "c20d11e3a6b4aa97ea5c8533c9faccd2670e841723dca21246588d10ce8d7478",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 889
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/start_time_by_occupation.csv",
+      "engine_path": "data/sources/MiD2023/start_time_by_occupation.csv",
+      "sha256": "cba33ae775e91d04b52753ee69eed85be3839032922e0f880aa0bcf53b60be28",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 2097
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/trip_count_by_occupation.csv",
+      "engine_path": "data/sources/MiD2023/trip_count_by_occupation.csv",
+      "sha256": "87888d4caf5862b5909fd9e63cc62af58ee3dfffbe590d73b6b566d22630b682",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 3738
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/trip_purpose_distribution.csv",
+      "engine_path": "data/sources/MiD2023/trip_purpose_distribution.csv",
+      "sha256": "812fe160c839960cc49c35697d57bc81639bc0e19cd0f4deec0af56c525a6030",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 647
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/MiD2023/weekend_weekday_modifiers.csv",
+      "engine_path": "data/sources/MiD2023/weekend_weekday_modifiers.csv",
+      "sha256": "915e85be240316824b30e8dc95692d9fd7018b4ab7f0a0630c22f19e1c229081",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 443
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/destatis_employment_2024.csv",
+      "engine_path": "data/sources/destatis_employment_2024.csv",
+      "sha256": "3f13a7e5d20df91a3940d20cf94a91613637758b221b1beafe6e2c0c5a24c754",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 600
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/ev_ac_phases.csv",
+      "engine_path": "data/sources/ev_ac_phases.csv",
+      "sha256": "a692cf774bdc03c58debcbc045356fe1bfc9118cce681fa1097c1e7e4be997ac",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 1698
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/ev_dc_curves_1pct.csv",
+      "engine_path": "data/sources/ev_dc_curves_1pct.csv",
+      "sha256": "93980aae56735bc4441d2441e797845c60c4d357e0b1c0dddab199b4b1fa72e3",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 40064
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/ev_models_v2.csv",
+      "engine_path": "data/sources/ev_models_v2.csv",
+      "sha256": "c0b41cbc9318e403bef7e2e2d07ad28f654577faa366f9e625f5bea4f9d62193",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 2130
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/german_road_standards.csv",
+      "engine_path": "data/sources/german_road_standards.csv",
+      "sha256": "080f03b38dd3ead628aadc5ba364c3d2be7d432c5e37b7b160cafa670c174b43",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 464
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/manufacturer_soc_floors.csv",
+      "engine_path": "data/sources/manufacturer_soc_floors.csv",
+      "sha256": "f4367a5450faeabdfd2a3e37b215948b9cc1574553150f40f99c085efdd48b44",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 1436
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/rbts_hourly_base_load_profile.csv",
+      "engine_path": "data/sources/rbts_hourly_base_load_profile.csv",
+      "sha256": "38c7d6df9bcaee88718acce0e5b22ab4e184a510efd14144daea51f30b96db6b",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 1873
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/siouxfalls/SOURCE.md",
+      "engine_path": "data/sources/siouxfalls/SOURCE.md",
+      "sha256": "45e6e1fce51a45686a76c9c91076bb99e6bb0a6905b5a4d1ebb6199f044710b6",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 342
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/siouxfalls/SiouxFalls_flow.tntp",
+      "engine_path": "data/sources/siouxfalls/SiouxFalls_flow.tntp",
+      "sha256": "5d0b83a22ecc3ce79dabb2b2972162b78c5eda571dcb5b3687429d8397654fee",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 3523
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/siouxfalls/SiouxFalls_net.tntp",
+      "engine_path": "data/sources/siouxfalls/SiouxFalls_net.tntp",
+      "sha256": "ace99b24cec69c273ff0cf3d6d074110177f0cc0ae24b0c7a9f4f4cb5e27635c",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 3136
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/siouxfalls/SiouxFalls_node.tntp",
+      "engine_path": "data/sources/siouxfalls/SiouxFalls_node.tntp",
+      "sha256": "91c0b954dcfc6f6f08f48de1ce9d245261f5188a33aef76acf3ce1fff0809969",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 719
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/siouxfalls/SiouxFalls_trips.tntp",
+      "engine_path": "data/sources/siouxfalls/SiouxFalls_trips.tntp",
+      "sha256": "56f9566857f3f66730fd5c4232258d7ee3ac2931a476526331afd062f4958de7",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 10859
+    },
+    {
+      "dataset_path": "review_inputs/source_tables/workplace_charging_access_2024.csv",
+      "engine_path": "data/sources/workplace_charging_access_2024.csv",
+      "sha256": "4fafdd3a4d6bf807243d1fc36a8f169309ed3b758b02fd72f5d43f10864c4f5e",
+      "proof": "Ancillary source table supplied for the retained configuration loaders; not separately identified in the producing run input hashes.",
+      "bytes": 355
+    }
+  ],
+  "network_cache_aggregate_sha256": "fb9fdaf0a969d3b4aef6d2d64375aee4e48926a0b570a1ae53eb93c8d4895b40",
+  "known_input_edition_note": "The primary population, network, tariff, base-load and exact-road inputs match producing hashes. Ancillary files are separately labelled and are not retrospectively claimed to have recorded per-run hashes.",
+  "physical_execution_status": "available-clean-cache-original-code; no fresh full-run numerical verification",
+  "unresolved": "Historical node-candidate cache identity remains unestablished. Conditional exact-road source review supports clean-cache execution with the original builder; supplied node-candidate caches are refused.",
+  "node_candidate_cache_policy": "Derived only inside a new isolated runtime by the unchanged original builder; no supplied cache files."
+}
